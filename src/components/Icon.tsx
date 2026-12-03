@@ -17,6 +17,7 @@ const paths: Record<string, ReactNode> = {
   menu: <><path d="M4 6h16M4 12h16M4 18h16"/></>,
   close: <><path d="m18 6-12 12M6 6l12 12"/></>,
   user: <><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></>,
+  sigma: <path d="M18 5H6l6 7-6 7h12"/>,
   shield: <><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></>,
 }
 

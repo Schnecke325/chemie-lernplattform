@@ -51,9 +51,9 @@ export async function signedArchiveUrl(file: string): Promise<string> {
   return data.signedUrl
 }
 
-/** Dateinamen im Archivspeicher, für die Upload-Kontrolle der Admins. */
-export async function listArchiveFiles(): Promise<Set<string>> {
-  const { data, error } = await supabase.storage.from(archiveBucket).list('', { limit: 1000 })
+/** Dateinamen im Archivspeicher (Chemie im Hauptordner, Mathe unter mathe/), für die Upload-Kontrolle der Admins. */
+export async function listArchiveFiles(folder = ''): Promise<Set<string>> {
+  const { data, error } = await supabase.storage.from(archiveBucket).list(folder, { limit: 1000 })
   if (error) throw error
   return new Set(data.map((item) => item.name))
 }

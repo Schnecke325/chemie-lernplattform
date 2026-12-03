@@ -146,6 +146,14 @@ select * from public.admin_practice_summary();
 
 Das Recht „Abiturarchiv“ nur an Konten vergeben, die die Originale sehen dürfen.
 
+### Mathe-Abiturarchiv
+
+Das Recht „Abiturarchiv“ gilt auch für Mathe. Eine neue SQL-Datei ist nicht nötig.
+
+1. Im Bereich **abitur-archiv** einen Ordner **mathe** anlegen und die Mathe-PDFs dort hineinziehen, mit **unveränderten Dateinamen**.
+2. Dieselben PDFs liegen lokal in `local-material/mathe/`; daraus erzeugt `node scripts/build-math-archive.mjs` die Liste auf der Website. Erst nach einem Commit und Deployment erscheinen die Prüfungen.
+3. Auf der Website im Fach Mathe kontrollieren: Admins sehen oben, ob alle PDFs vorhanden sind.
+
 ### Geräte-Limit prüfen
 
 Das Geräte-Limit liest und löscht Anmeldesitzungen in `auth.sessions`. Diese Abfrage muss im SQL Editor ohne Fehler eine Zahl liefern:

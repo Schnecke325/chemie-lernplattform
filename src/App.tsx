@@ -17,6 +17,8 @@ import type { ExerciseFocus, PageId } from './types/navigation'
 const AdminPage = lazy(() => import('./pages/AdminPage'))
 // Archivdaten nur laden, wenn das Archiv geöffnet wird
 const ArchivePage = lazy(() => import('./pages/ArchivePage'))
+// Mathe hat vorerst nur das Abiturarchiv und wird erst beim Öffnen geladen
+const MathPage = lazy(() => import('./pages/MathPage'))
 
 export default function App() {
   return <AccountProvider><Workspace/></AccountProvider>
@@ -25,7 +27,10 @@ export default function App() {
 // Gewähltes Fach für diesen Tab merken, damit ein Neuladen nicht zur Fächerauswahl zurückführt
 const subjectKey = 'lernraum.subject'
 function readSubject(): SubjectId | null {
-  try { return window.sessionStorage.getItem(subjectKey) === 'chemie' ? 'chemie' : null } catch { return null }
+  try {
+    const stored = window.sessionStorage.getItem(subjectKey)
+    return stored === 'chemie' || stored === 'mathe' ? stored : null
+  } catch { return null }
 }
 function storeSubject(subject: SubjectId | null) {
   try {
@@ -51,6 +56,7 @@ function Workspace() {
 
   if (accountsEnabled && state.status !== 'signed-in') return <LoginGate/>
   if (!subject) return <SubjectPicker onChoose={chooseSubject}/>
+  if (subject === 'mathe') return <Suspense fallback={null}><MathPage onLeaveSubject={() => chooseSubject(null)}/></Suspense>
   const userId = state.status === 'signed-in' ? state.profile.id : null
   // Neuer Schlüssel je Konto: Nach einem Kontowechsel beginnt die Ansicht wieder beim Dashboard.
   return <Pages key={userId ?? 'local'} userId={userId} onLeaveSubject={() => chooseSubject(null)}/>
