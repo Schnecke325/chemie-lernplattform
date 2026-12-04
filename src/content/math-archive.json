@@ -1,5 +1,2811 @@
 {
-  "schemaVersion": 1,
-  "source": "Dateinamen in local-material/mathe/",
-  "exams": []
+  "schemaVersion": 2,
+  "source": "local-material/mathe/ (Dateinamen und Kopfzeilen der PDFs)",
+  "exams": [
+    {
+      "id": "2025-HT-LK-DECK",
+      "course": "LK",
+      "year": 2025,
+      "term": "HT",
+      "proposal": null,
+      "cover": true,
+      "area": null,
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA25-MAT-LK-DECK-WTR.pdf"
+    },
+    {
+      "id": "2025-HT-LK-A",
+      "course": "LK",
+      "year": 2025,
+      "term": "HT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA25-MAT-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2025-HT-LK-B1",
+      "course": "LK",
+      "year": 2025,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA25-MAT-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2025-HT-LK-B2",
+      "course": "LK",
+      "year": 2025,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA25-MAT-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2025-HT-LK-C",
+      "course": "LK",
+      "year": 2025,
+      "term": "HT",
+      "proposal": "C",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA25-MAT-LK-C-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2025-HT-LK-D",
+      "course": "LK",
+      "year": 2025,
+      "term": "HT",
+      "proposal": "D",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA25-MAT-LK-D-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2025-NT-LK-DECK",
+      "course": "LK",
+      "year": 2025,
+      "term": "NT",
+      "proposal": null,
+      "cover": true,
+      "area": null,
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA25NT-MAT-LK-DECK-WTR.pdf"
+    },
+    {
+      "id": "2025-NT-LK-A",
+      "course": "LK",
+      "year": 2025,
+      "term": "NT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA25NT-MAT-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2025-NT-LK-B1",
+      "course": "LK",
+      "year": 2025,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA25NT-MAT-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2025-NT-LK-B2",
+      "course": "LK",
+      "year": 2025,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA25NT-MAT-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2025-NT-LK-C",
+      "course": "LK",
+      "year": 2025,
+      "term": "NT",
+      "proposal": "C",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA25NT-MAT-LK-C-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2025-NT-LK-D",
+      "course": "LK",
+      "year": 2025,
+      "term": "NT",
+      "proposal": "D",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA25NT-MAT-LK-D-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2024-HT-LK-DECK",
+      "course": "LK",
+      "year": 2024,
+      "term": "HT",
+      "proposal": null,
+      "cover": true,
+      "area": null,
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA24-M-LK-DECK-WTR.pdf"
+    },
+    {
+      "id": "2024-HT-LK-A",
+      "course": "LK",
+      "year": 2024,
+      "term": "HT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA24-M-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2024-HT-LK-B1",
+      "course": "LK",
+      "year": 2024,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA24-M-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2024-HT-LK-B2",
+      "course": "LK",
+      "year": 2024,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA24-M-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2024-HT-LK-C",
+      "course": "LK",
+      "year": 2024,
+      "term": "HT",
+      "proposal": "C",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA24-M-LK-C-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2024-HT-LK-D",
+      "course": "LK",
+      "year": 2024,
+      "term": "HT",
+      "proposal": "D",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA24-M-LK-D-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2024-NT-LK-DECK",
+      "course": "LK",
+      "year": 2024,
+      "term": "NT",
+      "proposal": null,
+      "cover": true,
+      "area": null,
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA24NT-M-LK-DECK-WTR.pdf"
+    },
+    {
+      "id": "2024-NT-LK-A",
+      "course": "LK",
+      "year": 2024,
+      "term": "NT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA24NT-M-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2024-NT-LK-B1",
+      "course": "LK",
+      "year": 2024,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA24NT-M-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2024-NT-LK-B2",
+      "course": "LK",
+      "year": 2024,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA24NT-M-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2024-NT-LK-C",
+      "course": "LK",
+      "year": 2024,
+      "term": "NT",
+      "proposal": "C",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA24NT-M-LK-C-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2024-NT-LK-D",
+      "course": "LK",
+      "year": 2024,
+      "term": "NT",
+      "proposal": "D",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA24NT-M-LK-D-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2023-HT-LK-DECK",
+      "course": "LK",
+      "year": 2023,
+      "term": "HT",
+      "proposal": null,
+      "cover": true,
+      "area": null,
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA23-M-LK-WTR-DECK.pdf"
+    },
+    {
+      "id": "2023-HT-LK-A",
+      "course": "LK",
+      "year": 2023,
+      "term": "HT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA23-M-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2023-HT-LK-B1",
+      "course": "LK",
+      "year": 2023,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA23-M-LK-B1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2023-HT-LK-B2",
+      "course": "LK",
+      "year": 2023,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA23-M-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2023-HT-LK-C1",
+      "course": "LK",
+      "year": 2023,
+      "term": "HT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA23-M-LK-C1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2023-HT-LK-C2.1",
+      "course": "LK",
+      "year": 2023,
+      "term": "HT",
+      "proposal": "C2.1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA23-M-LK-C2.1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2023-HT-LK-C2.2",
+      "course": "LK",
+      "year": 2023,
+      "term": "HT",
+      "proposal": "C2.2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA23-M-LK-C2.2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2023-NT-LK-DECK",
+      "course": "LK",
+      "year": 2023,
+      "term": "NT",
+      "proposal": null,
+      "cover": true,
+      "area": null,
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA23NT-M-LK-WTR-DECK.pdf"
+    },
+    {
+      "id": "2023-NT-LK-A",
+      "course": "LK",
+      "year": 2023,
+      "term": "NT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA23NT-M-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2023-NT-LK-B1",
+      "course": "LK",
+      "year": 2023,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA23NT-M-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2023-NT-LK-B2",
+      "course": "LK",
+      "year": 2023,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA23NT-M-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2023-NT-LK-C1",
+      "course": "LK",
+      "year": 2023,
+      "term": "NT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA23NT-M-LK-C1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2023-NT-LK-C2.1",
+      "course": "LK",
+      "year": 2023,
+      "term": "NT",
+      "proposal": "C2.1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA23NT-M-LK-C2.1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2023-NT-LK-C2.2",
+      "course": "LK",
+      "year": 2023,
+      "term": "NT",
+      "proposal": "C2.2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA23NT-M-LK-C2.2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2022-HT-LK-DECK",
+      "course": "LK",
+      "year": 2022,
+      "term": "HT",
+      "proposal": null,
+      "cover": true,
+      "area": null,
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA22-M-LK-DECK-WTR.pdf"
+    },
+    {
+      "id": "2022-HT-LK-A",
+      "course": "LK",
+      "year": 2022,
+      "term": "HT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA22-M-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2022-HT-LK-B1",
+      "course": "LK",
+      "year": 2022,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA22-M-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2022-HT-LK-B2",
+      "course": "LK",
+      "year": 2022,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA22-M-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2022-HT-LK-C1.1",
+      "course": "LK",
+      "year": 2022,
+      "term": "HT",
+      "proposal": "C1.1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA22-M-LK-C1.1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2022-HT-LK-C1.2",
+      "course": "LK",
+      "year": 2022,
+      "term": "HT",
+      "proposal": "C1.2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA22-M-LK-C1.2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2022-HT-LK-C2",
+      "course": "LK",
+      "year": 2022,
+      "term": "HT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA22-M-LK-C2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2022-NT-LK-DECK",
+      "course": "LK",
+      "year": 2022,
+      "term": "NT",
+      "proposal": null,
+      "cover": true,
+      "area": null,
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA22NT-M-LK-DECK-WTR.pdf"
+    },
+    {
+      "id": "2022-NT-LK-A",
+      "course": "LK",
+      "year": 2022,
+      "term": "NT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA22NT-M-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2022-NT-LK-B1",
+      "course": "LK",
+      "year": 2022,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA22NT-M-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2022-NT-LK-B2",
+      "course": "LK",
+      "year": 2022,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA22NT-M-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2022-NT-LK-C1.1",
+      "course": "LK",
+      "year": 2022,
+      "term": "NT",
+      "proposal": "C1.1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA22NT-M-LK-C1.1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2022-NT-LK-C1.2",
+      "course": "LK",
+      "year": 2022,
+      "term": "NT",
+      "proposal": "C1.2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA22NT-M-LK-C1.2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2022-NT-LK-C2",
+      "course": "LK",
+      "year": 2022,
+      "term": "NT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA22NT-M-LK-C2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2021-HT-LK-A",
+      "course": "LK",
+      "year": 2021,
+      "term": "HT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA21-M-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2021-HT-LK-B1",
+      "course": "LK",
+      "year": 2021,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA21-M-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2021-HT-LK-B2",
+      "course": "LK",
+      "year": 2021,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA21-M-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2021-HT-LK-C1",
+      "course": "LK",
+      "year": 2021,
+      "term": "HT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA21-M-LK-C1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2021-HT-LK-C2.1",
+      "course": "LK",
+      "year": 2021,
+      "term": "HT",
+      "proposal": "C2.1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA21-M-LK-C2.1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2021-HT-LK-C2.2",
+      "course": "LK",
+      "year": 2021,
+      "term": "HT",
+      "proposal": "C2.2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA21-M-LK-C2.2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2021-NT-LK-A",
+      "course": "LK",
+      "year": 2021,
+      "term": "NT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA21NT-M-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2021-NT-LK-B1",
+      "course": "LK",
+      "year": 2021,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA21NT-M-LK-B1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2021-NT-LK-B2",
+      "course": "LK",
+      "year": 2021,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA21NT-M-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2021-NT-LK-C1",
+      "course": "LK",
+      "year": 2021,
+      "term": "NT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA21NT-M-LK-C1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2021-NT-LK-C2.1",
+      "course": "LK",
+      "year": 2021,
+      "term": "NT",
+      "proposal": "C2.1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA21NT-M-LK-C2.1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2021-NT-LK-C2.2",
+      "course": "LK",
+      "year": 2021,
+      "term": "NT",
+      "proposal": "C2.2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA21NT-M-LK-C2.2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2020-HT-LK-A",
+      "course": "LK",
+      "year": 2020,
+      "term": "HT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA20-M-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2020-HT-LK-B1",
+      "course": "LK",
+      "year": 2020,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA20-M-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2020-HT-LK-B2",
+      "course": "LK",
+      "year": 2020,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA20-M-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2020-HT-LK-C1",
+      "course": "LK",
+      "year": 2020,
+      "term": "HT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA20-M-LK-C1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2020-HT-LK-C2",
+      "course": "LK",
+      "year": 2020,
+      "term": "HT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA20-M-LK-C2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2020-NT-LK-A",
+      "course": "LK",
+      "year": 2020,
+      "term": "NT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA20NT-M-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2020-NT-LK-B1",
+      "course": "LK",
+      "year": 2020,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA20NT-M-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2020-NT-LK-B2",
+      "course": "LK",
+      "year": 2020,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA20NT-M-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2020-NT-LK-C1",
+      "course": "LK",
+      "year": 2020,
+      "term": "NT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA20NT-M-LK-C1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2020-NT-LK-C2",
+      "course": "LK",
+      "year": 2020,
+      "term": "NT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA20NT-M-LK-C2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2019-HT-LK-A",
+      "course": "LK",
+      "year": 2019,
+      "term": "HT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA19-M-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2019-HT-LK-B1",
+      "course": "LK",
+      "year": 2019,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA19-M-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2019-HT-LK-B2",
+      "course": "LK",
+      "year": 2019,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA19-M-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2019-HT-LK-C1",
+      "course": "LK",
+      "year": 2019,
+      "term": "HT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA19-M-LK-C1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2019-HT-LK-C2",
+      "course": "LK",
+      "year": 2019,
+      "term": "HT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA19-M-LK-C2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2019-NT-LK-A",
+      "course": "LK",
+      "year": 2019,
+      "term": "NT",
+      "proposal": "A",
+      "cover": false,
+      "area": "hilfsmittelfrei",
+      "calculators": [],
+      "file": "LA19NT-M-LK-A-AUFG.pdf"
+    },
+    {
+      "id": "2019-NT-LK-B1",
+      "course": "LK",
+      "year": 2019,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA19NT-M-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2019-NT-LK-B2",
+      "course": "LK",
+      "year": 2019,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA19NT-M-LK-B2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2019-NT-LK-C1",
+      "course": "LK",
+      "year": 2019,
+      "term": "NT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA19NT-M-LK-C1-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2019-NT-LK-C2",
+      "course": "LK",
+      "year": 2019,
+      "term": "NT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "CAS"
+      ],
+      "file": "LA19NT-M-LK-C2-AUFG-WTR-CAS.pdf"
+    },
+    {
+      "id": "2018-HT-LK-A1",
+      "course": "LK",
+      "year": 2018,
+      "term": "HT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA18-M-LK-A1-AUFG-WTR-GTR.pdf"
+    },
+    {
+      "id": "2018-HT-LK-A2",
+      "course": "LK",
+      "year": 2018,
+      "term": "HT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA18-M-LK-A2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2018-HT-LK-B1",
+      "course": "LK",
+      "year": 2018,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA18-M-LK-B1-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2018-HT-LK-B2",
+      "course": "LK",
+      "year": 2018,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA18-M-LK-B2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2018-HT-LK-C",
+      "course": "LK",
+      "year": 2018,
+      "term": "HT",
+      "proposal": "C",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA18-M-LK-C-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2018-NT-LK-A1",
+      "course": "LK",
+      "year": 2018,
+      "term": "NT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA18NT-M-LK-A1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2018-NT-LK-A2",
+      "course": "LK",
+      "year": 2018,
+      "term": "NT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA18NT-M-LK-A2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2018-NT-LK-B1",
+      "course": "LK",
+      "year": 2018,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA18NT-M-LK-B1-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2018-NT-LK-B2",
+      "course": "LK",
+      "year": 2018,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA18NT-M-LK-B2-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2018-NT-LK-C",
+      "course": "LK",
+      "year": 2018,
+      "term": "NT",
+      "proposal": "C",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA18NT-M-LK-C-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2017-HT-LK-A1",
+      "course": "LK",
+      "year": 2017,
+      "term": "HT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA17-M-LK-A1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2017-HT-LK-A2",
+      "course": "LK",
+      "year": 2017,
+      "term": "HT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA17-M-LK-A2-AUFG-WTR-GTR.pdf"
+    },
+    {
+      "id": "2017-HT-LK-B1",
+      "course": "LK",
+      "year": 2017,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA17-M-LK-B1-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2017-HT-LK-B2",
+      "course": "LK",
+      "year": 2017,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA17-M-LK-B2-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2017-HT-LK-C",
+      "course": "LK",
+      "year": 2017,
+      "term": "HT",
+      "proposal": "C",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA17-M-LK-C-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2017-NT-LK-A1",
+      "course": "LK",
+      "year": 2017,
+      "term": "NT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA17NT-M-LK-A1-AUFG-WTR-GTR.pdf"
+    },
+    {
+      "id": "2017-NT-LK-A2",
+      "course": "LK",
+      "year": 2017,
+      "term": "NT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA17NT-M-LK-A2-AUFG-WTR-GTR.pdf"
+    },
+    {
+      "id": "2017-NT-LK-B1",
+      "course": "LK",
+      "year": 2017,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA17NT-M-LK-B1-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2017-NT-LK-B2",
+      "course": "LK",
+      "year": 2017,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA17NT-M-LK-B2-AUFG-WTR-GTR.pdf"
+    },
+    {
+      "id": "2017-NT-LK-C",
+      "course": "LK",
+      "year": 2017,
+      "term": "NT",
+      "proposal": "C",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA17NT-M-LK-C-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2016-HT-LK-A1",
+      "course": "LK",
+      "year": 2016,
+      "term": "HT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA16-M-LK-A1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2016-HT-LK-A2",
+      "course": "LK",
+      "year": 2016,
+      "term": "HT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA16-M-LK-A2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2016-HT-LK-B1",
+      "course": "LK",
+      "year": 2016,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA16-M-LK-B1-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2016-HT-LK-B2",
+      "course": "LK",
+      "year": 2016,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA16-M-LK-B2-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2016-HT-LK-C",
+      "course": "LK",
+      "year": 2016,
+      "term": "HT",
+      "proposal": "C",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA16-M-LK-C-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2015-HT-LK-A1",
+      "course": "LK",
+      "year": 2015,
+      "term": "HT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA15-M-LK-A1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2015-HT-LK-A2",
+      "course": "LK",
+      "year": 2015,
+      "term": "HT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA15-M-LK-A2-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2015-HT-LK-B1",
+      "course": "LK",
+      "year": 2015,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA15-M-LK-B1-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2015-HT-LK-B2",
+      "course": "LK",
+      "year": 2015,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA15-M-LK-B2-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2015-HT-LK-C",
+      "course": "LK",
+      "year": 2015,
+      "term": "HT",
+      "proposal": "C",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA15-M-LK-C-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2015-NT-LK-A1",
+      "course": "LK",
+      "year": 2015,
+      "term": "NT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA15NT-M-LK-A1-AUFG-WTR-GTR.pdf"
+    },
+    {
+      "id": "2015-NT-LK-A2",
+      "course": "LK",
+      "year": 2015,
+      "term": "NT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA15NT-M-LK-A2-AUFG-WTR-GTR.pdf"
+    },
+    {
+      "id": "2015-NT-LK-B1",
+      "course": "LK",
+      "year": 2015,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA15NT-M-LK-B1-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2015-NT-LK-B2",
+      "course": "LK",
+      "year": 2015,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA15NT-M-LK-B2-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2015-NT-LK-C",
+      "course": "LK",
+      "year": 2015,
+      "term": "NT",
+      "proposal": "C",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA15NT-M-LK-C-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2014-HT-LK-A1",
+      "course": "LK",
+      "year": 2014,
+      "term": "HT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA14-M-LK-A1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2014-HT-LK-A2",
+      "course": "LK",
+      "year": 2014,
+      "term": "HT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA14-M-LK-A2-AUFG-WTR-GTR.pdf"
+    },
+    {
+      "id": "2014-HT-LK-B1",
+      "course": "LK",
+      "year": 2014,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA14-M-LK-B1-AUFG-WTR.pdf"
+    },
+    {
+      "id": "2014-HT-LK-B2",
+      "course": "LK",
+      "year": 2014,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA14-M-LK-B2-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2014-HT-LK-C1",
+      "course": "LK",
+      "year": 2014,
+      "term": "HT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA14-M-LK-C1-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2014-HT-LK-C2",
+      "course": "LK",
+      "year": 2014,
+      "term": "HT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA14-M-LK-C2-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2014-NT-LK-A1",
+      "course": "LK",
+      "year": 2014,
+      "term": "NT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA14NT-M-LK-A1-AUFG-WTR-GTR.pdf"
+    },
+    {
+      "id": "2014-NT-LK-A2",
+      "course": "LK",
+      "year": 2014,
+      "term": "NT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA14NT-M-LK-A2-AUFG-WTR-GTR.pdf"
+    },
+    {
+      "id": "2014-NT-LK-B1",
+      "course": "LK",
+      "year": 2014,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA14NT-M-LK-B1-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2014-NT-LK-B2",
+      "course": "LK",
+      "year": 2014,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA14NT-M-LK-B2-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2014-NT-LK-C1",
+      "course": "LK",
+      "year": 2014,
+      "term": "NT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA14NT-M-LK-C1-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2014-NT-LK-C2",
+      "course": "LK",
+      "year": 2014,
+      "term": "NT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA14NT-M-LK-C2-AUFG-WTR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2013-HT-LK-A1",
+      "course": "LK",
+      "year": 2013,
+      "term": "HT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA13-M-LK-A1-AUFG-TR-GTR.pdf"
+    },
+    {
+      "id": "2013-HT-LK-A2",
+      "course": "LK",
+      "year": 2013,
+      "term": "HT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA13-M-LK-A2-AUFG-TR.pdf"
+    },
+    {
+      "id": "2013-HT-LK-B1",
+      "course": "LK",
+      "year": 2013,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA13-M-LK-B1-AUFG-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2013-HT-LK-B2",
+      "course": "LK",
+      "year": 2013,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA13-M-LK-B2-AUFG-TR.pdf"
+    },
+    {
+      "id": "2013-HT-LK-C1",
+      "course": "LK",
+      "year": 2013,
+      "term": "HT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA13-M-LK-C1-AUFG-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2013-HT-LK-C2",
+      "course": "LK",
+      "year": 2013,
+      "term": "HT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA13-M-LK-C2-AUFG-TR.pdf"
+    },
+    {
+      "id": "2013-NT-LK-A1",
+      "course": "LK",
+      "year": 2013,
+      "term": "NT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA13NT-M-LK-A1-AUFG-TR-GTR.pdf"
+    },
+    {
+      "id": "2013-NT-LK-A2",
+      "course": "LK",
+      "year": 2013,
+      "term": "NT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA13NT-M-LK-A2-AUFG-TR-GTR.pdf"
+    },
+    {
+      "id": "2013-NT-LK-B1",
+      "course": "LK",
+      "year": 2013,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA13NT-M-LK-B1-AUFG-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2013-NT-LK-B2",
+      "course": "LK",
+      "year": 2013,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA13NT-M-LK-B2-AUFG-TR-GTR.pdf"
+    },
+    {
+      "id": "2013-NT-LK-C1",
+      "course": "LK",
+      "year": 2013,
+      "term": "NT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA13NT-M-LK-C1-AUFG-TR.pdf"
+    },
+    {
+      "id": "2013-NT-LK-C2",
+      "course": "LK",
+      "year": 2013,
+      "term": "NT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA13NT-M-LK-C2-AUFG-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2012-HT-LK-A1",
+      "course": "LK",
+      "year": 2012,
+      "term": "HT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA12-M-LK-A1-PRFL-TR.pdf"
+    },
+    {
+      "id": "2012-HT-LK-A2",
+      "course": "LK",
+      "year": 2012,
+      "term": "HT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA12-M-LK-A2-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2012-HT-LK-B1",
+      "course": "LK",
+      "year": 2012,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA12-M-LK-B1-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2012-HT-LK-B2",
+      "course": "LK",
+      "year": 2012,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA12-M-LK-B2-PRFL-TR.pdf"
+    },
+    {
+      "id": "2012-HT-LK-C1",
+      "course": "LK",
+      "year": 2012,
+      "term": "HT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA12-M-LK-C1-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2012-HT-LK-C2",
+      "course": "LK",
+      "year": 2012,
+      "term": "HT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA12-M-LK-C2-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2011-HT-LK-A1",
+      "course": "LK",
+      "year": 2011,
+      "term": "HT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA11-M-LK-A1-PRFL-TR.pdf"
+    },
+    {
+      "id": "2011-HT-LK-A2",
+      "course": "LK",
+      "year": 2011,
+      "term": "HT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA11-M-LK-A2-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2011-HT-LK-B1",
+      "course": "LK",
+      "year": 2011,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA11-M-LK-B1-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2011-HT-LK-B2",
+      "course": "LK",
+      "year": 2011,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA11-M-LK-B2-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2011-HT-LK-C1",
+      "course": "LK",
+      "year": 2011,
+      "term": "HT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA11-M-LK-C1-PRFL-TR.pdf"
+    },
+    {
+      "id": "2011-HT-LK-C2",
+      "course": "LK",
+      "year": 2011,
+      "term": "HT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA11-M-LK-C2-PRFL-TR.pdf"
+    },
+    {
+      "id": "2011-NT-LK-A1",
+      "course": "LK",
+      "year": 2011,
+      "term": "NT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA11NT-M-LK-A1-PRFL-TR.pdf"
+    },
+    {
+      "id": "2011-NT-LK-A2",
+      "course": "LK",
+      "year": 2011,
+      "term": "NT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA11NT-M-LK-A2-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2011-NT-LK-B1",
+      "course": "LK",
+      "year": 2011,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA11NT-M-LK-B1-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2011-NT-LK-B2",
+      "course": "LK",
+      "year": 2011,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA11NT-M-LK-B2-PRFL-TR.pdf"
+    },
+    {
+      "id": "2011-NT-LK-C1",
+      "course": "LK",
+      "year": 2011,
+      "term": "NT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA11NT-M-LK-C1-PRFL-TR.pdf"
+    },
+    {
+      "id": "2011-NT-LK-C2",
+      "course": "LK",
+      "year": 2011,
+      "term": "NT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA11NT-M-LK-C2-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2010-HT-LK-A1",
+      "course": "LK",
+      "year": 2010,
+      "term": "HT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA10-M-LK-A1-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2010-HT-LK-A2",
+      "course": "LK",
+      "year": 2010,
+      "term": "HT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA10-M-LK-A2-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2010-HT-LK-B1",
+      "course": "LK",
+      "year": 2010,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA10-M-LK-B1-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2010-HT-LK-B2",
+      "course": "LK",
+      "year": 2010,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA10-M-LK-B2-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2010-HT-LK-C1",
+      "course": "LK",
+      "year": 2010,
+      "term": "HT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA10-M-LK-C1-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2010-HT-LK-C2",
+      "course": "LK",
+      "year": 2010,
+      "term": "HT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA10-M-LK-C2-PRFL-TR.pdf"
+    },
+    {
+      "id": "2010-NT-LK-A1",
+      "course": "LK",
+      "year": 2010,
+      "term": "NT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA10NT-M-LK-A1-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2010-NT-LK-A2",
+      "course": "LK",
+      "year": 2010,
+      "term": "NT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA10NT-M-LK-A2-PRFL-TR.pdf"
+    },
+    {
+      "id": "2010-NT-LK-B1",
+      "course": "LK",
+      "year": 2010,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA10NT-M-LK-B1-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2010-NT-LK-B2",
+      "course": "LK",
+      "year": 2010,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA10NT-M-LK-B2-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2010-NT-LK-C1",
+      "course": "LK",
+      "year": 2010,
+      "term": "NT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA10NT-M-LK-C1-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2010-NT-LK-C2",
+      "course": "LK",
+      "year": 2010,
+      "term": "NT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA10NT-M-LK-C2-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2009-NT-LK-A1",
+      "course": "LK",
+      "year": 2009,
+      "term": "NT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA09NT-M-LK-A1-PRFL-TR.pdf"
+    },
+    {
+      "id": "2009-NT-LK-A2",
+      "course": "LK",
+      "year": 2009,
+      "term": "NT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA09NT-M-LK-A2-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2009-NT-LK-B1",
+      "course": "LK",
+      "year": 2009,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA09NT-M-LK-B1-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2009-NT-LK-B2",
+      "course": "LK",
+      "year": 2009,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA09NT-M-LK-B2-PRFL-TR.pdf"
+    },
+    {
+      "id": "2009-NT-LK-C1",
+      "course": "LK",
+      "year": 2009,
+      "term": "NT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA09NT-M-LK-C1-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2009-NT-LK-C2",
+      "course": "LK",
+      "year": 2009,
+      "term": "NT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA09NT-M-LK-C2-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2009-NT2-LK-A",
+      "course": "LK",
+      "year": 2009,
+      "term": "NT2",
+      "proposal": "A",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA09NT2-M-LK-A-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2009-NT2-LK-B",
+      "course": "LK",
+      "year": 2009,
+      "term": "NT2",
+      "proposal": "B",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA09NT2-M-LK-B-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2009-NT2-LK-C",
+      "course": "LK",
+      "year": 2009,
+      "term": "NT2",
+      "proposal": "C",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA09NT2-M-LK-C-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2008-HT-LK-A1",
+      "course": "LK",
+      "year": 2008,
+      "term": "HT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA08-M-LK-A1-PRFL-TR.pdf"
+    },
+    {
+      "id": "2008-HT-LK-A2",
+      "course": "LK",
+      "year": 2008,
+      "term": "HT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA08-M-LK-A2-PRFL-TR.pdf"
+    },
+    {
+      "id": "2008-HT-LK-B1",
+      "course": "LK",
+      "year": 2008,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA08-M-LK-B1-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2008-HT-LK-B2",
+      "course": "LK",
+      "year": 2008,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA08-M-LK-B2-PRFL-TR.pdf"
+    },
+    {
+      "id": "2008-HT-LK-C1",
+      "course": "LK",
+      "year": 2008,
+      "term": "HT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA08-M-LK-C1-PRFL-TR.pdf"
+    },
+    {
+      "id": "2008-HT-LK-C2",
+      "course": "LK",
+      "year": 2008,
+      "term": "HT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA08-M-LK-C2-PRFL-TR.pdf"
+    },
+    {
+      "id": "2008-NT-LK-A1",
+      "course": "LK",
+      "year": 2008,
+      "term": "NT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA08NT-M-LK-A1-PRFL-TR.pdf"
+    },
+    {
+      "id": "2008-NT-LK-A2",
+      "course": "LK",
+      "year": 2008,
+      "term": "NT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "LA08NT-M-LK-A2-PRFL-TR.pdf"
+    },
+    {
+      "id": "2008-NT-LK-B1",
+      "course": "LK",
+      "year": 2008,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA08NT-M-LK-B1-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2008-NT-LK-B2",
+      "course": "LK",
+      "year": 2008,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA08NT-M-LK-B2-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2008-NT-LK-C1",
+      "course": "LK",
+      "year": 2008,
+      "term": "NT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR",
+        "CAS"
+      ],
+      "file": "LA08NT-M-LK-C1-PRFL-TR-GTR-CAS.pdf"
+    },
+    {
+      "id": "2008-NT-LK-C2",
+      "course": "LK",
+      "year": 2008,
+      "term": "NT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR",
+        "GTR"
+      ],
+      "file": "LA08NT-M-LK-C2-PRFL-TR-GTR.pdf"
+    },
+    {
+      "id": "2007-HT-LK-A1",
+      "course": "LK",
+      "year": 2007,
+      "term": "HT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "2007_M-LK_TR_A1_PRFL.pdf"
+    },
+    {
+      "id": "2007-HT-LK-A2",
+      "course": "LK",
+      "year": 2007,
+      "term": "HT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "2007_M-LK_TR_A2_PRFL.pdf"
+    },
+    {
+      "id": "2007-HT-LK-B1",
+      "course": "LK",
+      "year": 2007,
+      "term": "HT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "2007_M-LK_TR_B1_PRFL.pdf"
+    },
+    {
+      "id": "2007-HT-LK-B2",
+      "course": "LK",
+      "year": 2007,
+      "term": "HT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "2007_M-LK_TR_B2_PRFL.pdf"
+    },
+    {
+      "id": "2007-HT-LK-C1",
+      "course": "LK",
+      "year": 2007,
+      "term": "HT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "2007_M-LK_TR_C1_PRFL.pdf"
+    },
+    {
+      "id": "2007-HT-LK-C2",
+      "course": "LK",
+      "year": 2007,
+      "term": "HT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "2007_M-LK_TR_C2_PRFL.pdf"
+    },
+    {
+      "id": "2007-NT-LK-A1",
+      "course": "LK",
+      "year": 2007,
+      "term": "NT",
+      "proposal": "A1",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "2007NP_M-LK_TR_A1_PRFL.pdf"
+    },
+    {
+      "id": "2007-NT-LK-A2",
+      "course": "LK",
+      "year": 2007,
+      "term": "NT",
+      "proposal": "A2",
+      "cover": false,
+      "area": "analysis",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "2007NP_M-LK_TR_A2_PRFL.pdf"
+    },
+    {
+      "id": "2007-NT-LK-B1",
+      "course": "LK",
+      "year": 2007,
+      "term": "NT",
+      "proposal": "B1",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "2007NP_M-LK_TR_B1_PRFL.pdf"
+    },
+    {
+      "id": "2007-NT-LK-B2",
+      "course": "LK",
+      "year": 2007,
+      "term": "NT",
+      "proposal": "B2",
+      "cover": false,
+      "area": "geometrie",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "2007NP_M-LK_TR_B2_PRFL.pdf"
+    },
+    {
+      "id": "2007-NT-LK-C1",
+      "course": "LK",
+      "year": 2007,
+      "term": "NT",
+      "proposal": "C1",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "2007NP_M-LK_TR_C1_PRFL.pdf"
+    },
+    {
+      "id": "2007-NT-LK-C2",
+      "course": "LK",
+      "year": 2007,
+      "term": "NT",
+      "proposal": "C2",
+      "cover": false,
+      "area": "stochastik",
+      "calculators": [
+        "WTR"
+      ],
+      "file": "2007NP_M-LK_TR_C2_PRFL.pdf"
+    }
+  ]
 }

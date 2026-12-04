@@ -8,3 +8,18 @@
 .math-soon p{color:#a0abb2;font-size:14px;line-height:1.75;margin:0 0 24px}
 @media(max-width:800px){.math-main{padding:10px 23px 32px}}
 @media(max-width:600px){.math-main{padding:6px 16px 28px}.math-soon{margin-top:30px}.math-header{gap:8px}.math-header .brand-copy small{display:none}.math-header .account-secondary{padding:7px 9px;font-size:12px;white-space:nowrap}}
+.math-exam .archive-exam-head h2{margin:0}
+.math-exam-meta{display:flex;align-items:center;gap:10px}
+.math-cover{padding:5px 10px;border:1px solid #31413d;border-radius:6px;background:#182522;color:#a9decb;font-size:11px;cursor:pointer}
+.math-cover:hover{background:#20362e}
+.math-cover:disabled{opacity:.6;cursor:not-allowed}
+.math-proposals{list-style:none;margin:12px 0 0;padding:0;display:grid}
+.math-proposals li{display:grid;grid-template-columns:52px minmax(0,1fr) auto auto;align-items:center;gap:12px;padding:9px 0;border-top:1px solid #1c242d}
+.math-proposal{font:600 13px var(--mono);color:var(--mint)}
+.math-area{font-size:13px;color:var(--text);min-width:0}
+.math-tools{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:5px}
+.math-tools span{padding:2px 8px;border:1px solid #2c3a3a;border-radius:20px;font:10px var(--mono);color:#a9c4bb}
+.math-tools span.is-free{border-style:dashed;color:#8995a0}
+.math-proposals .primary-button{padding:7px 12px;font-size:12px}
+.math-proposals .primary-button:disabled{opacity:.6;cursor:not-allowed}
+@media(max-width:600px){.math-proposals li{grid-template-columns:44px minmax(0,1fr) auto;grid-template-areas:"id area button" "id tools button";row-gap:6px}.math-proposal{grid-area:id}.math-area{grid-area:area}.math-tools{grid-area:tools;justify-content:flex-start}.math-proposals .primary-button{grid-area:button}}
