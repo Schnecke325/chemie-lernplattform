@@ -63,3 +63,9 @@
 .device-panel li span{color:#8995a0;font-size:11px}
 .device-panel li.is-blocked{opacity:.6}
 .device-panel .admin-action{justify-self:start}
+.admin-subjects{display:inline-flex;gap:2px;margin:0 0 14px;padding:3px;border:1px solid #232d37;border-radius:8px;background:#0e141a}
+.admin-subjects button{padding:6px 13px;border:0;border-radius:6px;background:none;color:#8995a0;font-size:12px;cursor:pointer}
+.admin-subjects button:hover{color:#d2dbdf}
+.admin-subjects button.is-active{background:#182522;color:var(--mint)}
+.admin-panel-note{padding:18px 20px;border:1px solid #232d37;border-radius:10px;background:#11171e}
+.admin-panel-note p{margin:0}

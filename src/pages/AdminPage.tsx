@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState, type FormEvent } from 'react'
+import type { SubjectId } from '../components/SubjectPicker'
 import { useAccount, useAdminProfile } from '../account/AccountContext'
 import { callAdminFunction, supabase } from '../account/client'
 import { formatDate, isProfileActive, todayBerlin, type Profile } from '../account/profile'
@@ -6,21 +7,24 @@ import { AdminProgress } from './AdminProgress'
 import { ActivityStatus, DeviceInfo, useAdminActivity } from './AdminActivity'
 import './AdminPage.css'
 
-/** Benutzerverwaltung: Konten anlegen, Rechte und Ablaufdatum setzen, Codes erneuern, Konten entfernen. */
-export default function AdminPage() {
+/**
+ * Benutzerverwaltung: Konten anlegen, Rechte und Ablaufdatum setzen, Codes erneuern, Konten entfernen.
+ * In beiden Fächern dieselbe; subject legt nur fest, welches Fach der Lernstand zuerst zeigt.
+ */
+export default function AdminPage({ subject }: { subject: SubjectId }) {
   const admin = useAdminProfile()
   const { refreshProfile } = useAccount()
   if (!admin) return <div className="admin-page">
     <div className="eyebrow"><span className="eyebrow-line"/> VERWALTUNG</div>
     <section className="admin-panel"><h1>Benutzerverwaltung</h1><p className="admin-muted">Dieser Bereich ist nur für angemeldete Admins.</p></section>
   </div>
-  return <UserAdmin self={admin} onSelfChanged={refreshProfile}/>
+  return <UserAdmin self={admin} onSelfChanged={refreshProfile} subject={subject}/>
 }
 
 interface UserValues { display_name: string; valid_until: string | null; is_admin: boolean; can_view_archive: boolean }
 interface IssuedCode { name: string; username: string; code: string }
 
-function UserAdmin({ self, onSelfChanged }: { self: Profile; onSelfChanged: () => Promise<void> }) {
+function UserAdmin({ self, onSelfChanged, subject }: { self: Profile; onSelfChanged: () => Promise<void>; subject: SubjectId }) {
   const [users, setUsers] = useState<Profile[] | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [creating, setCreating] = useState(false)
@@ -99,7 +103,7 @@ function UserAdmin({ self, onSelfChanged }: { self: Profile; onSelfChanged: () =
       <button role="tab" aria-selected={tab === 'progress'} className={tab === 'progress' ? 'is-active' : ''} onClick={() => { setTab('progress'); setCreating(false); setIssued(null) }}>Lernstand</button>
     </div>
 
-    {tab === 'progress' ? <AdminProgress users={users ?? []}/> : <>
+    {tab === 'progress' ? <AdminProgress users={users ?? []} initialSubject={subject}/> : <>
     {issued && <section className="admin-code" aria-live="polite">
       <div className="section-kicker">ZUGANGSDATEN · NUR JETZT SICHTBAR</div>
       <h2>{issued.name}</h2>

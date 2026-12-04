@@ -27,7 +27,7 @@ Prüfe bei jedem Auftrag zuerst den aktuellen Code und die betroffenen Dateien. 
 
 - React 19, TypeScript 5.8 und Vite 6.
 - Einstieg: `src/main.tsx`; Seitenumschaltung über React-State in `src/App.tsx`, keine URL-basierte Router-Bibliothek.
-- Navigation/Layout: `src/components/AppShell.tsx`, `Sidebar.tsx`; Seitentypen in `src/types/navigation.ts`.
+- Navigation/Layout: `src/components/AppShell.tsx`, `Sidebar.tsx` (je Fach über `subject`); Seitentypen in `src/types/navigation.ts`. Fächerauswahl in `src/components/SubjectPicker.tsx`; der Mathe-Bereich liegt in `src/pages/MathPage.tsx` (bisher nur Abiturarchiv, übrige Bereiche „Soon™“).
 - Datengetriebener Lernbereich: `src/content/catalog.json`, `src/content/lessons/*.json`, zentrale Aufgabenbank `src/content/exercises.json`, Verträge und Loader in `src/content/types.ts` und `src/content/index.ts`.
 - Seiten und lokale Styles liegen in `src/pages/`; gemeinsame Basisstile in `src/styles/global.css`.
 - Optionale Benutzerkonten über Supabase (seit 04.11.2026, Paket K1): von Admins vergeben, Code unter `src/account/` und `supabase/`, Einrichtung in `supabase/EINRICHTUNG.md`. Bearbeitungsergebnisse aus Übungsbereich und Lernseiten werden angemeldet im Konto gespeichert (Paket K2, `src/practice/PracticeRecordsContext.tsx`), ohne Konfiguration nur lokal im Browser (`src/practice/storage.ts`). Handschrift und getippte Antworten liegen als private oder geteilte Notizen im Konto (`src/notes/`).

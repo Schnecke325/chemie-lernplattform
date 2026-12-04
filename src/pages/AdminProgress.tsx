@@ -1,13 +1,27 @@
 import { useEffect, useState } from 'react'
 import { formatDate, type Profile } from '../account/profile'
 import { ProgressOverview, StateBar, useExercises } from '../components/ProgressOverview'
+import type { SubjectId } from '../components/SubjectPicker'
 import { fetchPracticeSummary, fetchRemoteRecords, type PracticeSummary } from '../practice/remote'
 import type { PracticeRecords } from '../practice/storage'
 
 const shortDate = (iso: string) => formatDate(new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Europe/Berlin' }))
 
-/** Lernstand aller Konten für Admins: Liste mit Zusammenfassung, Klick öffnet die Detailansicht. */
-export function AdminProgress({ users }: { users: Profile[] }) {
+/** Lernstand je Fach, getrennt über einen Umschalter. Mathe hat noch keine Aufgaben. */
+export function AdminProgress({ users, initialSubject }: { users: Profile[]; initialSubject: SubjectId }) {
+  const [subject, setSubject] = useState<SubjectId>(initialSubject)
+  return <>
+    <div className="admin-subjects" role="group" aria-label="Fach">
+      {(['chemie', 'mathe'] as const).map((id) => <button key={id} aria-pressed={subject === id} className={subject === id ? 'is-active' : ''} onClick={() => setSubject(id)}>{id === 'chemie' ? 'Chemie' : 'Mathematik'}</button>)}
+    </div>
+    {subject === 'chemie'
+      ? <ChemistryProgress users={users}/>
+      : <section className="admin-panel-note"><p className="admin-muted">Für Mathematik gibt es noch keine Aufgaben. Sobald es welche gibt, erscheint hier der Lernstand, getrennt von Chemie.</p></section>}
+  </>
+}
+
+/** Lernstand aller Konten in Chemie: Liste mit Zusammenfassung, Klick öffnet die Detailansicht. */
+function ChemistryProgress({ users }: { users: Profile[] }) {
   const exercises = useExercises()
   const [summary, setSummary] = useState<Map<string, PracticeSummary> | null>(null)
   const [error, setError] = useState<string | null>(null)

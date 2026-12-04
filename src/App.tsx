@@ -17,7 +17,7 @@ import type { ExerciseFocus, PageId } from './types/navigation'
 const AdminPage = lazy(() => import('./pages/AdminPage'))
 // Archivdaten nur laden, wenn das Archiv geöffnet wird
 const ArchivePage = lazy(() => import('./pages/ArchivePage'))
-// Mathe hat vorerst nur das Abiturarchiv und wird erst beim Öffnen geladen
+// Der Mathe-Bereich wird erst beim Öffnen geladen
 const MathPage = lazy(() => import('./pages/MathPage'))
 
 export default function App() {
@@ -56,8 +56,8 @@ function Workspace() {
 
   if (accountsEnabled && state.status !== 'signed-in') return <LoginGate/>
   if (!subject) return <SubjectPicker onChoose={chooseSubject}/>
-  if (subject === 'mathe') return <Suspense fallback={null}><MathPage onLeaveSubject={() => chooseSubject(null)}/></Suspense>
   const userId = state.status === 'signed-in' ? state.profile.id : null
+  if (subject === 'mathe') return <Suspense fallback={null}><MathPage key={userId ?? 'local'} onLeaveSubject={() => chooseSubject(null)}/></Suspense>
   // Neuer Schlüssel je Konto: Nach einem Kontowechsel beginnt die Ansicht wieder beim Dashboard.
   return <Pages key={userId ?? 'local'} userId={userId} onLeaveSubject={() => chooseSubject(null)}/>
 }
@@ -72,7 +72,7 @@ function Pages({ userId, onLeaveSubject }: { userId: string | null; onLeaveSubje
   }
   const openExercise = (exerciseId: string) => openPractice({ exerciseId })
 
-  return <PracticeRecordsProvider userId={userId}><NotesProvider userId={userId}><CommentsProvider userId={userId}><AppShell activePage={activePage} onNavigate={setActivePage} onLeaveSubject={onLeaveSubject}>
+  return <PracticeRecordsProvider userId={userId}><NotesProvider userId={userId}><CommentsProvider userId={userId}><AppShell subject="chemie" activePage={activePage} onNavigate={setActivePage} onLeaveSubject={onLeaveSubject}>
     {activePage === 'dashboard'
       ? <DashboardPage onNavigate={setActivePage} onPractice={openExercise}/>
       : activePage === 'lernen'
@@ -80,7 +80,7 @@ function Pages({ userId, onLeaveSubject }: { userId: string | null; onLeaveSubje
         : activePage === 'uebungen'
           ? <ExercisesPage focus={exerciseFocus} onFocusHandled={() => setExerciseFocus(null)}/>
           : activePage === 'admin'
-            ? <Suspense fallback={null}><AdminPage/></Suspense>
+            ? <Suspense fallback={null}><AdminPage subject="chemie"/></Suspense>
             : activePage === 'datenschutz'
               ? <PrivacyPage/>
               : activePage === 'fortschritt'

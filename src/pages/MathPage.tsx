@@ -1,10 +1,16 @@
-import { useEffect, useMemo, useState } from 'react'
-import { accountsEnabled, useAccount, useAdminProfile, useCanViewArchive } from '../account/AccountContext'
-import { Icon } from '../components/Icon'
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
+import { accountsEnabled, useAdminProfile, useCanViewArchive } from '../account/AccountContext'
+import { AppShell } from '../components/AppShell'
+import { SoonPage } from '../components/SoonPage'
 import archiveData from '../content/math-archive.json'
-import '../components/LoginGate.css'
+import type { PageId } from '../types/navigation'
+import { MathDashboardPage } from './MathDashboardPage'
+import { PrivacyPage } from './PrivacyPage'
 import './ArchivePage.css'
 import './MathPage.css'
+
+// Die Benutzerverwaltung wird nur für Admins gebraucht und deshalb erst beim Öffnen geladen.
+const AdminPage = lazy(() => import('./AdminPage'))
 
 /** Eintrag aus src/content/math-archive.json (erzeugt von scripts/build-math-archive.mjs). */
 interface MathFile {
@@ -46,29 +52,24 @@ const terms = (['HT', 'NT', 'NT2'] as const).filter((term) => files.some((file) 
 /** Ordner der Mathe-PDFs im privaten Speicher abitur-archiv */
 const folder = 'mathe'
 
-/** Fach Mathematik: vorerst nur das Abiturarchiv, ohne Recht „Abiturarchiv“ eine Platzhalterseite. */
-export default function MathPage({ onLeaveSubject }: { onLeaveSubject: () => void }) {
-  const { state, signOut } = useAccount()
+/** Fach Mathematik mit demselben Menü wie Chemie; Lern-, Übungsbereich und Lernfortschritt folgen noch. */
+export default function MathPages({ onLeaveSubject }: { onLeaveSubject: () => void }) {
+  const [activePage, setActivePage] = useState<PageId>('dashboard')
   const canView = useCanViewArchive()
-  const signedIn = state.status === 'signed-in'
+  const toDashboard = () => setActivePage('dashboard')
+  const soonAreas: Partial<Record<PageId, string>> = { lernen: 'Lernbereich', uebungen: 'Übungsbereich', fortschritt: 'Lernfortschritt' }
 
-  return <div className="gate">
-    <header className="gate-brand math-header">
-      <span className="brand-mark"><Icon name="sigma" size={22}/></span>
-      <span className="brand-copy"><strong>mathe<span>.</span></strong><small>OBERSTUFE · HESSEN</small></span>
-      <button className="account-secondary subject-signout" onClick={onLeaveSubject}>← Alle Fächer</button>
-      {accountsEnabled && signedIn && <button className="account-secondary" onClick={() => { void signOut() }}>Abmelden</button>}
-    </header>
-    <main className="math-main">
-      {canView ? <MathArchive/> : <section className="math-soon">
-        <div className="eyebrow"><span className="eyebrow-line"/> MATHEMATIK</div>
-        <h1>Soon<sup>™</sup></h1>
-        <p>Der Mathe-Bereich ist in Arbeit. Lernseiten und Übungen folgen, sobald sie fertig sind.</p>
-        <button className="primary-button" onClick={onLeaveSubject}>Zurück zur Fächerauswahl</button>
-      </section>}
-    </main>
-    <footer className="gate-footer"><span>Ein Lernprojekt für das hessische Landesabitur</span></footer>
-  </div>
+  return <AppShell subject="mathe" activePage={activePage} onNavigate={setActivePage} onLeaveSubject={onLeaveSubject}>
+    {activePage === 'dashboard'
+      ? <MathDashboardPage onNavigate={setActivePage}/>
+      : activePage === 'admin'
+        ? <Suspense fallback={null}><AdminPage subject="mathe"/></Suspense>
+        : activePage === 'datenschutz'
+          ? <PrivacyPage/>
+          : activePage === 'abiturarchiv' && canView
+            ? <MathArchive/>
+            : <SoonPage area={soonAreas[activePage] ?? 'Mathematik'} onBack={toDashboard}/>}
+  </AppShell>
 }
 
 function MathArchive() {

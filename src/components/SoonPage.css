@@ -1,0 +1,7 @@
+.soon-page{max-width:560px;margin:60px auto 0;text-align:center}
+.soon-page .eyebrow{justify-content:center}
+.soon-page h1{font:600 clamp(54px,9vw,96px)/1 var(--display);letter-spacing:-3px;margin:22px 0 16px;color:var(--mint)}
+.soon-page h1 sup{font-size:.32em;letter-spacing:0;vertical-align:super;color:#8aa59c}
+.soon-page p{color:#a0abb2;font-size:14px;line-height:1.75;margin:0 0 24px}
+.soon-page .primary-button{display:inline-flex;align-items:center;gap:8px}
+@media(max-width:600px){.soon-page{margin-top:30px}}
