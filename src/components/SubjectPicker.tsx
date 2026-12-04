@@ -1,15 +1,15 @@
 import { useState } from 'react'
-import { accountsEnabled, useAccount, useCanViewArchive } from '../account/AccountContext'
+import { accountsEnabled, useAccount } from '../account/AccountContext'
 import { PrivacyPage } from '../pages/PrivacyPage'
 import { Icon } from './Icon'
 import './LoginGate.css'
 
 export type SubjectId = 'chemie' | 'mathe'
 
-/** Verfügbare Fächer; weitere kommen hinzu, sobald sie Inhalte haben. */
+/** Verfügbare Fächer; weitere kommen hinzu, sobald sie Inhalte haben. Die Texte nennen das Abiturarchiv nicht, weil Konten ohne dieses Recht nichts davon erfahren sollen. */
 const subjects: Array<{ id: SubjectId; title: string; course: string; description: string; icon: string }> = [
   { id: 'chemie', title: 'Chemie', course: 'Leistungskurs', description: 'Lernseiten, Übungsaufgaben, Lernfortschritt und Abiturvorbereitung für das hessische Landesabitur.', icon: 'flask' },
-  { id: 'mathe', title: 'Mathematik', course: 'Leistungs- und Grundkurs', description: 'Vorerst das Abiturarchiv mit den hessischen Prüfungen; Lernseiten und Übungen folgen.', icon: 'sigma' },
+  { id: 'mathe', title: 'Mathematik', course: 'Leistungs- und Grundkurs', description: 'Vorbereitung auf das hessische Landesabitur. Der Mathe-Bereich ist im Aufbau; Lernseiten und Übungen folgen.', icon: 'sigma' },
 ]
 
 /** Fächerauswahl nach der Anmeldung. */
@@ -17,9 +17,6 @@ export function SubjectPicker({ onChoose }: { onChoose: (subject: SubjectId) => 
   const { state, signOut } = useAccount()
   const [showPrivacy, setShowPrivacy] = useState(false)
   const name = state.status === 'signed-in' ? state.profile.display_name : null
-  // Mathe hat vorerst nur das Abiturarchiv; ohne dieses Recht führt die Karte zur Seite „Soon™“
-  const canViewArchive = useCanViewArchive()
-  const description = (subject: typeof subjects[number]) => subject.id === 'mathe' && !canViewArchive ? 'Der Mathe-Bereich ist in Arbeit. Bald geht es los.' : subject.description
 
   return <div className="gate">
     <header className="gate-brand">
@@ -40,7 +37,7 @@ export function SubjectPicker({ onChoose }: { onChoose: (subject: SubjectId) => 
             <span className="subject-icon"><Icon name={subject.icon} size={24}/></span>
             <span className="subject-course">{subject.course.toUpperCase()}</span>
             <strong>{subject.title}</strong>
-            <span className="subject-description">{description(subject)}</span>
+            <span className="subject-description">{subject.description}</span>
             <span className="subject-open">Öffnen <Icon name="arrow" size={15}/></span>
           </button>)}
           <div className="subject-card is-upcoming" aria-label="Weitere Fächer folgen">
