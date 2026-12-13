@@ -51,6 +51,13 @@ export async function signedArchiveUrl(file: string): Promise<string> {
   return data.signedUrl
 }
 
+/** Original-PDF als Datei für die geschützte Ansicht; Storage-RLS erlaubt das nur mit dem Recht „Abiturarchiv“. */
+export async function downloadArchivePdf(file: string): Promise<Blob> {
+  const { data, error } = await supabase.storage.from(archiveBucket).download(file)
+  if (error || !data) throw error ?? new Error('Keine Datei erhalten')
+  return data
+}
+
 /** Dateinamen im Archivspeicher (Chemie im Hauptordner, Mathe unter mathe/), für die Upload-Kontrolle der Admins. */
 export async function listArchiveFiles(folder = ''): Promise<Set<string>> {
   const { data, error } = await supabase.storage.from(archiveBucket).list(folder, { limit: 1000 })

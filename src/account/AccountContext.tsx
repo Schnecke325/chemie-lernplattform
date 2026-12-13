@@ -97,6 +97,10 @@ export function AccountProvider({ children }: { children: ReactNode }) {
 
   const refreshProfile = useCallback(() => loadProfile(userIdRef.current), [loadProfile])
 
+  // Aktuelles Geräte-Limit für den Hinweis beim Verdrängen (ändert den Herzschlag nicht).
+  const deviceLimitRef = useRef(3)
+  deviceLimitRef.current = state.status === 'signed-in' ? state.profile.max_devices ?? 3 : 3
+
   // Herzschlag, solange die Seite sichtbar ist: Online-Status für Admins und Prüfung des Geräte-Limits.
   // Wurde dieses Gerät durch neuere Anmeldungen verdrängt, wird es mit Hinweis abgemeldet.
   useEffect(() => {
@@ -108,7 +112,7 @@ export function AccountProvider({ children }: { children: ReactNode }) {
       const { data, error } = await supabase.rpc('heartbeat')
       if (stopped || error || data === 'ok') return
       setNotice(data === 'replaced'
-        ? 'Du wurdest abgemeldet, weil dein Zugang auf einem anderen Gerät angemeldet wurde. Pro Konto sind höchstens 3 Geräte gleichzeitig angemeldet.'
+        ? `Du wurdest abgemeldet, weil dein Zugang auf einem anderen Gerät angemeldet wurde. Für dein Konto ${deviceLimitRef.current === 1 ? 'ist höchstens 1 Gerät' : `sind höchstens ${deviceLimitRef.current} Geräte`} gleichzeitig angemeldet.`
         : 'Dein Zugang ist abgelaufen. Wende dich an einen Admin.')
       await supabase.auth.signOut({ scope: 'local' })
     }

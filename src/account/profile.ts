@@ -5,6 +5,8 @@ export interface Profile {
   display_name: string
   is_admin: boolean
   can_view_archive: boolean
+  /** Höchstzahl gleichzeitig angemeldeter Geräte (gilt nicht für Admins); fehlt vor der Migration vom 13.12.2026 */
+  max_devices?: number
   /** Letzter gültiger Tag als YYYY-MM-DD; null = unbefristet */
   valid_until: string | null
   created_at: string

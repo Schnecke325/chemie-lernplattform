@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { accountsEnabled, useAdminProfile, useCanViewArchive } from '../account/AccountContext'
+import { useArchivePdfOpener } from '../components/ArchivePdfOpener'
 import { learningCatalog } from '../content'
 import archiveData from '../content/exam-archive.json'
 import type { ExerciseFocus } from '../types/navigation'
@@ -70,24 +71,20 @@ function ArchiveList({ onPractice }: { onPractice: (focus: ExerciseFocus) => voi
     && (!chapterId || exam.chapterIds.includes(chapterId)) && (!lessonId || exam.lessonIds.includes(lessonId))), [year, term, field, chapterId, lessonId])
   const missing = uploaded ? exams.filter((exam) => !uploaded.has(exam.file)) : []
 
+  const { open: openArchivePdf, viewer } = useArchivePdfOpener()
   const openPdf = async (exam: ArchiveExam) => {
     setError(null)
     setOpening(exam.id)
-    // Fenster sofort öffnen, sonst blockieren Browser das Pop-up nach dem Warten auf den Link
-    const target = window.open('', '_blank')
     try {
-      const { signedArchiveUrl } = await import('../practice/remote')
-      const url = await signedArchiveUrl(exam.file)
-      if (target) target.location.href = url
-      else window.location.href = url
+      await openArchivePdf(exam.file, `Chemie ${exam.year} · ${exam.term} · Vorschlag ${exam.proposal}`)
     } catch {
-      target?.close()
       setError(`Das PDF zu ${exam.year} ${exam.term} ${exam.proposal} konnte nicht geöffnet werden. Ist es im Archivspeicher hochgeladen?`)
     }
     setOpening(null)
   }
 
   return <div className="archive-page">
+    {viewer}
     <div className="eyebrow"><span className="eyebrow-line"/> ABITURARCHIV</div>
     <h1 className="archive-heading">Abiturarchiv</h1>
     <p className="archive-intro">Hessische Chemie-LK-Prüfungen 2007–2025, jede Prüfung einzeln mit Themen aus der eigenen Auswertung. Das zeigt historische Vorkommen, nicht welche Inhalte im aktuellen Abitur verbindlich sind; dafür gelten KCGO und der jeweilige Abiturerlass.</p>

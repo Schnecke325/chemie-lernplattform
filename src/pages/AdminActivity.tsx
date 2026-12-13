@@ -56,7 +56,7 @@ export function describeAgent(agent: string | null): string {
 }
 
 /** Kurzinfo zu den Geräten eines Kontos; aufklappbar mit Liste und „Alle Geräte abmelden“. */
-export function DeviceInfo({ userId, isAdmin, activity, onChanged }: { userId: string; isAdmin: boolean; activity?: Activity; onChanged: () => void }) {
+export function DeviceInfo({ userId, isAdmin, limit, activity, onChanged }: { userId: string; isAdmin: boolean; limit: number; activity?: Activity; onChanged: () => void }) {
   const [open, setOpen] = useState(false)
   const [devices, setDevices] = useState<Device[] | null>(null)
   const [error, setError] = useState<string | null>(null)
@@ -80,7 +80,7 @@ export function DeviceInfo({ userId, isAdmin, activity, onChanged }: { userId: s
 
   return <div className="device-info">
     <button type="button" className="device-toggle" aria-expanded={open} onClick={() => { setOpen(!open); if (!open) void load() }}>
-      Geräte: {activity.devices}{isAdmin ? ' (ohne Limit)' : ' / 3'} · {activity.logins7d} {activity.logins7d === 1 ? 'Anmeldung' : 'Anmeldungen'} in 7 Tagen
+      Geräte: {activity.devices}{isAdmin ? ' (ohne Limit)' : ` / ${limit}`} · {activity.logins7d} {activity.logins7d === 1 ? 'Anmeldung' : 'Anmeldungen'} in 7 Tagen
     </button>
     {open && <div className="device-panel">
       {error && <p className="account-message is-error">{error}</p>}

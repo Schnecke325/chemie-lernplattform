@@ -21,7 +21,14 @@ export default function AdminPage({ subject }: { subject: SubjectId }) {
   return <UserAdmin self={admin} onSelfChanged={refreshProfile} subject={subject}/>
 }
 
-interface UserValues { display_name: string; valid_until: string | null; is_admin: boolean; can_view_archive: boolean }
+interface UserValues { display_name: string; valid_until: string | null; is_admin: boolean; can_view_archive: boolean; max_devices: number }
+
+/** Standard-Geräte-Limit neuer Konten (wie in der Datenbank). */
+const defaultMaxDevices = 3
+
+const saveError = (message: string) => message.includes('max_devices')
+  ? 'Das Geräte-Limit kann erst gespeichert werden, wenn die Migration 20261213120000_device_limit_per_account.sql ausgeführt ist.'
+  : message.includes('Admin-Konto') ? 'Mindestens ein gültiges Admin-Konto muss bestehen bleiben.' : 'Die Änderung konnte nicht gespeichert werden.'
 interface IssuedCode { name: string; username: string; code: string }
 
 function UserAdmin({ self, onSelfChanged, subject }: { self: Profile; onSelfChanged: () => Promise<void>; subject: SubjectId }) {
@@ -47,8 +54,15 @@ function UserAdmin({ self, onSelfChanged, subject }: { self: Profile; onSelfChan
       const result = await callAdminFunction<{ profile: Profile; code: string }>({
         action: 'create', displayName: values.display_name, validUntil: values.valid_until, isAdmin: values.is_admin, canViewArchive: values.can_view_archive,
       })
+      // Die Edge Function kennt das Geräte-Limit nicht; abweichende Werte werden danach gesetzt.
+      let limitError: string | null = null
+      if (values.max_devices !== defaultMaxDevices) {
+        const { error: limitUpdateError } = await supabase.from('profiles').update({ max_devices: values.max_devices }).eq('id', result.profile.id)
+        if (limitUpdateError) limitError = `Das Konto wurde angelegt, aber: ${saveError(limitUpdateError.message)}`
+      }
       setCreating(false)
       setIssued({ name: result.profile.display_name, username: result.profile.username, code: result.code })
+      if (limitError) setError(limitError)
       await load()
       return null
     } catch (createError) {
@@ -58,7 +72,7 @@ function UserAdmin({ self, onSelfChanged, subject }: { self: Profile; onSelfChan
 
   const update = async (user: Profile, values: UserValues) => {
     const { error: updateError } = await supabase.from('profiles').update(values).eq('id', user.id)
-    if (updateError) return updateError.message.includes('Admin-Konto') ? 'Mindestens ein gültiges Admin-Konto muss bestehen bleiben.' : 'Die Änderung konnte nicht gespeichert werden.'
+    if (updateError) return saveError(updateError.message)
     setEditingId(null)
     await load()
     if (user.id === self.id) await onSelfChanged()
@@ -120,7 +134,7 @@ function UserAdmin({ self, onSelfChanged, subject }: { self: Profile; onSelfChan
 
     {creating && <section className="admin-panel">
       <h2>Neuer Benutzer</h2>
-      <UserForm initial={{ display_name: '', valid_until: null, is_admin: false, can_view_archive: false }} submitLabel="Anlegen und Code erzeugen" onSubmit={create} onCancel={() => setCreating(false)}/>
+      <UserForm initial={{ display_name: '', valid_until: null, is_admin: false, can_view_archive: false, max_devices: defaultMaxDevices }} submitLabel="Anlegen und Code erzeugen" onSubmit={create} onCancel={() => setCreating(false)}/>
     </section>}
 
     {error && <p className="account-message is-error" role="alert">{error}</p>}
@@ -129,7 +143,7 @@ function UserAdmin({ self, onSelfChanged, subject }: { self: Profile; onSelfChan
       {users === null && !error && <p className="admin-muted">Benutzer werden geladen …</p>}
       {users?.map((user) => <article key={user.id} className="admin-user">
         {editingId === user.id
-          ? <UserForm initial={user} submitLabel="Speichern" onSubmit={(values) => update(user, values)} onCancel={() => setEditingId(null)}/>
+          ? <UserForm initial={{ ...user, max_devices: user.max_devices ?? defaultMaxDevices }} submitLabel="Speichern" onSubmit={(values) => update(user, values)} onCancel={() => setEditingId(null)}/>
           : <>
             <div className="admin-user-name">
               <strong>{user.display_name}{user.id === self.id && <span className="admin-self"> (du)</span>}</strong>
@@ -147,7 +161,7 @@ function UserAdmin({ self, onSelfChanged, subject }: { self: Profile; onSelfChan
               <button className="admin-action" disabled={busyId !== null} onClick={() => { void resetCode(user) }}>Neuer Code</button>
               <button className="admin-action is-danger" disabled={busyId !== null || user.id === self.id} title={user.id === self.id ? 'Das eigene Konto kann nicht entfernt werden.' : undefined} onClick={() => { void remove(user) }}>Entfernen</button>
             </div>
-            <DeviceInfo userId={user.id} isAdmin={user.is_admin} activity={activity?.get(user.id)} onChanged={() => { void reloadActivity() }}/>
+            <DeviceInfo userId={user.id} isAdmin={user.is_admin} limit={user.max_devices ?? defaultMaxDevices} activity={activity?.get(user.id)} onChanged={() => { void reloadActivity() }}/>
           </>}
       </article>)}
     </section>
@@ -168,6 +182,7 @@ function UserForm({ initial, submitLabel, onSubmit, onCancel }: { initial: UserV
   const [validUntil, setValidUntil] = useState(initial.valid_until ?? '')
   const [isAdmin, setIsAdmin] = useState(initial.is_admin)
   const [canViewArchive, setCanViewArchive] = useState(initial.can_view_archive)
+  const [maxDevices, setMaxDevices] = useState(initial.max_devices)
   const [error, setError] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
   const today = todayBerlin()
@@ -178,7 +193,7 @@ function UserForm({ initial, submitLabel, onSubmit, onCancel }: { initial: UserV
     if (!trimmed || trimmed.length > 80) { setError('Bitte einen Namen mit höchstens 80 Zeichen angeben.'); return }
     if (validUntil && validUntil < today && validUntil !== initial.valid_until) { setError('Das Ablaufdatum darf nicht in der Vergangenheit liegen.'); return }
     setBusy(true)
-    setError(await onSubmit({ display_name: trimmed, valid_until: validUntil || null, is_admin: isAdmin, can_view_archive: canViewArchive }))
+    setError(await onSubmit({ display_name: trimmed, valid_until: validUntil || null, is_admin: isAdmin, can_view_archive: canViewArchive, max_devices: maxDevices }))
     setBusy(false)
   }
 
@@ -188,6 +203,11 @@ function UserForm({ initial, submitLabel, onSubmit, onCancel }: { initial: UserV
     </label>
     <label className="account-field">Zugang gültig bis (leer = unbefristet)
       <input type="date" value={validUntil} min={today} onChange={(event) => setValidUntil(event.target.value)}/>
+    </label>
+    <label className="account-field">Höchstens gleichzeitig angemeldete Geräte{isAdmin && ' (gilt nicht für Admins)'}
+      <select value={maxDevices} onChange={(event) => setMaxDevices(Number(event.target.value))}>
+        {Array.from({ length: 10 }, (_, index) => index + 1).map((count) => <option key={count} value={count}>{count}{count === defaultMaxDevices ? ' (Standard)' : ''}</option>)}
+      </select>
     </label>
     <label className="admin-check"><input type="checkbox" checked={canViewArchive} onChange={(event) => setCanViewArchive(event.target.checked)}/> darf das Abiturarchiv sehen</label>
     <label className="admin-check"><input type="checkbox" checked={isAdmin} onChange={(event) => setIsAdmin(event.target.checked)}/> ist Admin (darf Benutzer verwalten)</label>

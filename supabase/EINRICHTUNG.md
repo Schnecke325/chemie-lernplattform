@@ -124,6 +124,7 @@ Neue Funktionen bringen eigene SQL-Dateien mit. Sie werden im SQL Editor (neue, 
 | `20261104170000_comments.sql` | Diskussion zu Aufgaben |
 | `20261104180000_devices_activity.sql` | Geräte-Limit (3 je Konto, Admins ausgenommen) und Aktivitätsstatus |
 | `20261104190000_activity_last_sign_in.sql` | Letzte Anmeldung als Ersatz, solange noch keine Aktivität erfasst ist |
+| `20261213120000_device_limit_per_account.sql` | Geräte-Limit je Konto einstellbar (1–10, Standard 3); ohne sie lässt sich in der Benutzerverwaltung nichts speichern |
 
 Ob K2 eingerichtet ist, zeigt diese Abfrage; sie muss ohne Fehler laufen:
 
@@ -163,6 +164,12 @@ select count(*) from auth.sessions;
 ```
 
 Meldet sie fehlende Rechte, bitte die Fehlermeldung weitergeben; dann muss das Limit anders umgesetzt werden.
+
+Ob das Limit je Konto eingerichtet ist, zeigt diese Abfrage; sie muss für jedes Konto eine Zahl zwischen 1 und 10 liefern:
+
+```sql
+select username, max_devices from public.profiles;
+```
 
 ## Lokale Entwicklung (optional)
 

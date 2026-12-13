@@ -1,0 +1,18 @@
+.pdf-protected{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;background:#0b0f14;color:var(--text);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.pdf-protected-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;border-bottom:1px solid #1f2830;background:#11171e}
+.pdf-protected-bar strong{font:600 14px var(--display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pdf-protected-tools{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.pdf-protected-tools span{min-width:46px;text-align:center;font:11px var(--mono);color:#8995a0}
+.pdf-protected-tools button{min-width:32px;padding:6px 10px;border:1px solid #2a3540;border-radius:7px;background:#151d25;color:var(--text);font:13px var(--display);cursor:pointer}
+.pdf-protected-tools button:disabled{opacity:.4;cursor:not-allowed}
+.pdf-protected-tools .pdf-protected-close{border-color:#315449;color:#a9decb}
+.pdf-protected-scroll{flex:1;overflow:auto;padding:16px;transition:filter .15s}
+.pdf-protected-scroll.is-paused{filter:blur(18px)}
+.pdf-protected-pages{display:flex;flex-direction:column;align-items:center;gap:14px;width:max-content;min-width:100%}
+.pdf-protected-pages canvas{display:block;max-width:none;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.4);pointer-events:none}
+.pdf-protected-loading{text-align:center;color:#8995a0;font-size:13px}
+.pdf-protected-pause{position:absolute;inset:auto 50% 50% auto;transform:translate(50%,50%);padding:14px 18px;border:1px solid #315449;border-radius:10px;background:#10201c;color:#a9decb;font:13px var(--display);cursor:pointer}
+.pdf-protected-note{margin:0;padding:6px 16px;border-top:1px solid #1f2830;color:#8995a0;font:10px var(--mono);text-align:center}
+@media(max-width:600px){.pdf-protected-bar{padding:8px 10px}.pdf-protected-bar strong{font-size:12px}.pdf-protected-scroll{padding:10px 6px}}
+/* Beim Drucken bleibt die Seite leer, solange die geschützte Ansicht offen ist. */
+@media print{html.pdf-protected-open body{display:none!important}}

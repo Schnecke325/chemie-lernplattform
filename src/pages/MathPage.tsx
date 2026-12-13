@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { accountsEnabled, useAdminProfile, useCanViewArchive } from '../account/AccountContext'
+import { useArchivePdfOpener } from '../components/ArchivePdfOpener'
 import { AppShell } from '../components/AppShell'
 import { SoonPage } from '../components/SoonPage'
 import archiveData from '../content/math-archive.json'
@@ -99,24 +100,20 @@ function MathArchive() {
   const missing = uploaded ? files.filter((file) => !uploaded.has(file.file)) : []
   const fileLabel = (file: MathFile) => `${file.year} ${termLabels[file.term]}, ${file.cover ? 'Deckblatt' : `Vorschlag ${file.proposal}`}`
 
+  const { open: openArchivePdf, viewer } = useArchivePdfOpener()
   const openPdf = async (file: MathFile) => {
     setError(null)
     setOpening(file.id)
-    // Fenster sofort öffnen, sonst blockieren Browser das Pop-up nach dem Warten auf den Link
-    const target = window.open('', '_blank')
     try {
-      const { signedArchiveUrl } = await import('../practice/remote')
-      const url = await signedArchiveUrl(`${folder}/${file.file}`)
-      if (target) target.location.href = url
-      else window.location.href = url
+      await openArchivePdf(`${folder}/${file.file}`, `Mathe ${file.course} ${fileLabel(file)}`)
     } catch {
-      target?.close()
       setError(`Das PDF zu ${fileLabel(file)} konnte nicht geöffnet werden. Ist es im Archivspeicher unter ${folder}/ hochgeladen?`)
     }
     setOpening(null)
   }
 
   return <div className="archive-page">
+    {viewer}
     <div className="eyebrow"><span className="eyebrow-line"/> ABITURARCHIV</div>
     <h1 className="archive-heading">Mathe-Abiturarchiv</h1>
     <p className="archive-intro">Hessische Mathematik-Prüfungen, nach Termin gruppiert, jeder Vorschlag einzeln mit Sachgebiet und zugelassenen Rechnern. Ältere Prüfungen nennen den wissenschaftlich-technischen Taschenrechner „TR“; er ist hier als WTR geführt. Das zeigt historische Prüfungen, nicht welche Inhalte im aktuellen Abitur verbindlich sind; dafür gelten KCGO und der jeweilige Abiturerlass.</p>
