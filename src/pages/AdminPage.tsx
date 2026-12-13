@@ -23,8 +23,8 @@ export default function AdminPage({ subject }: { subject: SubjectId }) {
 
 interface UserValues { display_name: string; valid_until: string | null; is_admin: boolean; can_view_archive: boolean; max_devices: number }
 
-/** Standard-Geräte-Limit neuer Konten (wie in der Datenbank). */
-const defaultMaxDevices = 3
+/** Standard-Geräte-Limit neuer Konten (wie in der Datenbank, seit 13.12.2026). */
+const defaultMaxDevices = 2
 
 const saveError = (message: string) => message.includes('max_devices')
   ? 'Das Geräte-Limit kann erst gespeichert werden, wenn die Migration 20261213120000_device_limit_per_account.sql ausgeführt ist.'
@@ -54,9 +54,9 @@ function UserAdmin({ self, onSelfChanged, subject }: { self: Profile; onSelfChan
       const result = await callAdminFunction<{ profile: Profile; code: string }>({
         action: 'create', displayName: values.display_name, validUntil: values.valid_until, isAdmin: values.is_admin, canViewArchive: values.can_view_archive,
       })
-      // Die Edge Function kennt das Geräte-Limit nicht; abweichende Werte werden danach gesetzt.
+      // Die Edge Function kennt das Geräte-Limit nicht; der gewählte Wert wird danach gesetzt.
       let limitError: string | null = null
-      if (values.max_devices !== defaultMaxDevices) {
+      if (values.max_devices !== result.profile.max_devices) {
         const { error: limitUpdateError } = await supabase.from('profiles').update({ max_devices: values.max_devices }).eq('id', result.profile.id)
         if (limitUpdateError) limitError = `Das Konto wurde angelegt, aber: ${saveError(limitUpdateError.message)}`
       }

@@ -126,6 +126,7 @@ Neue Funktionen bringen eigene SQL-Dateien mit. Sie werden im SQL Editor (neue, 
 | `20261104190000_activity_last_sign_in.sql` | Letzte Anmeldung als Ersatz, solange noch keine Aktivität erfasst ist |
 | `20261213120000_device_limit_per_account.sql` | Geräte-Limit je Konto einstellbar (1–10, Standard 3); ohne sie lässt sich in der Benutzerverwaltung nichts speichern |
 | `20261213140000_device_requests_location.sql` | Geräteanfragen statt Verdrängen, Einzel-Abmelden, ungefährer Standort für Archiv-Konten |
+| `20261213160000_default_two_devices.sql` | Standard-Geräte-Limit neuer Konten 2 statt 3 (bestehende Konten unverändert) |
 
 Ob K2 eingerichtet ist, zeigt diese Abfrage; sie muss ohne Fehler laufen:
 
