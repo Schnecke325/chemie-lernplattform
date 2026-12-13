@@ -73,10 +73,22 @@
         "auswerten",
         "ableiten"
       ]
+    },
+    {
+      "id": "chem.q3.1.applications.goal.contact",
+      "statement": "Ich kann die Bedingungen des Kontaktverfahrens mit Gleichgewichtslage, Reaktionsgeschwindigkeit und technischen Gesichtspunkten begründen.",
+      "competencies": [
+        "S",
+        "B"
+      ],
+      "operators": [
+        "formulieren",
+        "begründen"
+      ]
     }
   ],
   "introduction": "Gleichgewichte sind nicht nur ein Modell im Unterricht. Sie helfen, technische Synthesen und organische Reaktionen zu verstehen. In der Industrie zählt dabei nicht nur die theoretisch mögliche Ausbeute. Auch Reaktionsgeschwindigkeit, Energiebedarf, Druck, Sicherheit und Produkttrennung spielen eine Rolle.",
-  "explanation": "### 1. Ammoniaksynthese\n\nDie Ammoniaksynthese lautet N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g) mit ΔH = −92 kJ·mol⁻¹. Die Hinreaktion ist exotherm. Eine Druckerhöhung begünstigt die Produktseite, weil dort weniger Gasteilchen vorliegen. Eine niedrige Temperatur begünstigt das Gleichgewicht ebenfalls, verlangsamt aber die Reaktion.\n\nTechnische Bedingungen sind deshalb ein Kompromiss. Katalysatoren beschleunigen die Einstellung des Gleichgewichts, verändern aber seine Lage nicht. Wird Ammoniak abgetrennt, verschiebt sich das System zur Produktseite. Nicht umgesetzte Edukte können in einem technischen Prozess zurückgeführt werden.\n\n### 2. Das Haber-Bosch-Verfahren als Kreisprozess\n\nIm Haber-Bosch-Verfahren strömt das Gasgemisch bei erhöhter Temperatur und hohem Druck über einen Eisenkatalysator. Bei jedem Durchgang wird nur ein kleiner Teil der Edukte zu Ammoniak umgesetzt; das Gleichgewicht wird im Reaktor nicht vollständig erreicht. Das Gemisch wird anschließend gekühlt, bis Ammoniak flüssig wird und sich abtrennen lässt. Stickstoff und Wasserstoff werden mit frischem Gas gemischt und erneut in den Reaktor geleitet. So wird das Edukt über viele Durchgänge fast vollständig genutzt, obwohl der Umsatz pro Durchgang gering ist.\n\nDer Wasserstoff stammt heute überwiegend aus Erdgas (Dampfreformierung). Dabei entsteht Kohlenstoffdioxid, weshalb die Ammoniaksynthese einen erheblichen Teil der CO₂-Emissionen der chemischen Industrie verursacht. Ammoniak ist Grundstoff für Düngemittel; ohne das Verfahren könnte ein großer Teil der Weltbevölkerung nicht ernährt werden. Wasserstoff aus Elektrolyse mit erneuerbarem Strom ist eine mögliche Alternative.\n\n### 3. Estergleichgewicht\n\nDie Veresterung einer Carbonsäure mit einem Alkanol ist umkehrbar: Säure + Alkanol ⇌ Ester + Wasser. Ein Überschuss eines Edukts oder die Entfernung eines Produkts kann die Estermenge erhöhen. Welche Maßnahme geeignet ist, hängt unter anderem von Siedepunkten, Löslichkeit und Sicherheit ab. Eine Säure wie Schwefelsäure katalysiert die Reaktion und beschleunigt die Einstellung des Gleichgewichts.\n\nFür die Bildung von Ethansäureethylester aus Ethansäure und Ethanol beträgt Kc etwa 4. Setzt man je 1 mol der Edukte ein, liegen im Gleichgewicht etwa 2/3 mol Ester vor. Mit dem Massenwirkungsgesetz lässt sich berechnen, wie stark ein Überschuss die Ausbeute erhöht. Weil auf beiden Seiten gleich viele Teilchen stehen, kürzt sich das Volumen heraus, und du kannst direkt mit Stoffmengen rechnen.\n\n### 4. Ausbeute, Geschwindigkeit und Betrieb\n\nDas Gleichgewicht beschreibt die Zusammensetzung im Gleichgewicht, nicht wie schnell es erreicht wird. Höhere Temperatur kann eine Reaktion schneller machen; ob sie zugleich den Gleichgewichtsumsatz erhöht, hängt von der Reaktionsenthalpie ab. Druck beeinflusst vor allem Gasgleichgewichte. Ein Katalysator verändert die Reaktionsgeschwindigkeit, nicht die Gleichgewichtslage.\n\n### 5. Technische Bewertung\n\nVergleiche Prozessbedingungen mit mehreren Kriterien: Gleichgewichtsausbeute, Reaktionszeit, Durchsatz, Energiebedarf, Druck, Trennaufwand, Sicherheit und Rohstoffnutzung. Daten aus Aufgabenmaterial können zeigen, dass die Bedingung mit der höchsten Gleichgewichtsausbeute nicht automatisch das wirtschaftlich oder ökologisch beste Verfahren ergibt. Hoher Druck erhöht zum Beispiel die Ausbeute, erfordert aber stabile Anlagen und viel Energie für die Verdichtung. Begründe dein Urteil mit den vorgegebenen Kriterien und nenne Unsicherheiten.",
+  "explanation": "### 1. Ammoniaksynthese\n\nDie Ammoniaksynthese lautet N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g) mit ΔH = −92 kJ·mol⁻¹. Die Hinreaktion ist exotherm. Eine Druckerhöhung begünstigt die Produktseite, weil dort weniger Gasteilchen vorliegen. Eine niedrige Temperatur begünstigt das Gleichgewicht ebenfalls, verlangsamt aber die Reaktion.\n\nTechnische Bedingungen sind deshalb ein Kompromiss. Katalysatoren beschleunigen die Einstellung des Gleichgewichts, verändern aber seine Lage nicht. Wird Ammoniak abgetrennt, verschiebt sich das System zur Produktseite. Nicht umgesetzte Edukte können in einem technischen Prozess zurückgeführt werden.\n\n### 2. Das Haber-Bosch-Verfahren als Kreisprozess\n\nIm Haber-Bosch-Verfahren strömt das Gasgemisch bei erhöhter Temperatur und hohem Druck über einen Eisenkatalysator. Bei jedem Durchgang wird nur ein kleiner Teil der Edukte zu Ammoniak umgesetzt; das Gleichgewicht wird im Reaktor nicht vollständig erreicht. Das Gemisch wird anschließend gekühlt, bis Ammoniak flüssig wird und sich abtrennen lässt. Stickstoff und Wasserstoff werden mit frischem Gas gemischt und erneut in den Reaktor geleitet. So wird das Edukt über viele Durchgänge fast vollständig genutzt, obwohl der Umsatz pro Durchgang gering ist.\n\nDer Wasserstoff stammt heute überwiegend aus Erdgas (Dampfreformierung). Dabei entsteht Kohlenstoffdioxid, weshalb die Ammoniaksynthese einen erheblichen Teil der CO₂-Emissionen der chemischen Industrie verursacht. Ammoniak ist Grundstoff für Düngemittel; ohne das Verfahren könnte ein großer Teil der Weltbevölkerung nicht ernährt werden. Wasserstoff aus Elektrolyse mit erneuerbarem Strom ist eine mögliche Alternative.\n\n### 3. Estergleichgewicht\n\nDie Veresterung einer Carbonsäure mit einem Alkanol ist umkehrbar: Säure + Alkanol ⇌ Ester + Wasser. Ein Überschuss eines Edukts oder die Entfernung eines Produkts kann die Estermenge erhöhen. Welche Maßnahme geeignet ist, hängt unter anderem von Siedepunkten, Löslichkeit und Sicherheit ab. Eine Säure wie Schwefelsäure katalysiert die Reaktion und beschleunigt die Einstellung des Gleichgewichts.\n\nFür die Bildung von Ethansäureethylester aus Ethansäure und Ethanol beträgt Kc etwa 4. Setzt man je 1 mol der Edukte ein, liegen im Gleichgewicht etwa 2/3 mol Ester vor. Mit dem Massenwirkungsgesetz lässt sich berechnen, wie stark ein Überschuss die Ausbeute erhöht. Weil auf beiden Seiten gleich viele Teilchen stehen, kürzt sich das Volumen heraus, und du kannst direkt mit Stoffmengen rechnen.\n\n### 4. Ausbeute, Geschwindigkeit und Betrieb\n\nDas Gleichgewicht beschreibt die Zusammensetzung im Gleichgewicht, nicht wie schnell es erreicht wird. Höhere Temperatur kann eine Reaktion schneller machen; ob sie zugleich den Gleichgewichtsumsatz erhöht, hängt von der Reaktionsenthalpie ab. Druck beeinflusst vor allem Gasgleichgewichte. Ein Katalysator verändert die Reaktionsgeschwindigkeit, nicht die Gleichgewichtslage.\n\n### 5. Technische Bewertung\n\nVergleiche Prozessbedingungen mit mehreren Kriterien: Gleichgewichtsausbeute, Reaktionszeit, Durchsatz, Energiebedarf, Druck, Trennaufwand, Sicherheit und Rohstoffnutzung. Daten aus Aufgabenmaterial können zeigen, dass die Bedingung mit der höchsten Gleichgewichtsausbeute nicht automatisch das wirtschaftlich oder ökologisch beste Verfahren ergibt. Hoher Druck erhöht zum Beispiel die Ausbeute, erfordert aber stabile Anlagen und viel Energie für die Verdichtung. Begründe dein Urteil mit den vorgegebenen Kriterien und nenne Unsicherheiten.\n\n### 6. Kontaktverfahren: Schwefeltrioxid für die Schwefelsäure\n\nSchwefelsäure wird technisch über das Kontaktverfahren hergestellt. Zuerst verbrennt man Schwefel zu Schwefeldioxid: S + O₂ → SO₂. Der Schlüsselschritt ist die Oxidation zu Schwefeltrioxid an einem Katalysator: 2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g) mit ΔH = −198 kJ·mol⁻¹. Kc = c(SO₃)² / (c(SO₂)² · c(O₂)).\n\nNach Le Chatelier begünstigt eine niedrige Temperatur die exotherme Hinreaktion. Der Katalysator Vanadium(V)-oxid V₂O₅ arbeitet aber erst ab etwa 400 °C ausreichend schnell. Man wählt deshalb einen Kompromiss um 400–450 °C am Eintritt. Weil sich das Gas bei der Reaktion erwärmt, verteilt man den Katalysator auf mehrere Schichten und kühlt das Gas zwischen ihnen. Auf der Produktseite stehen 2 statt 3 Gasteilchen, höherer Druck würde die Ausbeute also erhöhen. Technisch genügt ein nur wenig erhöhter Druck, weil der Umsatz bereits hoch ist und das Verdichten viel Energie kostet. Sauerstoff wird als Luft im Überschuss zugeführt.\n\nBeim Doppelkontaktverfahren wird das gebildete SO₃ nach den ersten Katalysatorschichten aus dem Gas entfernt. Das verbleibende Gemisch enthält dann kaum Produkt, das Gleichgewicht stellt sich an den folgenden Schichten neu ein, und weiteres SO₂ reagiert. So steigt der Gesamtumsatz auf über 99,5 %, und es gelangt weniger Schwefeldioxid in die Abluft.\n\nSO₃ wird nicht direkt in Wasser eingeleitet, weil die stark exotherme Reaktion einen schwer abscheidbaren Schwefelsäurenebel bildet. Man absorbiert es in konzentrierter Schwefelsäure zu Dischwefelsäure (Oleum) und verdünnt diese anschließend mit Wasser: SO₃ + H₂SO₄ → H₂S₂O₇ und H₂S₂O₇ + H₂O → 2 H₂SO₄.",
   "fundamentals": [
     {
       "term": "Gleichgewichtsausbeute",
@@ -101,6 +113,14 @@
     {
       "term": "Umsatz pro Durchgang",
       "explanation": "Anteil der Edukte, der bei einem einzelnen Durchlauf durch den Reaktor umgesetzt wird; kann durch Rückführung ausgeglichen werden."
+    },
+    {
+      "term": "Kontaktverfahren",
+      "explanation": "Technische Herstellung von Schwefelsäure; Kernschritt ist die katalysierte Oxidation von SO₂ zu SO₃ an V₂O₅."
+    },
+    {
+      "term": "Doppelkontaktverfahren",
+      "explanation": "Kontaktverfahren mit Zwischenabsorption des gebildeten SO₃; erhöht den Gesamtumsatz und senkt die SO₂-Emission."
     }
   ],
   "equations": [
@@ -128,6 +148,21 @@
       "id": "chem.q3.1.applications.eq.reforming",
       "notation": "CH₄ + H₂O → CO + 3 H₂;  CO + H₂O → CO₂ + H₂",
       "explanation": "Dampfreformierung von Methan und Konvertierung; liefert Wasserstoff für die Ammoniaksynthese und setzt CO₂ frei."
+    },
+    {
+      "id": "chem.q3.1.applications.eq.contact",
+      "notation": "2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g);  ΔH = −198 kJ·mol⁻¹",
+      "explanation": "Exotherme Gasreaktion mit Abnahme der Gasteilchenzahl von 3 auf 2."
+    },
+    {
+      "id": "chem.q3.1.applications.eq.contact-kc",
+      "notation": "Kc = c(SO₃)² / (c(SO₂)² · c(O₂))",
+      "explanation": "MWG-Ausdruck für die Schwefeltrioxidbildung."
+    },
+    {
+      "id": "chem.q3.1.applications.eq.oleum",
+      "notation": "SO₃ + H₂SO₄ → H₂S₂O₇;  H₂S₂O₇ + H₂O → 2 H₂SO₄",
+      "explanation": "Absorption über Dischwefelsäure statt direkter Reaktion mit Wasser."
     }
   ],
   "equationNote": "Technische Prozessbewertung benötigt Materialdaten. Nutze keine pauschalen Optimalwerte, wenn Temperatur, Druck oder Zielgrößen nicht angegeben sind.",
@@ -200,7 +235,8 @@
   "typicalTaskTypes": [
     "AFB I: Reaktionsgleichung, Wärmeeffekt und Prozessgrößen benennen.",
     "AFB II: Gleichgewichtsdaten und technische Bedingungen mit dem MWG auswerten.",
-    "AFB III: Prozessoptionen hinsichtlich Umsatz, Geschwindigkeit, Ressourcen und Sicherheit kriteriengeleitet beurteilen."
+    "AFB III: Prozessoptionen hinsichtlich Umsatz, Geschwindigkeit, Ressourcen und Sicherheit kriteriengeleitet beurteilen.",
+    "AFB II: Bedingungen des Kontaktverfahrens mit Le Chatelier und Reaktionsgeschwindigkeit begründen; Kc der SO₃-Bildung berechnen."
   ],
   "tipsAndErrors": [
     {
@@ -218,10 +254,14 @@
     {
       "tip": "Prüfe bei quadratischen Gleichungen im MWG, welche Lösung chemisch möglich ist.",
       "commonError": "Eine Lösung wird übernommen, bei der mehr Produkt entsteht, als Edukt eingesetzt wurde."
+    },
+    {
+      "tip": "Trenne beim Kontaktverfahren die Begründung für die Temperatur (Geschwindigkeit und Katalysator) von der Begründung für die Ausbeute (Gleichgewichtslage).",
+      "commonError": "Die Temperatur von etwa 420 °C wird damit begründet, dass sie das Gleichgewicht nach rechts verschiebt."
     }
   ],
   "review": {
-    "sourceCheckedOn": "2026-10-31"
+    "sourceCheckedOn": "2026-12-13"
   },
   "exerciseIds": [
     "chem.q3.1.applications.exercise.basic-haber",
@@ -229,7 +269,9 @@
     "chem.q3.1.applications.exercise.standard-conditions",
     "chem.q3.1.applications.exercise.standard-ester",
     "chem.q3.1.applications.exercise.transfer-evaluate",
-    "chem.q3.1.applications.exercise.transfer-mw"
+    "chem.q3.1.applications.exercise.transfer-mw",
+    "chem.q3.1.applications.exercise.standard-contact",
+    "chem.q3.1.applications.exercise.standard-contact-kc"
   ],
   "selfTestIds": [
     "chem.q3.1.applications.selftest.haber",

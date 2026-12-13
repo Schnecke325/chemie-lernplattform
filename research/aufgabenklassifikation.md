@@ -1,6 +1,6 @@
 # Aufgabenklassifikation nach AFB und Aufgabentyp
 
-Stand: 02.11.2026. Dieses Dokument legt fest, nach welchen Regeln die Aufgaben in `src/content/exercises.json` die Felder `afb` und `taskType` erhalten, und dokumentiert jede Einstufung mit Begründung. Freigegeben wurde das Vorgehen am 02.11.2026 (Pilot zuerst, dann übrige Kapitel, Veröffentlichung erst nach vollständiger Klassifizierung).
+Stand: 13.12.2026 (Ergänzungen; Grundklassifizierung vom 02.11.2026). Dieses Dokument legt fest, nach welchen Regeln die Aufgaben in `src/content/exercises.json` die Felder `afb` und `taskType` erhalten, und dokumentiert jede Einstufung mit Begründung. Freigegeben wurde das Vorgehen am 02.11.2026 (Pilot zuerst, dann übrige Kapitel, Veröffentlichung erst nach vollständiger Klassifizierung).
 
 Die Klassifizierung beschreibt die Aufgaben. Sie ist keine Bewertung ihrer Qualität und kein Beleg dafür, dass eine Aufgabe in dieser Form im Abitur vorkommt.
 
@@ -686,6 +686,39 @@ Eingestuft am 02.11.2026 nach denselben Regeln auf dem bereinigten Aufgabenbesta
 | `selftest.3` | Fairer Vergleich | begründen | begründen (Fragesatz „Warum …“) | **II** | frei | Schwerpunkt von begründen. |
 
 
+## Ergänzungen vom 13.12.2026 (20 Aufgaben)
+
+Neue Lernseite `chem.q3.1.solubility` und Ergänzungen in fünf bestehenden Lernseiten (Nutzerauftrag vom 13.12.2026). Eingestuft nach denselben Regeln; die Operator-Metadaten wurden passend zum Aufgabentext angelegt. Ergebnis: AFB I 6, AFB II 13, AFB III 1. Typen: frei 10, mehrteilig 6, numerisch 4.
+
+| Aufgabe | Titel | Operatoren (Metadaten) | Maßgeblicher Operator | AFB | Typ | Begründung / Hinweis |
+|---|---|---|---|---|---|---|
+| **chem.q3.1.solubility** |  |  |  |  |  |  |
+| `exercise.basic-expression` | KL-Ausdrücke aufstellen | formulieren | formulieren | **II** | mehrteilig | Drei nummerierte Fälle; Schwerpunkt von formulieren. |
+| `exercise.basic-agcl` | Löslichkeit von Silberchlorid | berechnen | berechnen | **I** | numerisch | Einsetzen in das auf der Lernseite gezeigte Verfahren. |
+| `exercise.standard-caf2` | Löslichkeit von Calciumfluorid | berechnen | berechnen | **I** | numerisch | Der Ansatz KL = 4L³ ist auf der Lernseite hergeleitet; Anwendung im gelernten Zusammenhang. |
+| `exercise.standard-precipitation` | Fällung vorhersagen | berechnen, entscheiden | entscheiden mit Begründung | **II** | mehrteilig | Zwei Fälle mit Rechnung und begründeter Entscheidung. |
+| `exercise.transfer-common-ion` | Silberchlorid in Kochsalzlösung | berechnen, vergleichen, erklären | erklären | **II** | mehrteilig | Rechnung mit Näherung und Erklärung nach Le Chatelier; Schwerpunkt von erklären. |
+| `exercise.transfer-compare` | Aussage zur Löslichkeit prüfen | beurteilen, berechnen | beurteilen | **III** | mehrteilig | Begründetes Urteil über eine Aussage; beurteilen ist nur AFB III. Rechenauftrag und Urteil verbunden. |
+| `selftest.solid` | Feststoff im KL-Ausdruck | begründen | begründen (Fragesatz „Warum …“) | **II** | frei | Schwerpunkt von begründen. |
+| `selftest.q` | Ionenprodukt größer als KL | angeben | angeben (Fragesatz) | **I** | frei | Wiedergabe. |
+| `selftest.common-ion` | Natriumchlorid zugeben | angeben | angeben (Fragesatz) | **I** | frei | Wiedergabe. |
+| **chem.q3.1.mwg** |  |  |  |  |  |  |
+| `exercise.standard-derivation` | MWG aus Geschwindigkeiten herleiten | herleiten, erklären | herleiten / erklären | **II** | mehrteilig | Zwei nummerierte Teilaufträge; Schwerpunkt von herleiten und erklären. |
+| `exercise.standard-kp` | Kp eines Gasgleichgewichts | berechnen | berechnen | **I** | numerisch | Einsetzen in das MWG mit Partialdrücken. |
+| **chem.q3.1.applications** |  |  |  |  |  |  |
+| `exercise.standard-contact` | Bedingungen beim Kontaktverfahren | formulieren, begründen, erklären | begründen / erklären | **II** | mehrteilig | Drei nummerierte Teilaufträge; Schwerpunkt II. |
+| `exercise.standard-contact-kc` | Kc der Schwefeltrioxidbildung | berechnen | berechnen | **I** | numerisch | Einsetzen in einen gegebenen MWG-Ausdruck. |
+| **chem.q2.2.polycondensation-polyaddition** |  |  |  |  |  |  |
+| `exercise.7` | Aufschäumen formulieren | formulieren, benennen, beschreiben | formulieren | **II** | frei | Schwerpunkt von formulieren. |
+| `exercise.8` | Harnstoffgruppen im Schaum | erklären, formulieren | erklären / formulieren | **II** | frei | Auf der Lernseite behandelter Zusammenhang; Schwerpunkt II. |
+| `selftest.4` | DABCO als Katalysator | begründen | begründen (Fragesatz „Warum …“) | **II** | frei | Schwerpunkt von begründen. |
+| **chem.q2.2.polymerization** |  |  |  |  |  |  |
+| `exercise.7` | Kettenstart mit AIBN | formulieren, begründen | formulieren / begründen | **II** | frei | Schwerpunkt II. |
+| `exercise.8` | Radikalisch oder anionisch? | vergleichen, begründen | vergleichen | **II** | frei | Vergleich nach vorgegebenen Kriterien; Schwerpunkt von vergleichen. |
+| **chem.q3.3.galvanic-cells** |  |  |  |  |  |  |
+| `exercise.standard-button-cell` | Zink-Silberoxid-Knopfzelle | formulieren, angeben | formulieren | **II** | frei | Schwerpunkt von formulieren. |
+| `exercise.transfer-leclanche` | Ausgelaufene Zink-Kohle-Batterie | erklären, begründen | erklären / begründen | **II** | frei | Schwerpunkt II. |
+
 ## Bearbeitungsmodi (`supportedModes`)
 
 Eingestuft am 02.11.2026. Der Modus gibt an, wie eine Aufgabe sinnvoll bearbeitet wird; in der Oberfläche lässt sich bei freien Aufgaben trotzdem jederzeit zwischen Tippen und Handschrift wechseln.
@@ -696,7 +729,7 @@ Eingestuft am 02.11.2026. Der Modus gibt an, wie eine Aufgabe sinnvoll bearbeite
 | `screen` und `handwriting` | Reaktionsgleichungen, Formeln, Wiederholungseinheiten, Markierungen in Formeln oder Skizzen sind zu erstellen, oder es ist ein Rechenweg nötig (alle Zahlenaufgaben). |
 | nur `screen` | Textantworten, Zuordnungen per Auswahl sowie Wissensfragen, die Gleichungen oder Formeln nur erwähnen. |
 
-Ergebnis: nur Handschrift 2, beides 95, nur Bildschirm 328.
+Ergebnis: nur Handschrift 2, beides 109, nur Bildschirm 334 (einschließlich der 20 Ergänzungen vom 13.12.2026).
 
 **Nur handschriftlich:** `chem.q1.1.bonding.exercise.basic-lewis` (Lewis-Formel von HCl), `chem.q2.1.amino-acids-peptides.exercise.basic-draw` (Ladungsbild von Alanin)
 
@@ -797,3 +830,17 @@ Ergebnis: nur Handschrift 2, beides 95, nur Bildschirm 328.
 - `chem.experimental.quantitative.exercise.standard-sulfur-dioxide`: Schwefeldioxid im Wein
 - `chem.experimental.quantitative.exercise.standard-permanganate`: Eisen(II)-Ionen mit Permanganat
 - `chem.experimental.quantitative.exercise.transfer-iodine-value`: Zwei Öle vergleichen
+- `chem.q3.1.solubility.exercise.basic-expression`: KL-Ausdrücke aufstellen
+- `chem.q3.1.solubility.exercise.basic-agcl`: Löslichkeit von Silberchlorid
+- `chem.q3.1.solubility.exercise.standard-caf2`: Löslichkeit von Calciumfluorid
+- `chem.q3.1.solubility.exercise.standard-precipitation`: Fällung vorhersagen
+- `chem.q3.1.solubility.exercise.transfer-common-ion`: Silberchlorid in Kochsalzlösung
+- `chem.q3.1.solubility.exercise.transfer-compare`: Aussage zur Löslichkeit prüfen
+- `chem.q3.1.mwg.exercise.standard-derivation`: MWG aus Geschwindigkeiten herleiten
+- `chem.q3.1.mwg.exercise.standard-kp`: Kp eines Gasgleichgewichts
+- `chem.q3.1.applications.exercise.standard-contact`: Bedingungen beim Kontaktverfahren
+- `chem.q3.1.applications.exercise.standard-contact-kc`: Kc der Schwefeltrioxidbildung
+- `chem.q2.2.polycondensation-polyaddition.exercise.7`: Aufschäumen formulieren
+- `chem.q2.2.polycondensation-polyaddition.exercise.8`: Harnstoffgruppen im Schaum
+- `chem.q2.2.polymerization.exercise.7`: Kettenstart mit AIBN
+- `chem.q3.3.galvanic-cells.exercise.standard-button-cell`: Zink-Silberoxid-Knopfzelle

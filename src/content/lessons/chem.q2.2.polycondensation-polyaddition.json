@@ -70,10 +70,22 @@
         "vergleichen",
         "beurteilen"
       ]
+    },
+    {
+      "id": "chem.q2.2.polycondensation-polyaddition.goal.foam",
+      "statement": "Ich kann das Aufschäumen von Polyurethan mit Reaktionsgleichungen erklären und die Rolle eines Amin-Katalysators beschreiben.",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "formulieren",
+        "erklären",
+        "beschreiben"
+      ]
     }
   ],
   "introduction": "PET-Flaschen, Nylonstrümpfe und Schaumstoffmatratzen haben eines gemeinsam: Ihre Monomere besitzen keine C=C-Doppelbindung, sondern funktionelle Gruppen an beiden Enden. Wenn diese Gruppen miteinander reagieren, wächst Schritt für Schritt eine Kette. Ob dabei ein kleines Molekül frei wird, unterscheidet Polykondensation und Polyaddition.",
-  "explanation": "### 1. Funktionelle Gruppen als Voraussetzung\n\nDamit eine Kette wachsen kann, muss jedes Monomer mindestens zwei reaktionsfähige funktionelle Gruppen tragen: eine, um an die Kette anzuknüpfen, und eine, an der das nächste Monomer anknüpft. Monomere mit genau zwei Gruppen ergeben lineare Ketten. Hat ein Teil der Monomere drei oder mehr Gruppen, verzweigen sich die Ketten und es kann ein räumliches Netzwerk entstehen. Anders als bei der Polymerisation wachsen die Ketten hier stufenweise: Zuerst bilden sich kurze Bruchstücke, die sich dann zu immer längeren Ketten verbinden.\n\n### 2. Polykondensation: Polyester\n\nBei der Polykondensation reagieren funktionelle Gruppen unter Abspaltung eines kleinen Moleküls, meist Wasser. Polyester entstehen aus einem Diol und einer Dicarbonsäure. Bei jeder Esterbildung reagiert eine Hydroxygruppe mit einer Carboxygruppe; die neue Esterbindung –CO–O– verbindet die Bausteine, und ein Wassermolekül wird frei. Polyethylenterephthalat (PET) entsteht zum Beispiel aus Ethan-1,2-diol und Terephthalsäure (Benzol-1,4-dicarbonsäure). Ein einzelnes Monomer genügt, wenn es beide Gruppen trägt, etwa eine Hydroxycarbonsäure wie Milchsäure.\n\n### 3. Polykondensation: Polyamide\n\nPolyamide entstehen aus einem Diamin und einer Dicarbonsäure oder aus einer Aminocarbonsäure. Die Amino- und Carboxygruppen bilden Amidbindungen –CO–NH–, wie die Peptidbindung in Proteinen. Die Zahlen im Namen geben die C-Atome der Bausteine an: Polyamid 6,6 (Nylon) entsteht aus einem Diamin und einer Dicarbonsäure mit je sechs C-Atomen. Polyamid 6 (Perlon, in der DDR Dederon) wird technisch aus dem ringförmigen Caprolactam durch Ringöffnung hergestellt; die Kette entspricht formal der Polykondensation von 6-Aminohexansäure. Zwischen den N–H- und C=O-Gruppen benachbarter Ketten bilden sich Wasserstoffbrücken.\n\nStatt einer Carbonsäure kann man auch ein Säurechlorid einsetzen. Dann wird Chlorwasserstoff statt Wasser abgespalten. Das nutzt der bekannte Nylonseil-Versuch, bei dem sich an der Grenzfläche zweier Lösungen sofort ein Polyamidfaden bildet.\n\n### 4. Polyaddition: Polyurethane\n\nBei der Polyaddition werden funktionelle Gruppen ohne Abspaltung eines Moleküls verknüpft. Das wichtigste Beispiel sind Polyurethane aus Diisocyanaten (O=C=N–R–N=C=O) und Diolen. Das O-Atom einer Hydroxygruppe greift das positiv polarisierte C-Atom der Isocyanatgruppe an, das H-Atom der Hydroxygruppe wandert zum N-Atom. Es entsteht die Urethangruppe –NH–CO–O–. Alle Atome der Monomere finden sich im Polymer wieder. Isocyanatgruppen reagieren auch mit Wasser; dabei entsteht über eine instabile Zwischenstufe ein Amin und Kohlenstoffdioxid. Dieses Gas schäumt Polyurethan auf und wird gezielt zur Herstellung von Schaumstoffen genutzt.\n\n### 5. Die drei Reaktionstypen im Vergleich\n\nPolymerisation: Monomere mit C=C-Doppelbindung, kein Nebenprodukt, Kettenwachstum über reaktive Zwischenstufen. Polykondensation: Monomere mit mindestens zwei funktionellen Gruppen, Abspaltung eines kleinen Moleküls. Polyaddition: Monomere mit mindestens zwei funktionellen Gruppen, kein Nebenprodukt. Für die Einordnung prüfst du also zuerst die Monomere und dann die Stoffbilanz.",
+  "explanation": "### 1. Funktionelle Gruppen als Voraussetzung\n\nDamit eine Kette wachsen kann, muss jedes Monomer mindestens zwei reaktionsfähige funktionelle Gruppen tragen: eine, um an die Kette anzuknüpfen, und eine, an der das nächste Monomer anknüpft. Monomere mit genau zwei Gruppen ergeben lineare Ketten. Hat ein Teil der Monomere drei oder mehr Gruppen, verzweigen sich die Ketten und es kann ein räumliches Netzwerk entstehen. Anders als bei der Polymerisation wachsen die Ketten hier stufenweise: Zuerst bilden sich kurze Bruchstücke, die sich dann zu immer längeren Ketten verbinden.\n\n### 2. Polykondensation: Polyester\n\nBei der Polykondensation reagieren funktionelle Gruppen unter Abspaltung eines kleinen Moleküls, meist Wasser. Polyester entstehen aus einem Diol und einer Dicarbonsäure. Bei jeder Esterbildung reagiert eine Hydroxygruppe mit einer Carboxygruppe; die neue Esterbindung –CO–O– verbindet die Bausteine, und ein Wassermolekül wird frei. Polyethylenterephthalat (PET) entsteht zum Beispiel aus Ethan-1,2-diol und Terephthalsäure (Benzol-1,4-dicarbonsäure). Ein einzelnes Monomer genügt, wenn es beide Gruppen trägt, etwa eine Hydroxycarbonsäure wie Milchsäure.\n\n### 3. Polykondensation: Polyamide\n\nPolyamide entstehen aus einem Diamin und einer Dicarbonsäure oder aus einer Aminocarbonsäure. Die Amino- und Carboxygruppen bilden Amidbindungen –CO–NH–, wie die Peptidbindung in Proteinen. Die Zahlen im Namen geben die C-Atome der Bausteine an: Polyamid 6,6 (Nylon) entsteht aus einem Diamin und einer Dicarbonsäure mit je sechs C-Atomen. Polyamid 6 (Perlon, in der DDR Dederon) wird technisch aus dem ringförmigen Caprolactam durch Ringöffnung hergestellt; die Kette entspricht formal der Polykondensation von 6-Aminohexansäure. Zwischen den N–H- und C=O-Gruppen benachbarter Ketten bilden sich Wasserstoffbrücken.\n\nStatt einer Carbonsäure kann man auch ein Säurechlorid einsetzen. Dann wird Chlorwasserstoff statt Wasser abgespalten. Das nutzt der bekannte Nylonseil-Versuch, bei dem sich an der Grenzfläche zweier Lösungen sofort ein Polyamidfaden bildet.\n\n### 4. Polyaddition: Polyurethane\n\nBei der Polyaddition werden funktionelle Gruppen ohne Abspaltung eines Moleküls verknüpft. Das wichtigste Beispiel sind Polyurethane aus Diisocyanaten (O=C=N–R–N=C=O) und Diolen. Das O-Atom einer Hydroxygruppe greift das positiv polarisierte C-Atom der Isocyanatgruppe an, das H-Atom der Hydroxygruppe wandert zum N-Atom. Es entsteht die Urethangruppe –NH–CO–O–. Alle Atome der Monomere finden sich im Polymer wieder. Isocyanatgruppen reagieren auch mit Wasser; dabei entsteht über eine instabile Zwischenstufe ein Amin und Kohlenstoffdioxid. Dieses Gas schäumt Polyurethan auf und wird gezielt zur Herstellung von Schaumstoffen genutzt.\n\n### 5. Die drei Reaktionstypen im Vergleich\n\nPolymerisation: Monomere mit C=C-Doppelbindung, kein Nebenprodukt, Kettenwachstum über reaktive Zwischenstufen. Polykondensation: Monomere mit mindestens zwei funktionellen Gruppen, Abspaltung eines kleinen Moleküls. Polyaddition: Monomere mit mindestens zwei funktionellen Gruppen, kein Nebenprodukt. Für die Einordnung prüfst du also zuerst die Monomere und dann die Stoffbilanz.\n\n### 6. Aufschäumen, Harnstoffgruppen und Katalyse\n\nFür Polyurethan-Schaumstoffe setzt man dem Gemisch aus Diisocyanat und Diol gezielt etwas Wasser zu. Das O-Atom des Wassermoleküls greift wie bei der Urethanbildung das positiv polarisierte C-Atom der Isocyanatgruppe an, ein H-Atom wandert zum N-Atom. Es entsteht eine Carbaminsäure R–NH–COOH. Sie ist instabil und zerfällt in ein Amin und Kohlenstoffdioxid: R–NH–COOH → R–NH₂ + CO₂. Das Gas bildet die Poren des Schaums. Nachweisen lässt es sich mit Kalkwasser, das sich durch ausfallendes Calciumcarbonat trübt.\n\nDas entstandene Amin reagiert schnell mit einer weiteren Isocyanatgruppe. Ein freies Elektronenpaar des N-Atoms greift das C-Atom der N=C=O-Gruppe an, ein H-Atom wandert zum N-Atom der Isocyanatgruppe: Es entsteht eine Harnstoffgruppe –NH–CO–NH–. In einem mit Wasser aufgeschäumten Polyurethan liegen deshalb Urethan- und Harnstoffgruppen nebeneinander vor. Setzt man Diisocyanate direkt mit Diaminen um, entsteht durch Polyaddition ein Polyharnstoff.\n\nDie Urethanbildung ist ohne Katalysator langsam. Technisch beschleunigt man sie mit tertiären Aminen wie DABCO (1,4-Diazabicyclo[2.2.2]octan) oder mit Metallverbindungen. Ein vereinfachtes Modell für die Amin-Katalyse: Das freie Elektronenpaar am N-Atom des Katalysators bildet eine Wasserstoffbrücke zum H-Atom der Hydroxygruppe. Dadurch wird das O-Atom stärker nukleophil und greift die Isocyanatgruppe leichter an. Das H-Atom geht schließlich auf das N-Atom der neuen Urethangruppe über, der Katalysator liegt unverändert vor. Weil DABCO am N-Atom kein H-Atom trägt, wird es nicht selbst in die Kette eingebaut. In der Fachliteratur werden auch andere Modelle diskutiert; in Aufgaben gilt das im Material beschriebene. Über die Wahl der Katalysatoren steuert man, ob der Kettenaufbau oder die Gasbildung schneller abläuft.",
   "fundamentals": [
     {
       "term": "Polykondensation",
@@ -98,6 +110,14 @@
     {
       "term": "Funktionalität",
       "explanation": "Zahl der reaktionsfähigen Gruppen je Monomer; zwei ergeben lineare Ketten, drei oder mehr können Netzwerke bilden."
+    },
+    {
+      "term": "Carbaminsäure",
+      "explanation": "Instabiles Zwischenprodukt R–NH–COOH aus Isocyanat und Wasser; zerfällt in ein Amin und Kohlenstoffdioxid."
+    },
+    {
+      "term": "Harnstoffgruppe",
+      "explanation": "Verknüpfung –NH–CO–NH– aus einer Amino- und einer Isocyanatgruppe; Baustein von Polyharnstoffen und PU-Schaum."
     }
   ],
   "equations": [
@@ -120,6 +140,16 @@
       "id": "chem.q2.2.polycondensation-polyaddition.eq.4",
       "notation": "R–N=C=O + H₂O → R–NH₂ + CO₂",
       "explanation": "Reaktion von Isocyanatgruppen mit Wasser; das entstehende CO₂ treibt Polyurethanschaum auf."
+    },
+    {
+      "id": "chem.q2.2.polycondensation-polyaddition.eq.5",
+      "notation": "R–N=C=O + H₂O → R–NH–COOH → R–NH₂ + CO₂",
+      "explanation": "Aufschäumen in zwei Schritten über die instabile Carbaminsäure."
+    },
+    {
+      "id": "chem.q2.2.polycondensation-polyaddition.eq.6",
+      "notation": "R–NH₂ + O=C=N–R′ → R–NH–CO–NH–R′",
+      "explanation": "Bildung einer Harnstoffgruppe ohne Abspaltung eines Moleküls."
     }
   ],
   "equationNote": "R und R′ stehen für die Kohlenstoffgerüste der Monomere. Bei langen Ketten genügt die Wiederholungseinheit in eckigen Klammern; die Endgruppen H– und –OH sowie die genaue Zahl der Wassermoleküle brauchst du nur, wenn die Aufgabe eine vollständige Stoffbilanz verlangt.",
@@ -132,6 +162,16 @@
         "Ein freies Elektronenpaar am O-Atom der Hydroxygruppe R′–OH greift dieses C-Atom an; die C=N-Doppelbindung klappt zum N-Atom.",
         "Das H-Atom der ehemaligen Hydroxygruppe wird auf das N-Atom übertragen.",
         "Ergebnis: R–NH–CO–O–R′. Alle Atome beider Edukte sind im Produkt enthalten."
+      ]
+    },
+    {
+      "id": "chem.q2.2.polycondensation-polyaddition.mechanism.foam",
+      "title": "Aufschäumen: Isocyanat und Wasser",
+      "steps": [
+        "Ein freies Elektronenpaar am O-Atom des Wassermoleküls greift das positiv polarisierte C-Atom der Isocyanatgruppe R–N=C=O an; die C=N-Doppelbindung klappt zum N-Atom.",
+        "Ein H-Atom des Wassers wird auf das N-Atom übertragen. Es entsteht die Carbaminsäure R–NH–COOH.",
+        "Die Carbaminsäure zerfällt in das Amin R–NH₂ und Kohlenstoffdioxid. Das Gas schäumt das Reaktionsgemisch auf.",
+        "Das Amin addiert an eine weitere Isocyanatgruppe: R–NH₂ + O=C=N–R′ → R–NH–CO–NH–R′ (Harnstoffgruppe)."
       ]
     }
   ],
@@ -178,12 +218,23 @@
       "pageEnd": 3,
       "evidenceRole": "main-topic",
       "sourceAvailability": "local-only"
+    },
+    {
+      "year": 2020,
+      "term": "HT",
+      "proposal": "A",
+      "pageStart": 3,
+      "pageEnd": 7,
+      "taskLabel": "1.6",
+      "evidenceRole": "competency",
+      "sourceAvailability": "local-only"
     }
   ],
   "typicalTaskTypes": [
     "AFB I: Funktionelle Gruppen der Monomere und abgespaltene Moleküle angeben; Ester-, Amid- und Urethangruppen erkennen.",
     "AFB II: Wiederholungseinheiten formulieren; Reaktionstyp aus Monomeren und Stoffbilanz ableiten; Wirkung trifunktioneller Monomere erklären.",
-    "AFB III: Unbekannte Monomere oder Polymerausschnitte aus Material einordnen; Herstellungsbedingungen und Nebenreaktionen beurteilen."
+    "AFB III: Unbekannte Monomere oder Polymerausschnitte aus Material einordnen; Herstellungsbedingungen und Nebenreaktionen beurteilen.",
+    "AFB II: Aufschäumen von PU mit Strukturformeln formulieren und das Gas nachweisen; Harnstoffgruppen im Schaum erklären."
   ],
   "tipsAndErrors": [
     {
@@ -201,10 +252,14 @@
     {
       "tip": "Achte bei Amiden und Estern auf die richtige Reihenfolge der Atome: –CO–NH– und –CO–O–.",
       "commonError": "Die Verknüpfung wird als –O–O– oder –NH–O– gezeichnet."
+    },
+    {
+      "tip": "Formuliere beim Aufschäumen zuerst die Carbaminsäure und erst dann den Zerfall in Amin und CO₂.",
+      "commonError": "Das CO₂ wird aus dem Diol statt aus der Isocyanatgruppe abgeleitet, oder das entstehende Amin wird vergessen."
     }
   ],
   "review": {
-    "sourceCheckedOn": "2026-10-31"
+    "sourceCheckedOn": "2026-12-13"
   },
   "exerciseIds": [
     "chem.q2.2.polycondensation-polyaddition.exercise.1",
@@ -212,11 +267,14 @@
     "chem.q2.2.polycondensation-polyaddition.exercise.3",
     "chem.q2.2.polycondensation-polyaddition.exercise.4",
     "chem.q2.2.polycondensation-polyaddition.exercise.5",
-    "chem.q2.2.polycondensation-polyaddition.exercise.6"
+    "chem.q2.2.polycondensation-polyaddition.exercise.6",
+    "chem.q2.2.polycondensation-polyaddition.exercise.7",
+    "chem.q2.2.polycondensation-polyaddition.exercise.8"
   ],
   "selfTestIds": [
     "chem.q2.2.polycondensation-polyaddition.selftest.1",
     "chem.q2.2.polycondensation-polyaddition.selftest.2",
-    "chem.q2.2.polycondensation-polyaddition.selftest.3"
+    "chem.q2.2.polycondensation-polyaddition.selftest.3",
+    "chem.q2.2.polycondensation-polyaddition.selftest.4"
   ]
 }

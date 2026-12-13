@@ -67,10 +67,21 @@
       "operators": [
         "begründen"
       ]
+    },
+    {
+      "id": "chem.q3.3.galvanic-cells.goal.primary",
+      "statement": "Ich kann Aufbau und Teilreaktionen von Zink-Kohle-, Alkali-Mangan- und Zink-Silberoxid-Zellen erklären und Primär- von Sekundärzellen unterscheiden.",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "formulieren",
+        "erklären"
+      ]
     }
   ],
   "introduction": "Eine galvanische Zelle wandelt chemische Energie einer spontanen Redoxreaktion in elektrische Energie um. Oxidation und Reduktion laufen räumlich getrennt ab. Dadurch können Elektronen durch einen äußeren Leiter fließen und einen Verbraucher antreiben.",
-  "explanation": "### 1. Halbzellen und Elektroden\n\nEine galvanische Zelle besteht aus zwei Halbzellen. In jeder läuft eine Teilreaktion ab. Oxidation findet an der Anode statt, Reduktion an der Kathode. In einer galvanischen Zelle ist die Anode der negative Pol und die Kathode der positive Pol.\n\nIm Daniell-Element gibt Zink Elektronen ab: Zn → Zn²⁺ + 2 e⁻. An der Kupferelektrode nehmen Cu²⁺-Ionen Elektronen auf: Cu²⁺ + 2 e⁻ → Cu. Die Gesamtreaktion lautet Zn + Cu²⁺ → Zn²⁺ + Cu. Taucht man ein Zinkblech direkt in Kupfersulfat-Lösung, läuft dieselbe Reaktion ab, aber die Energie wird nur als Wärme frei. Erst die räumliche Trennung zwingt die Elektronen durch den äußeren Leiter.\n\nNicht jede Halbzelle enthält ein Metall des Redoxpaares. Bei Paaren wie Cl₂/Cl⁻ oder Fe³⁺/Fe²⁺ taucht eine inerte Elektrode aus Platin oder Graphit in die Lösung. Sie leitet nur die Elektronen und reagiert selbst nicht.\n\n### 2. Elektronen- und Ionenfluss\n\nElektronen fließen durch den äußeren Leiter von der Anode zur Kathode. Die Salzbrücke oder eine poröse Trennwand ermöglicht Ionenwanderung und sorgt für Ladungsausgleich. Anionen wandern typischerweise zur Anodenhalbzelle, in der positive Ionen entstehen; Kationen wandern zur Kathodenhalbzelle, in der positive Ionen verbraucht werden. Ohne diesen Ladungsausgleich würde sich in den Halbzellen sofort eine Gegenladung aufbauen, und der Strom käme zum Erliegen.\n\n### 3. Zellschreibweise und Potenziale\n\nIn der Zellschreibweise steht die Anode links und die Kathode rechts. Ein senkrechter Strich trennt Phasen, ein Doppelstrich steht für Salzbrücke oder Diaphragma. Für das Daniell-Element: Zn | Zn²⁺ || Cu²⁺ | Cu.\n\nDas Potenzial einer einzelnen Halbzelle lässt sich nicht absolut messen, nur die Spannung zwischen zwei Halbzellen. Als Bezug dient deshalb die Standard-Wasserstoffelektrode: eine platinierte Platinelektrode, die bei 1 bar von Wasserstoff umspült wird und in eine Säure mit c(H⁺) = 1 mol·L⁻¹ taucht. Ihr Potenzial wird bei 25 °C auf 0 V festgelegt. Die gegen sie gemessenen Standardpotenziale E° der übrigen Redoxpaare ergeben, nach Größe geordnet, die elektrochemische Spannungsreihe.\n\nStandardelektrodenpotenziale sind als Reduktionspotenziale angegeben. Berechne die Standardzellspannung mit E°Zelle = E°Kathode − E°Anode. Ist die Spannung positiv, ist die Zellreaktion in dieser Richtung unter Standardbedingungen spontan. Drehst du die Reaktion um, wechselt das Vorzeichen. Das Potenzial ist eine Eigenschaft des Redoxpaares und nicht der Stoffmenge: Wird eine Teilgleichung mit einem Faktor multipliziert, um die Elektronenzahl anzugleichen, bleibt E° unverändert.\n\n### 4. Vorhersagen mit der Spannungsreihe\n\nJe größer E°, desto stärker ist die oxidierte Form des Paares als Oxidationsmittel; je kleiner E°, desto stärker ist die reduzierte Form als Reduktionsmittel. Freiwillig reagiert daher die oxidierte Form des Paares mit dem höheren Potenzial mit der reduzierten Form des Paares mit dem niedrigeren Potenzial. Metalle mit negativem Standardpotenzial, etwa Zink oder Eisen, können deshalb H⁺-Ionen zu Wasserstoff reduzieren und lösen sich in Säuren unter Gasentwicklung. Kupfer und Silber mit positivem Potenzial tun das nicht.\n\n### 5. Standardbedingungen und reale Zellen\n\nStandardpotenziale gelten unter festgelegten Standardbedingungen: 25 °C, 1 bar für Gase und c = 1 mol·L⁻¹ für gelöste Teilchen. In realen Zellen beeinflussen Konzentrationen, Temperatur und weitere Bedingungen die Zellspannung. Die berechnete Zellspannung entspricht der Spannung, die man stromlos mit einem hochohmigen Messgerät misst. Fließt ein Strom durch einen Verbraucher, ist die Klemmenspannung wegen des Innenwiderstands kleiner. Ein positives E°Zelle sagt außerdem nichts darüber, wie schnell die Elektrodenreaktionen ablaufen. Nutze für diese Seite die im Aufgabenmaterial angegebenen Potenziale und Bedingungen; Konzentrationseinflüsse werden in der LK-Vertiefung behandelt.",
+  "explanation": "### 1. Halbzellen und Elektroden\n\nEine galvanische Zelle besteht aus zwei Halbzellen. In jeder läuft eine Teilreaktion ab. Oxidation findet an der Anode statt, Reduktion an der Kathode. In einer galvanischen Zelle ist die Anode der negative Pol und die Kathode der positive Pol.\n\nIm Daniell-Element gibt Zink Elektronen ab: Zn → Zn²⁺ + 2 e⁻. An der Kupferelektrode nehmen Cu²⁺-Ionen Elektronen auf: Cu²⁺ + 2 e⁻ → Cu. Die Gesamtreaktion lautet Zn + Cu²⁺ → Zn²⁺ + Cu. Taucht man ein Zinkblech direkt in Kupfersulfat-Lösung, läuft dieselbe Reaktion ab, aber die Energie wird nur als Wärme frei. Erst die räumliche Trennung zwingt die Elektronen durch den äußeren Leiter.\n\nNicht jede Halbzelle enthält ein Metall des Redoxpaares. Bei Paaren wie Cl₂/Cl⁻ oder Fe³⁺/Fe²⁺ taucht eine inerte Elektrode aus Platin oder Graphit in die Lösung. Sie leitet nur die Elektronen und reagiert selbst nicht.\n\n### 2. Elektronen- und Ionenfluss\n\nElektronen fließen durch den äußeren Leiter von der Anode zur Kathode. Die Salzbrücke oder eine poröse Trennwand ermöglicht Ionenwanderung und sorgt für Ladungsausgleich. Anionen wandern typischerweise zur Anodenhalbzelle, in der positive Ionen entstehen; Kationen wandern zur Kathodenhalbzelle, in der positive Ionen verbraucht werden. Ohne diesen Ladungsausgleich würde sich in den Halbzellen sofort eine Gegenladung aufbauen, und der Strom käme zum Erliegen.\n\n### 3. Zellschreibweise und Potenziale\n\nIn der Zellschreibweise steht die Anode links und die Kathode rechts. Ein senkrechter Strich trennt Phasen, ein Doppelstrich steht für Salzbrücke oder Diaphragma. Für das Daniell-Element: Zn | Zn²⁺ || Cu²⁺ | Cu.\n\nDas Potenzial einer einzelnen Halbzelle lässt sich nicht absolut messen, nur die Spannung zwischen zwei Halbzellen. Als Bezug dient deshalb die Standard-Wasserstoffelektrode: eine platinierte Platinelektrode, die bei 1 bar von Wasserstoff umspült wird und in eine Säure mit c(H⁺) = 1 mol·L⁻¹ taucht. Ihr Potenzial wird bei 25 °C auf 0 V festgelegt. Die gegen sie gemessenen Standardpotenziale E° der übrigen Redoxpaare ergeben, nach Größe geordnet, die elektrochemische Spannungsreihe.\n\nStandardelektrodenpotenziale sind als Reduktionspotenziale angegeben. Berechne die Standardzellspannung mit E°Zelle = E°Kathode − E°Anode. Ist die Spannung positiv, ist die Zellreaktion in dieser Richtung unter Standardbedingungen spontan. Drehst du die Reaktion um, wechselt das Vorzeichen. Das Potenzial ist eine Eigenschaft des Redoxpaares und nicht der Stoffmenge: Wird eine Teilgleichung mit einem Faktor multipliziert, um die Elektronenzahl anzugleichen, bleibt E° unverändert.\n\n### 4. Vorhersagen mit der Spannungsreihe\n\nJe größer E°, desto stärker ist die oxidierte Form des Paares als Oxidationsmittel; je kleiner E°, desto stärker ist die reduzierte Form als Reduktionsmittel. Freiwillig reagiert daher die oxidierte Form des Paares mit dem höheren Potenzial mit der reduzierten Form des Paares mit dem niedrigeren Potenzial. Metalle mit negativem Standardpotenzial, etwa Zink oder Eisen, können deshalb H⁺-Ionen zu Wasserstoff reduzieren und lösen sich in Säuren unter Gasentwicklung. Kupfer und Silber mit positivem Potenzial tun das nicht.\n\n### 5. Standardbedingungen und reale Zellen\n\nStandardpotenziale gelten unter festgelegten Standardbedingungen: 25 °C, 1 bar für Gase und c = 1 mol·L⁻¹ für gelöste Teilchen. In realen Zellen beeinflussen Konzentrationen, Temperatur und weitere Bedingungen die Zellspannung. Die berechnete Zellspannung entspricht der Spannung, die man stromlos mit einem hochohmigen Messgerät misst. Fließt ein Strom durch einen Verbraucher, ist die Klemmenspannung wegen des Innenwiderstands kleiner. Ein positives E°Zelle sagt außerdem nichts darüber, wie schnell die Elektrodenreaktionen ablaufen. Nutze für diese Seite die im Aufgabenmaterial angegebenen Potenziale und Bedingungen; Konzentrationseinflüsse werden in der LK-Vertiefung behandelt.\n\n### 6. Primärzellen im Alltag\n\nBatterien im engeren Sinn sind Primärzellen: galvanische Zellen, die nach dem Entladen nicht sinnvoll wieder aufgeladen werden können. Akkumulatoren (Sekundärzellen) wie der Bleiakku sind dagegen auf die Umkehr der Zellreaktion ausgelegt; sie werden auf der Seite zu Elektrolyse und Akkus behandelt.\n\nIn der Zink-Kohle-Zelle (Leclanché-Element) bildet ein Zinkbecher den Minuspol. Am Pluspol steht ein Graphitstab, umgeben von Braunstein (Mangandioxid, MnO₂). Der Graphitstab leitet nur die Elektronen ab; reduziert wird das Mangan. Als Elektrolyt dient eine Ammoniumchlorid-Paste. Vereinfacht gilt am Minuspol Zn → Zn²⁺ + 2 e⁻ und am Pluspol 2 MnO₂ + 2 NH₄⁺ + 2 e⁻ → 2 MnO(OH) + 2 NH₃. Mangan wird dabei von +IV zu +III reduziert. Die Nennspannung beträgt etwa 1,5 V. Weil der Zinkbecher selbst verbraucht wird, kann eine stark entladene Zelle undicht werden.\n\nDie Alkali-Mangan-Zelle nutzt dieselben Elektrodenstoffe, aber Kalilauge als Elektrolyt und Zinkpulver mit großer Oberfläche. Vereinfacht: Zn + 2 OH⁻ → ZnO + H₂O + 2 e⁻ und 2 MnO₂ + H₂O + 2 e⁻ → Mn₂O₃ + 2 OH⁻. Sie liefert ebenfalls etwa 1,5 V, hat aber eine größere Kapazität und verträgt höhere Ströme.\n\nIn der Zink-Silberoxid-Knopfzelle ist Zink der Minuspol, Silberoxid Ag₂O der Pluspol, der Elektrolyt ist alkalisch: Zn + 2 OH⁻ → ZnO + H₂O + 2 e⁻ und Ag₂O + H₂O + 2 e⁻ → 2 Ag + 2 OH⁻. Gesamt: Zn + Ag₂O → ZnO + 2 Ag. Silber wird von +I zu 0 reduziert. Die Zelle liefert fast bis zum Ende eine konstante Spannung von etwa 1,55 V und eignet sich deshalb für Uhren und Messgeräte. Die angegebenen Teilgleichungen sind vereinfacht; in Aufgaben gelten die im Material genannten.",
   "fundamentals": [
     {
       "term": "Halbzelle",
@@ -103,6 +114,14 @@
     {
       "term": "Inerte Elektrode",
       "explanation": "Elektrode aus Platin oder Graphit, die nur Elektronen leitet und selbst nicht reagiert; nötig bei Halbzellen ohne festes Metall."
+    },
+    {
+      "term": "Primärzelle",
+      "explanation": "Galvanische Zelle, die nach dem Entladen nicht sinnvoll wieder aufgeladen werden kann, zum Beispiel die Zink-Kohle-Zelle."
+    },
+    {
+      "term": "Sekundärzelle",
+      "explanation": "Wiederaufladbare galvanische Zelle (Akkumulator), deren Zellreaktion durch eine äußere Spannung umgekehrt wird."
     }
   ],
   "equations": [
@@ -135,6 +154,16 @@
       "id": "chem.q3.3.galvanic-cells.eq.silver",
       "notation": "Cu(s) + 2 Ag⁺(aq) → Cu²⁺(aq) + 2 Ag(s)",
       "explanation": "Zellreaktion einer Kupfer-Silber-Zelle; der Faktor 2 gleicht die Elektronen aus, ändert aber E°(Ag⁺/Ag) nicht."
+    },
+    {
+      "id": "chem.q3.3.galvanic-cells.eq.leclanche",
+      "notation": "Minuspol: Zn → Zn²⁺ + 2 e⁻;  Pluspol: 2 MnO₂ + 2 NH₄⁺ + 2 e⁻ → 2 MnO(OH) + 2 NH₃",
+      "explanation": "Vereinfachte Teilgleichungen der Zink-Kohle-Zelle."
+    },
+    {
+      "id": "chem.q3.3.galvanic-cells.eq.silver-oxide",
+      "notation": "Zn + 2 OH⁻ → ZnO + H₂O + 2 e⁻;  Ag₂O + H₂O + 2 e⁻ → 2 Ag + 2 OH⁻;  gesamt: Zn + Ag₂O → ZnO + 2 Ag",
+      "explanation": "Teilgleichungen und Gesamtreaktion der Zink-Silberoxid-Knopfzelle."
     }
   ],
   "equationNote": "Verwende Tabellenwerte als Reduktionspotenziale. Beim Abziehen des Anodenpotenzials achte besonders auf das Vorzeichen.",
@@ -210,7 +239,8 @@
   "typicalTaskTypes": [
     "AFB I: Halbzellen, Pole, Elektrodenreaktionen und Zellschreibweise benennen.",
     "AFB II: Teilreaktionen und Zellspannung aus Potenzialen bestimmen.",
-    "AFB III: Spontane Richtung und Aussagegrenzen von Standardpotenzialen im Materialkontext begründen."
+    "AFB III: Spontane Richtung und Aussagegrenzen von Standardpotenzialen im Materialkontext begründen.",
+    "AFB II: Teilgleichungen von Primärzellen formulieren, Pole zuordnen und Oxidationszahlen angeben."
   ],
   "tipsAndErrors": [
     {
@@ -228,10 +258,14 @@
     {
       "tip": "Standardpotenziale werden beim Angleichen der Elektronenzahl nicht mit Faktoren multipliziert.",
       "commonError": "Für 2 Ag⁺ + 2 e⁻ → 2 Ag wird mit 2 · 0,80 V gerechnet."
+    },
+    {
+      "tip": "Ordne beim Zink-Kohle-Element die Reduktion dem Mangandioxid zu; der Graphitstab ist nur der Elektronenleiter.",
+      "commonError": "Der Kohlenstoff des Graphitstabs wird als reagierender Stoff am Pluspol angegeben."
     }
   ],
   "review": {
-    "sourceCheckedOn": "2026-10-31"
+    "sourceCheckedOn": "2026-12-13"
   },
   "exerciseIds": [
     "chem.q3.3.galvanic-cells.exercise.basic-electrodes",
@@ -239,7 +273,9 @@
     "chem.q3.3.galvanic-cells.exercise.standard-voltage",
     "chem.q3.3.galvanic-cells.exercise.standard-notation",
     "chem.q3.3.galvanic-cells.exercise.transfer-spontaneous",
-    "chem.q3.3.galvanic-cells.exercise.transfer-bridge"
+    "chem.q3.3.galvanic-cells.exercise.transfer-bridge",
+    "chem.q3.3.galvanic-cells.exercise.standard-button-cell",
+    "chem.q3.3.galvanic-cells.exercise.transfer-leclanche"
   ],
   "selfTestIds": [
     "chem.q3.3.galvanic-cells.selftest.anode",

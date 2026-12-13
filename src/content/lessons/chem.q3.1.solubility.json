@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 2,
+  "id": "chem.q3.1.solubility",
+  "title": "Löslichkeitsgleichgewicht und Löslichkeitsprodukt",
+  "summary": "Beschreibe gesättigte Salzlösungen als heterogenes Gleichgewicht, rechne mit dem Löslichkeitsprodukt und sage Fällungen vorher.",
+  "order": 40,
+  "publicationStatus": "review",
+  "relevance": {
+    "label": "supplementary",
+    "basis": "curriculum-only",
+    "note": "Ergänzung auf Nutzerwunsch vom 13.12.2026. Im Prüfungsarchiv 2007–2025 gibt es keine Teilaufgabe zum Löslichkeitsprodukt; das Themenfeld Q3.1 nennt es im Themenkatalog nicht ausdrücklich. Die curriculare Verbindlichkeit ist ungeklärt."
+  },
+  "curriculum": [
+    {
+      "sourceId": "kcgo-chemie-2026-04",
+      "fieldId": "Q3.1",
+      "subsection": "Anwendung des Gleichgewichtskonzepts auf heterogene Gleichgewichte (im KCGO nicht ausdrücklich ausgewiesen)",
+      "status": "additional"
+    }
+  ],
+  "prerequisites": [
+    "chem.q3.1.mwg",
+    "chem.q3.1.shifts",
+    "chem.basics.quantities"
+  ],
+  "learningGoals": [
+    {
+      "id": "chem.q3.1.solubility.goal.equilibrium",
+      "statement": "Ich kann eine gesättigte Salzlösung als dynamisches, heterogenes Gleichgewicht beschreiben.",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "beschreiben",
+        "erläutern"
+      ]
+    },
+    {
+      "id": "chem.q3.1.solubility.goal.kl",
+      "statement": "Ich kann für ein Salz den Ausdruck für das Löslichkeitsprodukt formulieren und daraus die Löslichkeit berechnen.",
+      "competencies": [
+        "S",
+        "E"
+      ],
+      "operators": [
+        "formulieren",
+        "berechnen"
+      ]
+    },
+    {
+      "id": "chem.q3.1.solubility.goal.precipitation",
+      "statement": "Ich kann mit dem Ionenprodukt entscheiden, ob beim Mischen zweier Lösungen ein Niederschlag entsteht.",
+      "competencies": [
+        "S",
+        "E"
+      ],
+      "operators": [
+        "berechnen",
+        "begründen"
+      ]
+    },
+    {
+      "id": "chem.q3.1.solubility.goal.shifts",
+      "statement": "Ich kann den Einfluss gleichioniger Zusätze und das Entfernen eines Niederschlags mit dem Prinzip von Le Chatelier erklären.",
+      "competencies": [
+        "S",
+        "E"
+      ],
+      "operators": [
+        "erklären"
+      ]
+    }
+  ],
+  "introduction": "Silberchlorid, Bariumsulfat oder Calciumcarbonat gelten als „unlöslich“. Tatsächlich löst sich von ihnen immer eine kleine Menge, bis die Lösung gesättigt ist. Dann stellt sich zwischen Bodenkörper und gelösten Ionen ein Gleichgewicht ein. Mit dem Löslichkeitsprodukt beschreibst du dieses Gleichgewicht quantitativ und kannst vorhersagen, wann ein Niederschlag ausfällt.",
+  "explanation": "### 1. Die gesättigte Lösung als Gleichgewicht\n\nGibt man ein schwer lösliches Salz wie Silberchlorid in Wasser, gehen zunächst Ag⁺- und Cl⁻-Ionen in Lösung. Mit steigender Ionenkonzentration lagern sich auch wieder Ionen an den Kristall an. Sobald Auflösen und Ausfällen gleich schnell ablaufen, ist die Lösung gesättigt: AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq). Ein Teil des Salzes bleibt als Bodenkörper zurück.\n\nDas Gleichgewicht ist dynamisch wie jedes chemische Gleichgewicht. Es ist außerdem heterogen, weil ein Feststoff und eine Lösung beteiligt sind. Ohne Bodenkörper liegt kein Löslichkeitsgleichgewicht vor; die Lösung ist dann ungesättigt.\n\n### 2. Das Löslichkeitsprodukt KL\n\nWendest du das Massenwirkungsgesetz auf das Löslichkeitsgleichgewicht an, erscheint der reine Feststoff nicht im Ausdruck, weil seine Aktivität konstant ist. Es bleibt das Produkt der Ionenkonzentrationen, potenziert mit ihren stöchiometrischen Koeffizienten. Diese Konstante heißt Löslichkeitsprodukt KL.\n\nFür Silberchlorid gilt KL = c(Ag⁺) · c(Cl⁻). Für Calciumfluorid, CaF₂(s) ⇌ Ca²⁺(aq) + 2 F⁻(aq), gilt KL = c(Ca²⁺) · c(F⁻)². Die Einheit hängt von der Formel ab: mol²·L⁻² bei Salzen vom Typ AB, mol³·L⁻³ bei AB₂ oder A₂B. KL gilt für eine bestimmte Temperatur. Tabellenwerte beziehen sich meist auf 25 °C; je nach Quelle weichen sie etwas voneinander ab.\n\n### 3. Von KL zur Löslichkeit\n\nDie Löslichkeit L ist die Stoffmenge des Salzes, die sich in einem Liter Lösung bis zur Sättigung löst (in mol·L⁻¹). Löst sich reines Salz in reinem Wasser, ergeben sich die Ionenkonzentrationen aus der Formel. Bei AgCl ist c(Ag⁺) = c(Cl⁻) = L, also KL = L² und L = √KL. Bei CaF₂ ist c(Ca²⁺) = L und c(F⁻) = 2L, also KL = L · (2L)² = 4L³ und L = ∛(KL/4).\n\nDaraus folgt eine wichtige Grenze: KL-Werte darfst du nur dann direkt vergleichen, wenn die Salze denselben Formeltyp haben. Bei unterschiedlichen Formeltypen musst du zuerst die Löslichkeiten berechnen. Ein Salz mit kleinerem KL kann trotzdem besser löslich sein.\n\n### 4. Fällungen vorhersagen\n\nOb beim Mischen zweier Lösungen ein Niederschlag entsteht, entscheidest du mit dem Ionenprodukt Q. Es hat dieselbe Form wie KL, enthält aber die aktuellen Konzentrationen unmittelbar nach dem Mischen. Beachte dabei die Verdünnung: Mischst du gleiche Volumina, halbiert sich jede Konzentration.\n\nIst Q größer als KL, ist die Lösung übersättigt, und es fällt so lange Salz aus, bis Q = KL gilt. Ist Q gleich KL, ist die Lösung gerade gesättigt. Ist Q kleiner als KL, bleibt die Lösung klar. Das ist dieselbe Logik wie beim Vergleich von Qc und Kc. Darauf beruhen auch Nachweisreaktionen wie der Halogenidnachweis mit Silbernitrat-Lösung: Die Silberhalogenide sind so schwer löslich, dass schon kleine Ionenkonzentrationen zur Fällung reichen.\n\n### 5. Gleichionige Zusätze und Le Chatelier\n\nGibt man zu einer gesättigten Silberchlorid-Lösung Natriumchlorid, steigt c(Cl⁻). Das Gleichgewicht verschiebt sich nach links, und Silberchlorid fällt aus, bis das Produkt c(Ag⁺) · c(Cl⁻) wieder KL entspricht. Die Löslichkeit eines Salzes ist daher in einer Lösung, die bereits eines seiner Ionen enthält, deutlich kleiner als in reinem Wasser (gleichioniger Zusatz). Die Fällung wird so vollständiger; das nutzt man in der Analytik.\n\nUmgekehrt kann die Bildung eines schwer löslichen Produkts eine Reaktion vorantreiben. Fällt ein Produkt als Feststoff aus und wird abgetrennt, entzieht es der Lösung fortlaufend Ionen. Das Gleichgewicht der Reaktion in Lösung wird dadurch immer wieder in Richtung dieses Produkts verschoben, sodass die Umsetzung praktisch vollständig abläuft.\n\n### 6. Grenzen des Modells\n\nDie Rechnung mit Konzentrationen gilt nur für schwer lösliche Salze in verdünnten Lösungen. Bei gut löslichen Salzen und hohen Ionenkonzentrationen beeinflussen sich die Ionen gegenseitig; dann sind Aktivitäten statt Konzentrationen nötig. Außerdem darf es keine Nebenreaktionen geben: Reagiert ein Ion weiter, etwa Ag⁺ mit Ammoniak zu einem Komplex oder Carbonat-Ionen mit Säure zu Kohlenstoffdioxid, löst sich mehr Salz, als KL allein vorhersagt. KL ist temperaturabhängig. Bei vielen Salzen steigt die Löslichkeit mit der Temperatur, es gibt aber Ausnahmen wie Calciumhydroxid.",
+  "fundamentals": [
+    {
+      "term": "Gesättigte Lösung",
+      "explanation": "Lösung, die mit dem ungelösten Bodenkörper im Gleichgewicht steht; Auflösen und Ausfällen laufen gleich schnell ab."
+    },
+    {
+      "term": "Löslichkeitsprodukt KL",
+      "explanation": "Produkt der Ionenkonzentrationen einer gesättigten Lösung, jeweils mit dem stöchiometrischen Koeffizienten als Exponent; gilt bei festgelegter Temperatur."
+    },
+    {
+      "term": "Löslichkeit L",
+      "explanation": "Stoffmenge eines Salzes, die sich bis zur Sättigung in einem Liter Lösung löst, angegeben in mol·L⁻¹ (oder als Massenkonzentration in g·L⁻¹)."
+    },
+    {
+      "term": "Ionenprodukt Q",
+      "explanation": "Ausdruck von der Form des KL mit den aktuellen Konzentrationen; Q > KL bedeutet Fällung."
+    },
+    {
+      "term": "Gleichioniger Zusatz",
+      "explanation": "Zugabe eines Stoffes, der eines der Ionen des schwer löslichen Salzes enthält; die Löslichkeit des Salzes sinkt."
+    }
+  ],
+  "equations": [
+    {
+      "id": "chem.q3.1.solubility.eq.agcl",
+      "notation": "AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq);  KL = c(Ag⁺) · c(Cl⁻)",
+      "explanation": "Löslichkeitsgleichgewicht und Löslichkeitsprodukt eines Salzes vom Typ AB."
+    },
+    {
+      "id": "chem.q3.1.solubility.eq.caf2",
+      "notation": "CaF₂(s) ⇌ Ca²⁺(aq) + 2 F⁻(aq);  KL = c(Ca²⁺) · c(F⁻)²",
+      "explanation": "Bei Salzen vom Typ AB₂ wird der Koeffizient 2 zum Exponenten."
+    },
+    {
+      "id": "chem.q3.1.solubility.eq.l-ab",
+      "notation": "Typ AB: KL = L²  ⇒  L = √KL",
+      "explanation": "Gilt für das Lösen des reinen Salzes in reinem Wasser."
+    },
+    {
+      "id": "chem.q3.1.solubility.eq.l-ab2",
+      "notation": "Typ AB₂ oder A₂B: KL = 4 L³  ⇒  L = ∛(KL / 4)",
+      "explanation": "Ein Ion liegt in doppelter Konzentration vor, deshalb (2L)²."
+    },
+    {
+      "id": "chem.q3.1.solubility.eq.q",
+      "notation": "Q > KL: Fällung;  Q = KL: gesättigt;  Q < KL: keine Fällung",
+      "explanation": "Q enthält die Konzentrationen unmittelbar nach dem Mischen."
+    }
+  ],
+  "equationNote": "Die Rechnung mit Konzentrationen ist eine Näherung für verdünnte Lösungen schwer löslicher Salze. Die thermodynamische Konstante wird mit Aktivitäten gebildet und ist dimensionslos. KL-Werte stammen aus Tabellen und gelten für die angegebene Temperatur; verwende in Aufgaben die dort genannten Werte.",
+  "mechanisms": [],
+  "workedExamples": [
+    {
+      "id": "chem.q3.1.solubility.example.agcl",
+      "title": "Löslichkeit von Silberchlorid",
+      "prompt": "Für Silberchlorid gilt bei 25 °C KL = 1,8 · 10⁻¹⁰ mol²·L⁻². Berechne die Löslichkeit in mol·L⁻¹.",
+      "steps": [
+        "Gleichgewicht: AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq). Aus einer Formeleinheit entsteht je ein Ag⁺- und ein Cl⁻-Ion.",
+        "Löst sich das reine Salz in Wasser, gilt c(Ag⁺) = c(Cl⁻) = L.",
+        "Einsetzen: KL = L · L = L².",
+        "Umstellen: L = √(1,8 · 10⁻¹⁰ mol²·L⁻²) ≈ 1,3 · 10⁻⁵ mol·L⁻¹."
+      ],
+      "result": "L(AgCl) ≈ 1,3 · 10⁻⁵ mol·L⁻¹. In einem Liter Wasser lösen sich also nur etwa 1,9 mg Silberchlorid."
+    },
+    {
+      "id": "chem.q3.1.solubility.example.ag2cro4",
+      "title": "Ein Salz vom Typ A₂B",
+      "prompt": "Für Silberchromat Ag₂CrO₄ gilt bei 25 °C KL = 1,1 · 10⁻¹² mol³·L⁻³. Berechne die Löslichkeit und vergleiche mit Silberchlorid.",
+      "steps": [
+        "Gleichgewicht: Ag₂CrO₄(s) ⇌ 2 Ag⁺(aq) + CrO₄²⁻(aq), also KL = c(Ag⁺)² · c(CrO₄²⁻).",
+        "Mit c(CrO₄²⁻) = L und c(Ag⁺) = 2L folgt KL = (2L)² · L = 4L³.",
+        "L = ∛(1,1 · 10⁻¹² / 4) mol·L⁻¹ = ∛(2,75 · 10⁻¹³) mol·L⁻¹ ≈ 6,5 · 10⁻⁵ mol·L⁻¹.",
+        "Vergleich: L(AgCl) ≈ 1,3 · 10⁻⁵ mol·L⁻¹ ist kleiner, obwohl KL(AgCl) größer ist."
+      ],
+      "result": "L(Ag₂CrO₄) ≈ 6,5 · 10⁻⁵ mol·L⁻¹. Silberchromat ist besser löslich als Silberchlorid. Der direkte KL-Vergleich würde hier zum falschen Schluss führen, weil die Formeltypen verschieden sind."
+    },
+    {
+      "id": "chem.q3.1.solubility.example.precipitation",
+      "title": "Fällt ein Niederschlag aus?",
+      "prompt": "Man mischt 50 mL Silbernitrat-Lösung mit c = 2,0 · 10⁻⁴ mol·L⁻¹ und 50 mL Natriumchlorid-Lösung mit c = 2,0 · 10⁻⁴ mol·L⁻¹. Entscheide mit KL(AgCl) = 1,8 · 10⁻¹⁰ mol²·L⁻², ob Silberchlorid ausfällt.",
+      "steps": [
+        "Nach dem Mischen hat sich das Volumen verdoppelt; jede Konzentration halbiert sich: c(Ag⁺) = c(Cl⁻) = 1,0 · 10⁻⁴ mol·L⁻¹.",
+        "Ionenprodukt: Q = c(Ag⁺) · c(Cl⁻) = (1,0 · 10⁻⁴ mol·L⁻¹)² = 1,0 · 10⁻⁸ mol²·L⁻².",
+        "Vergleich: 1,0 · 10⁻⁸ > 1,8 · 10⁻¹⁰, also Q > KL."
+      ],
+      "result": "Die Lösung ist übersättigt. Silberchlorid fällt aus, bis das Ionenprodukt auf KL gesunken ist."
+    }
+  ],
+  "examReferences": [
+    {
+      "year": 2024,
+      "term": "NT",
+      "proposal": "B",
+      "pageStart": 2,
+      "pageEnd": 4,
+      "taskLabel": "6",
+      "evidenceRole": "competency",
+      "sourceAvailability": "local-only"
+    }
+  ],
+  "typicalTaskTypes": [
+    "AFB I: Löslichkeitsgleichgewicht und KL-Ausdruck für ein gegebenes Salz angeben; Löslichkeit aus KL berechnen.",
+    "AFB II: Mit dem Ionenprodukt eine Fällung vorhersagen; gleichionige Zusätze und das Entfernen eines Niederschlags mit Le Chatelier erklären.",
+    "AFB III: Aussagen zur Löslichkeit verschiedener Salze anhand von Rechnungen und Modellgrenzen beurteilen."
+  ],
+  "tipsAndErrors": [
+    {
+      "tip": "Lass den Feststoff im KL-Ausdruck weg und setze die Koeffizienten als Exponenten.",
+      "commonError": "Der Bodenkörper wird in den Nenner geschrieben oder der Koeffizient 2 wird als Faktor statt als Exponent verwendet."
+    },
+    {
+      "tip": "Setze bei Salzen vom Typ AB₂ für das doppelt vorkommende Ion 2L ein und quadriere diesen Term vollständig.",
+      "commonError": "Es wird KL = L · 2L² statt KL = L · (2L)² = 4L³ gerechnet."
+    },
+    {
+      "tip": "Vergleiche bei unterschiedlichen Formeltypen die berechneten Löslichkeiten, nicht die KL-Werte.",
+      "commonError": "Aus dem kleineren KL wird ohne Rechnung auf die geringere Löslichkeit geschlossen."
+    },
+    {
+      "tip": "Berücksichtige vor dem Vergleich mit KL die Verdünnung durch das Mischen.",
+      "commonError": "Das Ionenprodukt wird mit den Konzentrationen der Ausgangslösungen berechnet."
+    }
+  ],
+  "review": {
+    "sourceCheckedOn": "2026-12-13"
+  },
+  "exerciseIds": [
+    "chem.q3.1.solubility.exercise.basic-expression",
+    "chem.q3.1.solubility.exercise.basic-agcl",
+    "chem.q3.1.solubility.exercise.standard-caf2",
+    "chem.q3.1.solubility.exercise.standard-precipitation",
+    "chem.q3.1.solubility.exercise.transfer-common-ion",
+    "chem.q3.1.solubility.exercise.transfer-compare"
+  ],
+  "selfTestIds": [
+    "chem.q3.1.solubility.selftest.solid",
+    "chem.q3.1.solubility.selftest.q",
+    "chem.q3.1.solubility.selftest.common-ion"
+  ]
+}

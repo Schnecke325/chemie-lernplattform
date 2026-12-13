@@ -290,6 +290,15 @@
           "evidenceField": "Q3.1",
           "proposalCount": 19,
           "relevanceNote": "Übernommene Feldpriorität Q3.1; kein eigener Unterthemen-Count."
+        },
+        {
+          "id": "chem.q3.1.solubility",
+          "title": "Löslichkeitsgleichgewicht und Löslichkeitsprodukt",
+          "order": 40,
+          "lessonId": "chem.q3.1.solubility",
+          "relevance": "supplementary",
+          "evidenceField": "Q3.1",
+          "relevanceNote": "Ergänzung (13.12.2026); im Prüfungsarchiv 2007–2025 ohne Teilaufgabe zum Löslichkeitsprodukt, curriculare Verbindlichkeit ungeklärt."
         }
       ]
     },

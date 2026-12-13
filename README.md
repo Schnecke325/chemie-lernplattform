@@ -2,7 +2,7 @@
 
 Statische Lernplattform mit React, TypeScript und Vite für die Vorbereitung auf das hessische Chemie-Landesabitur im Leistungskurs.
 
-Enthalten sind 47 Lernseiten in 12 Kapiteln und ein Übungsbereich mit 425 Aufgaben. Jede Aufgabe ist nach Anforderungsbereich (AFB) und Aufgabentyp eingestuft. Die Lernseiten sind seit 04.11.2026 freigegeben (Status „published“). Originalprüfungen sind nicht Teil des Repositorys oder der Website.
+Enthalten sind 48 Lernseiten in 12 Kapiteln und ein Übungsbereich mit 445 Aufgaben. Jede Aufgabe ist nach Anforderungsbereich (AFB) und Aufgabentyp eingestuft. Die Lernseiten sind seit 04.11.2026 freigegeben (Status „published“); die am 13.12.2026 ergänzte Seite zum Löslichkeitsprodukt ist noch in fachlicher Redaktion. Originalprüfungen sind nicht Teil des Repositorys oder der Website.
 
 ## Lokal starten
 

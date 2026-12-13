@@ -4985,6 +4985,83 @@
       }
     },
     {
+      "id": "chem.q2.2.polycondensation-polyaddition.exercise.7",
+      "title": "Aufschäumen formulieren",
+      "difficulty": "standard",
+      "prompt": "Bei der Herstellung von PU-Schaum reagiert ein Teil der Isocyanatgruppen mit Wasser. Formuliere diese Reaktion in zwei Schritten für R–N=C=O, benenne das Zwischenprodukt und beschreibe, wie sich das entstehende Gas nachweisen lässt.",
+      "taskType": "free-response",
+      "afb": 2,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Das Wasser greift wie ein Alkohol am C-Atom der Isocyanatgruppe an.",
+        "Das Zwischenprodukt ist instabil und spaltet ein Gas ab."
+      ],
+      "solution": "Schritt 1: R–N=C=O + H₂O → R–NH–COOH (Carbaminsäure). Schritt 2: R–NH–COOH → R–NH₂ + CO₂. Das Gas ist Kohlenstoffdioxid. Leitet man es in Kalkwasser ein, trübt sich die Lösung durch ausfallendes Calciumcarbonat: CO₂ + Ca²⁺ + 2 OH⁻ → CaCO₃ + H₂O.",
+      "competencies": [
+        "S",
+        "E"
+      ],
+      "operators": [
+        "formulieren",
+        "benennen",
+        "beschreiben"
+      ],
+      "sourceLessonId": "chem.q2.2.polycondensation-polyaddition",
+      "sourceKind": "exercise"
+    },
+    {
+      "id": "chem.q2.2.polycondensation-polyaddition.exercise.8",
+      "title": "Harnstoffgruppen im Schaum",
+      "difficulty": "transfer",
+      "prompt": "Ein mit Wasser aufgeschäumtes Polyurethan enthält neben Urethangruppen auch Harnstoffgruppen. Erkläre, wie diese entstehen, und formuliere die zugehörige Reaktionsgleichung mit R–NH₂ und O=C=N–R′.",
+      "taskType": "free-response",
+      "afb": 2,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Welches Produkt entsteht neben CO₂ aus Isocyanat und Wasser?",
+        "Ein Amin ist wie ein Alkohol ein Nukleophil."
+      ],
+      "solution": "Aus Isocyanat und Wasser entsteht über die Carbaminsäure ein Amin R–NH₂. Das freie Elektronenpaar am N-Atom des Amins greift das positiv polarisierte C-Atom einer weiteren Isocyanatgruppe an, ein H-Atom wandert zum N-Atom: R–NH₂ + O=C=N–R′ → R–NH–CO–NH–R′. Die entstandene Gruppe –NH–CO–NH– ist eine Harnstoffgruppe. Weil die Monomere bifunktionell sind, wird die Harnstoffgruppe Teil der Polymerkette.",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "erklären",
+        "formulieren"
+      ],
+      "sourceLessonId": "chem.q2.2.polycondensation-polyaddition",
+      "sourceKind": "exercise"
+    },
+    {
+      "id": "chem.q2.2.polycondensation-polyaddition.selftest.4",
+      "title": "DABCO als Katalysator",
+      "difficulty": "basic",
+      "prompt": "Warum wird der Katalysator DABCO bei der Urethanbildung nicht in die Polymerkette eingebaut?",
+      "taskType": "free-response",
+      "afb": 2,
+      "supportedModes": [
+        "screen"
+      ],
+      "hints": [
+        "DABCO ist ein tertiäres Amin."
+      ],
+      "solution": "DABCO ist ein tertiäres Amin und trägt am N-Atom kein H-Atom. Es kann deshalb nicht wie ein primäres Amin oder ein Alkohol an die Isocyanatgruppe addieren. Es aktiviert die Reaktion nur vorübergehend und liegt danach unverändert vor.",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "begründen"
+      ],
+      "sourceLessonId": "chem.q2.2.polycondensation-polyaddition",
+      "sourceKind": "selfTest"
+    },
+    {
       "id": "chem.q2.2.polymerization.exercise.1",
       "title": "Wiederholungseinheit ableiten",
       "difficulty": "basic",
@@ -5200,6 +5277,57 @@
       ],
       "sourceLessonId": "chem.q2.2.polymerization",
       "sourceKind": "selfTest"
+    },
+    {
+      "id": "chem.q2.2.polymerization.exercise.7",
+      "title": "Kettenstart mit AIBN",
+      "difficulty": "standard",
+      "prompt": "Formuliere den Zerfall von AIBN beim Erwärmen und den Kettenstart mit Styrol CH₂=CH–C₆H₅. Begründe, an welchem C-Atom das neue Radikalzentrum entsteht.",
+      "taskType": "free-response",
+      "afb": 2,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Beim Zerfall wird Stickstoff frei.",
+        "Welches Radikal kann durch Mesomerie mit dem Benzolring stabilisiert werden?"
+      ],
+      "solution": "Zerfall: (CH₃)₂C(CN)–N=N–C(CN)(CH₃)₂ → 2 (CH₃)₂C(CN)· + N₂. Kettenstart: (CH₃)₂C(CN)· + CH₂=CH–C₆H₅ → (CH₃)₂C(CN)–CH₂–ĊH–C₆H₅. Das Startradikal greift das CH₂-Ende an, das neue Radikalzentrum entsteht am C-Atom mit der Phenylgruppe. Dort ist das ungepaarte Elektron durch Mesomerie mit dem Benzolring stabilisiert; außerdem ist das CH₂-Ende sterisch leichter zugänglich.",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "formulieren",
+        "begründen"
+      ],
+      "sourceLessonId": "chem.q2.2.polymerization",
+      "sourceKind": "exercise"
+    },
+    {
+      "id": "chem.q2.2.polymerization.exercise.8",
+      "title": "Radikalisch oder anionisch?",
+      "difficulty": "transfer",
+      "prompt": "Vergleiche die radikalische und die anionische Polymerisation von Styrol hinsichtlich der reaktiven Zwischenstufe, des Kettenabbruchs und der Verteilung der Kettenlängen. Begründe, warum bei der anionischen Polymerisation Wasser ausgeschlossen werden muss.",
+      "taskType": "free-response",
+      "afb": 2,
+      "supportedModes": [
+        "screen"
+      ],
+      "hints": [
+        "Was passiert, wenn zwei Kettenenden aufeinandertreffen?",
+        "Carbanionen sind starke Basen."
+      ],
+      "solution": "Zwischenstufe: radikalisch ein Kohlenstoffradikal mit ungepaartem Elektron, anionisch ein Carbanion mit freiem Elektronenpaar und negativer Ladung. Abbruch: Radikale brechen durch Rekombination oder Disproportionierung ab; Carbanionen stoßen sich ab, die Kettenenden bleiben aktiv, bis ein Protonendonator zugegeben wird. Kettenlängen: Bei der radikalischen Polymerisation starten und enden Ketten zu unterschiedlichen Zeiten, die Längen streuen stark. Bei der anionischen Polymerisation starten alle Ketten fast gleichzeitig und brechen nicht ab, die Längen sind ähnlich. Wasser muss ausgeschlossen werden, weil es das Carbanion protoniert (R⁻ + H₂O → R–H + OH⁻) und das Wachstum vorzeitig beendet.",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "vergleichen",
+        "begründen"
+      ],
+      "sourceLessonId": "chem.q2.2.polymerization",
+      "sourceKind": "exercise"
     },
     {
       "id": "chem.q2.2.properties.exercise.1",
@@ -6348,6 +6476,71 @@
       "sourceKind": "selfTest"
     },
     {
+      "id": "chem.q3.1.applications.exercise.standard-contact",
+      "title": "Bedingungen beim Kontaktverfahren",
+      "difficulty": "standard",
+      "prompt": "Beim Kontaktverfahren reagiert Schwefeldioxid an einem V₂O₅-Katalysator zu Schwefeltrioxid (ΔH = −198 kJ·mol⁻¹). (1) Formuliere die Reaktionsgleichung und das MWG. (2) Begründe, warum man trotz exothermer Reaktion bei etwa 420 °C arbeitet. (3) Erkläre, warum die Zwischenabsorption von SO₃ beim Doppelkontaktverfahren den Gesamtumsatz erhöht.",
+      "taskType": "structured",
+      "afb": 2,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Unterscheide Gleichgewichtslage und Reaktionsgeschwindigkeit.",
+        "Was passiert mit dem Gleichgewicht, wenn ein Produkt entfernt wird?"
+      ],
+      "solution": "(1) 2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g); Kc = c(SO₃)² / (c(SO₂)² · c(O₂)). (2) Eine niedrige Temperatur würde die Gleichgewichtslage zugunsten von SO₃ verschieben, die Reaktion liefe aber zu langsam; der Katalysator V₂O₅ ist erst ab etwa 400 °C ausreichend wirksam. Etwa 420 °C ist ein Kompromiss aus noch günstiger Gleichgewichtslage und ausreichender Geschwindigkeit. (3) Wird SO₃ entfernt, sinkt seine Konzentration. Nach Le Chatelier weicht das System durch weitere Bildung von SO₃ aus. An den nachfolgenden Katalysatorschichten reagiert deshalb ein großer Teil des restlichen SO₂, und der Gesamtumsatz steigt auf über 99,5 %.",
+      "competencies": [
+        "S",
+        "B"
+      ],
+      "operators": [
+        "formulieren",
+        "begründen",
+        "erklären"
+      ],
+      "sourceLessonId": "chem.q3.1.applications",
+      "sourceKind": "exercise"
+    },
+    {
+      "id": "chem.q3.1.applications.exercise.standard-contact-kc",
+      "title": "Kc der Schwefeltrioxidbildung",
+      "difficulty": "standard",
+      "prompt": "In einem geschlossenen Reaktor liegen bei einer bestimmten Temperatur im Gleichgewicht c(SO₂) = 0,020 mol·L⁻¹, c(O₂) = 0,010 mol·L⁻¹ und c(SO₃) = 0,18 mol·L⁻¹ vor (Modellwerte). Berechne Kc für 2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g).",
+      "taskType": "numeric",
+      "afb": 1,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Kc = c(SO₃)² / (c(SO₂)² · c(O₂)).",
+        "Δν = 2 − 3 = −1 bestimmt die Einheit."
+      ],
+      "solution": "Kc = (0,18 mol·L⁻¹)² / ((0,020 mol·L⁻¹)² · 0,010 mol·L⁻¹) = 0,0324 / (4,0 · 10⁻⁶) L·mol⁻¹ = 8,1 · 10³ L·mol⁻¹. Der große Wert zeigt, dass das Gleichgewicht unter diesen Bedingungen weit auf der Produktseite liegt.",
+      "competencies": [
+        "S",
+        "E"
+      ],
+      "operators": [
+        "berechnen"
+      ],
+      "sourceLessonId": "chem.q3.1.applications",
+      "sourceKind": "exercise",
+      "answer": {
+        "kind": "numeric",
+        "parts": [
+          {
+            "id": "kc",
+            "label": "Kc",
+            "value": 8100,
+            "unit": "L·mol⁻¹"
+          }
+        ]
+      }
+    },
+    {
       "id": "chem.q3.1.mwg.exercise.basic-dynamic",
       "title": "Dynamisches Gleichgewicht beschreiben",
       "difficulty": "basic",
@@ -6598,6 +6791,74 @@
       "sourceKind": "selfTest"
     },
     {
+      "id": "chem.q3.1.mwg.exercise.standard-derivation",
+      "title": "MWG aus Geschwindigkeiten herleiten",
+      "difficulty": "standard",
+      "prompt": "Die Reaktion A(g) + B(g) ⇌ 2 C(g) verläuft in einem Schritt. Es gelten v(hin) = k(hin) · c(A) · c(B) und v(rück) = k(rück) · c(C)². (1) Leite daraus das Massenwirkungsgesetz her und zeige, dass Kc = k(hin) / k(rück) gilt. (2) Erkläre mit dieser Beziehung, warum ein Katalysator die Lage des Gleichgewichts nicht verändert.",
+      "taskType": "structured",
+      "afb": 2,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Im Gleichgewicht sind Hin- und Rückreaktion gleich schnell.",
+        "Ein Katalysator senkt die Aktivierungsenergie für beide Richtungen."
+      ],
+      "solution": "(1) Im Gleichgewicht gilt v(hin) = v(rück), also k(hin) · c(A) · c(B) = k(rück) · c(C)². Umgestellt: k(hin) / k(rück) = c(C)² / (c(A) · c(B)). Der rechte Ausdruck ist der Massenwirkungsausdruck, also Kc = k(hin) / k(rück). (2) Ein Katalysator senkt die Aktivierungsenergie von Hin- und Rückreaktion um denselben Betrag. Dadurch steigen k(hin) und k(rück) um denselben Faktor; ihr Quotient Kc bleibt gleich. Das Gleichgewicht stellt sich schneller ein, seine Lage ändert sich nicht.",
+      "competencies": [
+        "S",
+        "E"
+      ],
+      "operators": [
+        "herleiten",
+        "erklären"
+      ],
+      "sourceLessonId": "chem.q3.1.mwg",
+      "sourceKind": "exercise"
+    },
+    {
+      "id": "chem.q3.1.mwg.exercise.standard-kp",
+      "title": "Kp eines Gasgleichgewichts",
+      "difficulty": "standard",
+      "prompt": "Für H₂(g) + I₂(g) ⇌ 2 HI(g) werden bei 700 K im Gleichgewicht die Partialdrücke p(H₂) = 0,10 bar, p(I₂) = 0,10 bar und p(HI) = 0,70 bar gemessen (Modellwerte). Berechne Kp und Kc.",
+      "taskType": "numeric",
+      "afb": 1,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Kp = p(HI)² / (p(H₂) · p(I₂)).",
+        "Bestimme Δν, bevor du Kc berechnest."
+      ],
+      "solution": "Kp = (0,70 bar)² / (0,10 bar · 0,10 bar) = 0,49 / 0,010 = 49. Die Einheiten kürzen sich, weil Δν = 2 − 2 = 0 ist. Daher gilt auch Kc = Kp · (R · T)⁰ = 49.",
+      "competencies": [
+        "S",
+        "E"
+      ],
+      "operators": [
+        "berechnen"
+      ],
+      "sourceLessonId": "chem.q3.1.mwg",
+      "sourceKind": "exercise",
+      "answer": {
+        "kind": "numeric",
+        "parts": [
+          {
+            "id": "kp",
+            "label": "Kp",
+            "value": 49
+          },
+          {
+            "id": "kc",
+            "label": "Kc",
+            "value": 49
+          }
+        ]
+      }
+    },
+    {
       "id": "chem.q3.1.shifts.exercise.basic-concentration",
       "title": "Konzentration ändern",
       "difficulty": "basic",
@@ -6822,6 +7083,275 @@
         "angeben"
       ],
       "sourceLessonId": "chem.q3.1.shifts",
+      "sourceKind": "selfTest"
+    },
+    {
+      "id": "chem.q3.1.solubility.exercise.basic-expression",
+      "title": "KL-Ausdrücke aufstellen",
+      "difficulty": "basic",
+      "prompt": "Formuliere jeweils das Löslichkeitsgleichgewicht und den Ausdruck für das Löslichkeitsprodukt: (a) Silberbromid AgBr, (b) Calciumfluorid CaF₂, (c) Silberchromat Ag₂CrO₄.",
+      "taskType": "structured",
+      "afb": 2,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Der Feststoff steht links und erscheint nicht im KL-Ausdruck.",
+        "Stöchiometrische Koeffizienten werden zu Exponenten."
+      ],
+      "solution": "(a) AgBr(s) ⇌ Ag⁺(aq) + Br⁻(aq); KL = c(Ag⁺) · c(Br⁻). (b) CaF₂(s) ⇌ Ca²⁺(aq) + 2 F⁻(aq); KL = c(Ca²⁺) · c(F⁻)². (c) Ag₂CrO₄(s) ⇌ 2 Ag⁺(aq) + CrO₄²⁻(aq); KL = c(Ag⁺)² · c(CrO₄²⁻).",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "formulieren"
+      ],
+      "sourceLessonId": "chem.q3.1.solubility",
+      "sourceKind": "exercise"
+    },
+    {
+      "id": "chem.q3.1.solubility.exercise.basic-agcl",
+      "title": "Löslichkeit von Silberchlorid",
+      "difficulty": "basic",
+      "prompt": "Für Silberchlorid gilt bei 25 °C KL = 1,8 · 10⁻¹⁰ mol²·L⁻². Berechne die Löslichkeit L in mol·L⁻¹ und die Masse Silberchlorid, die sich in einem Liter Wasser löst, in mg (M(AgCl) = 143,3 g·mol⁻¹).",
+      "taskType": "numeric",
+      "afb": 1,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Bei einem Salz vom Typ AB gilt KL = L².",
+        "Die Masse erhältst du mit m = n · M."
+      ],
+      "solution": "L = √(1,8 · 10⁻¹⁰) mol·L⁻¹ ≈ 1,34 · 10⁻⁵ mol·L⁻¹. In einem Liter lösen sich n = 1,34 · 10⁻⁵ mol, also m = 1,34 · 10⁻⁵ mol · 143,3 g·mol⁻¹ ≈ 1,92 · 10⁻³ g ≈ 1,9 mg.",
+      "competencies": [
+        "S",
+        "E"
+      ],
+      "operators": [
+        "berechnen"
+      ],
+      "sourceLessonId": "chem.q3.1.solubility",
+      "sourceKind": "exercise",
+      "answer": {
+        "kind": "numeric",
+        "parts": [
+          {
+            "id": "l",
+            "label": "Löslichkeit L",
+            "value": 0.0000134,
+            "unit": "mol·L⁻¹",
+            "tolerance": {
+              "relative": 0.04
+            }
+          },
+          {
+            "id": "m",
+            "label": "gelöste Masse pro Liter",
+            "value": 1.92,
+            "unit": "mg",
+            "tolerance": {
+              "relative": 0.03
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem.q3.1.solubility.exercise.standard-caf2",
+      "title": "Löslichkeit von Calciumfluorid",
+      "difficulty": "standard",
+      "prompt": "Für Calciumfluorid gilt bei 25 °C KL = 3,9 · 10⁻¹¹ mol³·L⁻³. Berechne die Löslichkeit L sowie die Konzentration der Fluorid-Ionen in der gesättigten Lösung.",
+      "taskType": "numeric",
+      "afb": 1,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "CaF₂(s) ⇌ Ca²⁺(aq) + 2 F⁻(aq).",
+        "Mit c(Ca²⁺) = L und c(F⁻) = 2L folgt KL = 4L³."
+      ],
+      "solution": "KL = L · (2L)² = 4L³. L = ∛(3,9 · 10⁻¹¹ / 4) mol·L⁻¹ = ∛(9,75 · 10⁻¹²) mol·L⁻¹ ≈ 2,14 · 10⁻⁴ mol·L⁻¹. c(F⁻) = 2L ≈ 4,27 · 10⁻⁴ mol·L⁻¹.",
+      "competencies": [
+        "S",
+        "E"
+      ],
+      "operators": [
+        "berechnen"
+      ],
+      "sourceLessonId": "chem.q3.1.solubility",
+      "sourceKind": "exercise",
+      "answer": {
+        "kind": "numeric",
+        "parts": [
+          {
+            "id": "l",
+            "label": "Löslichkeit L",
+            "value": 0.000214,
+            "unit": "mol·L⁻¹"
+          },
+          {
+            "id": "f",
+            "label": "c(F⁻)",
+            "value": 0.000427,
+            "unit": "mol·L⁻¹"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chem.q3.1.solubility.exercise.standard-precipitation",
+      "title": "Fällung vorhersagen",
+      "difficulty": "standard",
+      "prompt": "Es werden jeweils gleiche Volumina einer Silbernitrat- und einer Natriumchlorid-Lösung gemischt. Entscheide mit einer Rechnung, ob Silberchlorid ausfällt (KL = 1,8 · 10⁻¹⁰ mol²·L⁻²): (a) beide Lösungen mit c = 1,0 · 10⁻⁴ mol·L⁻¹, (b) beide Lösungen mit c = 1,0 · 10⁻⁵ mol·L⁻¹.",
+      "taskType": "structured",
+      "afb": 2,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Gleiche Volumina: Nach dem Mischen halbieren sich die Konzentrationen.",
+        "Vergleiche das Ionenprodukt Q mit KL."
+      ],
+      "solution": "(a) Nach dem Mischen: c(Ag⁺) = c(Cl⁻) = 5,0 · 10⁻⁵ mol·L⁻¹; Q = 2,5 · 10⁻⁹ mol²·L⁻² > KL. Silberchlorid fällt aus. (b) Nach dem Mischen: c(Ag⁺) = c(Cl⁻) = 5,0 · 10⁻⁶ mol·L⁻¹; Q = 2,5 · 10⁻¹¹ mol²·L⁻² < KL. Es fällt kein Silberchlorid aus; die Lösung ist ungesättigt.",
+      "competencies": [
+        "S",
+        "E"
+      ],
+      "operators": [
+        "berechnen",
+        "entscheiden"
+      ],
+      "sourceLessonId": "chem.q3.1.solubility",
+      "sourceKind": "exercise"
+    },
+    {
+      "id": "chem.q3.1.solubility.exercise.transfer-common-ion",
+      "title": "Silberchlorid in Kochsalzlösung",
+      "difficulty": "transfer",
+      "prompt": "Berechne die Löslichkeit von Silberchlorid in einer Natriumchlorid-Lösung mit c(NaCl) = 0,010 mol·L⁻¹ (KL = 1,8 · 10⁻¹⁰ mol²·L⁻²). Vergleiche mit der Löslichkeit in reinem Wasser (1,34 · 10⁻⁵ mol·L⁻¹) und erkläre den Unterschied mit dem Prinzip von Le Chatelier.",
+      "taskType": "structured",
+      "afb": 2,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Die Chlorid-Ionen aus dem gelösten Silberchlorid sind gegenüber 0,010 mol·L⁻¹ vernachlässigbar.",
+        "Die Löslichkeit entspricht hier c(Ag⁺)."
+      ],
+      "solution": "Näherung: c(Cl⁻) ≈ 0,010 mol·L⁻¹, weil sich nur sehr wenig AgCl löst. Dann gilt L = c(Ag⁺) = KL / c(Cl⁻) = 1,8 · 10⁻¹⁰ / 0,010 mol·L⁻¹ = 1,8 · 10⁻⁸ mol·L⁻¹. Das ist etwa 750-mal weniger als in reinem Wasser. Die zusätzlichen Chlorid-Ionen erhöhen die Konzentration eines Produkts des Löslichkeitsgleichgewichts AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq). Das Gleichgewicht weicht nach links aus, es löst sich weniger Silberchlorid (gleichioniger Zusatz). Die Näherung ist gerechtfertigt, weil 1,8 · 10⁻⁸ mol·L⁻¹ sehr klein gegenüber 0,010 mol·L⁻¹ ist.",
+      "competencies": [
+        "S",
+        "E"
+      ],
+      "operators": [
+        "berechnen",
+        "vergleichen",
+        "erklären"
+      ],
+      "sourceLessonId": "chem.q3.1.solubility",
+      "sourceKind": "exercise"
+    },
+    {
+      "id": "chem.q3.1.solubility.exercise.transfer-compare",
+      "title": "Aussage zur Löslichkeit prüfen",
+      "difficulty": "transfer",
+      "prompt": "Eine Mitschülerin behauptet: „Silberchromat (KL = 1,1 · 10⁻¹² mol³·L⁻³) ist schwerer löslich als Silberchlorid (KL = 1,8 · 10⁻¹⁰ mol²·L⁻²), weil sein Löslichkeitsprodukt kleiner ist.“ Beurteile diese Aussage mithilfe einer Rechnung.",
+      "taskType": "structured",
+      "afb": 3,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Berechne für beide Salze die Löslichkeit L.",
+        "Achte auf den Formeltyp: AB bzw. A₂B."
+      ],
+      "solution": "L(AgCl) = √(1,8 · 10⁻¹⁰) mol·L⁻¹ ≈ 1,3 · 10⁻⁵ mol·L⁻¹. Für Ag₂CrO₄ gilt KL = (2L)² · L = 4L³, also L = ∛(1,1 · 10⁻¹² / 4) mol·L⁻¹ ≈ 6,5 · 10⁻⁵ mol·L⁻¹. Silberchromat ist also etwa fünfmal besser löslich als Silberchlorid. Die Aussage ist falsch: KL-Werte haben bei unterschiedlichen Formeltypen verschiedene Einheiten und hängen unterschiedlich von L ab. Ein direkter Vergleich ist nur bei gleichem Formeltyp zulässig.",
+      "competencies": [
+        "S",
+        "E",
+        "B"
+      ],
+      "operators": [
+        "beurteilen",
+        "berechnen"
+      ],
+      "sourceLessonId": "chem.q3.1.solubility",
+      "sourceKind": "exercise"
+    },
+    {
+      "id": "chem.q3.1.solubility.selftest.solid",
+      "title": "Feststoff im KL-Ausdruck",
+      "difficulty": "basic",
+      "prompt": "Warum erscheint AgCl(s) nicht im Ausdruck für das Löslichkeitsprodukt?",
+      "taskType": "free-response",
+      "afb": 2,
+      "supportedModes": [
+        "screen"
+      ],
+      "hints": [
+        "Denke an die Aktivität eines reinen Feststoffs."
+      ],
+      "solution": "AgCl liegt als reiner Feststoff vor. Seine Aktivität ist konstant und hängt nicht davon ab, wie viel Bodenkörper vorhanden ist. Sie wird deshalb in die Konstante einbezogen und erscheint nicht im Ausdruck.",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "begründen"
+      ],
+      "sourceLessonId": "chem.q3.1.solubility",
+      "sourceKind": "selfTest"
+    },
+    {
+      "id": "chem.q3.1.solubility.selftest.q",
+      "title": "Ionenprodukt größer als KL",
+      "difficulty": "basic",
+      "prompt": "Was geschieht, wenn das Ionenprodukt Q einer Lösung größer ist als KL?",
+      "taskType": "free-response",
+      "afb": 1,
+      "supportedModes": [
+        "screen"
+      ],
+      "hints": [
+        "Die Lösung enthält mehr gelöste Ionen, als im Gleichgewicht möglich ist."
+      ],
+      "solution": "Die Lösung ist übersättigt. Das Salz fällt aus, bis das Ionenprodukt auf den Wert von KL gesunken ist.",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "angeben"
+      ],
+      "sourceLessonId": "chem.q3.1.solubility",
+      "sourceKind": "selfTest"
+    },
+    {
+      "id": "chem.q3.1.solubility.selftest.common-ion",
+      "title": "Natriumchlorid zugeben",
+      "difficulty": "basic",
+      "prompt": "Wie ändert sich die Löslichkeit von Silberchlorid, wenn die Lösung bereits Natriumchlorid enthält?",
+      "taskType": "free-response",
+      "afb": 1,
+      "supportedModes": [
+        "screen"
+      ],
+      "hints": [
+        "Chlorid-Ionen sind ein Produkt des Löslichkeitsgleichgewichts."
+      ],
+      "solution": "Die Löslichkeit sinkt. Die zusätzlichen Chlorid-Ionen verschieben das Gleichgewicht AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq) nach links (gleichioniger Zusatz).",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "angeben"
+      ],
+      "sourceLessonId": "chem.q3.1.solubility",
       "sourceKind": "selfTest"
     },
     {
@@ -8267,6 +8797,57 @@
       ],
       "sourceLessonId": "chem.q3.3.galvanic-cells",
       "sourceKind": "selfTest"
+    },
+    {
+      "id": "chem.q3.3.galvanic-cells.exercise.standard-button-cell",
+      "title": "Zink-Silberoxid-Knopfzelle",
+      "difficulty": "standard",
+      "prompt": "In einer Knopfzelle reagieren Zink und Silberoxid Ag₂O in alkalischem Elektrolyten; es entstehen Zinkoxid und Silber. Formuliere die Teilgleichungen für Minus- und Pluspol sowie die Gesamtgleichung und gib die Oxidationszahlen von Zink und Silber vor und nach der Reaktion an.",
+      "taskType": "free-response",
+      "afb": 2,
+      "supportedModes": [
+        "screen",
+        "handwriting"
+      ],
+      "hints": [
+        "Im alkalischen Milieu gleichst du mit OH⁻ und H₂O aus.",
+        "Zink ist das unedlere Metall und bildet den Minuspol."
+      ],
+      "solution": "Minuspol (Oxidation): Zn + 2 OH⁻ → ZnO + H₂O + 2 e⁻; Zink: 0 → +II. Pluspol (Reduktion): Ag₂O + H₂O + 2 e⁻ → 2 Ag + 2 OH⁻; Silber: +I → 0. Gesamtgleichung: Zn + Ag₂O → ZnO + 2 Ag.",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "formulieren",
+        "angeben"
+      ],
+      "sourceLessonId": "chem.q3.3.galvanic-cells",
+      "sourceKind": "exercise"
+    },
+    {
+      "id": "chem.q3.3.galvanic-cells.exercise.transfer-leclanche",
+      "title": "Ausgelaufene Zink-Kohle-Batterie",
+      "difficulty": "transfer",
+      "prompt": "Eine stark entladene Zink-Kohle-Batterie ist ausgelaufen. Erkläre dies mithilfe der Reaktion am Minuspol und begründe, warum diese Zelle zu den Primärzellen gehört.",
+      "taskType": "free-response",
+      "afb": 2,
+      "supportedModes": [
+        "screen"
+      ],
+      "hints": [
+        "Aus welchem Stoff besteht das Gehäuse am Minuspol?",
+        "Vergleiche mit einem Akkumulator."
+      ],
+      "solution": "Am Minuspol wird der Zinkbecher oxidiert: Zn → Zn²⁺ + 2 e⁻. Der Becher ist zugleich Gehäuse und Elektrodenstoff; er wird beim Entladen dünner und kann schließlich durchlässig werden, sodass die Elektrolytpaste austritt. Die Zelle ist eine Primärzelle, weil sich die Zellreaktion nicht zuverlässig umkehren lässt: Zink würde sich beim Laden nicht wieder als geschlossener Becher abscheiden, und Nebenreaktionen wie die Zersetzung von Wasser führen zu Gasbildung. Ein Akkumulator ist dagegen auf die Umkehr der Zellreaktion ausgelegt.",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "erklären",
+        "begründen"
+      ],
+      "sourceLessonId": "chem.q3.3.galvanic-cells",
+      "sourceKind": "exercise"
     },
     {
       "id": "chem.q3.3.redox.exercise.basic-numbers",

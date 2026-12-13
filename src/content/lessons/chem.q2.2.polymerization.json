@@ -71,10 +71,21 @@
         "vergleichen",
         "beurteilen"
       ]
+    },
+    {
+      "id": "chem.q2.2.polymerization.goal.ionic",
+      "statement": "Ich kann den Kettenstart mit AIBN formulieren und die anionische Polymerisation von Styrol mit der radikalischen vergleichen.",
+      "competencies": [
+        "S"
+      ],
+      "operators": [
+        "formulieren",
+        "vergleichen"
+      ]
     }
   ],
   "introduction": "Plastiktüten, Joghurtbecher, Rohre und Antihaftbeschichtungen bestehen aus Polymeren, die durch Polymerisation entstehen. Dabei lagern sich tausende kleine Moleküle mit einer C=C-Doppelbindung zu einer langen Kette zusammen, ohne dass ein Nebenprodukt entsteht.",
-  "explanation": "### 1. Monomer, Polymer und Wiederholungseinheit\n\nMonomere sind kleine Moleküle, die sich zu Makromolekülen verbinden. Das entstehende Polymer besteht aus vielen gleichen Wiederholungseinheiten. Die Zahl der verknüpften Monomere heißt Polymerisationsgrad n. Für eine Polymerisation braucht das Monomer eine C=C-Doppelbindung. Typische Beispiele sind Ethen (→ Polyethen, PE), Propen (→ Polypropen, PP), Chlorethen (→ Polyvinylchlorid, PVC), Styrol (→ Polystyrol, PS) und Tetrafluorethen (→ Polytetrafluorethen, PTFE).\n\nUm die Wiederholungseinheit zu zeichnen, öffnest du die Doppelbindung: Die beiden C-Atome der Doppelbindung bilden die Hauptkette, alle anderen Gruppen werden zu Seitengruppen. Aus CH₂=CHR wird –CH₂–CHR–. Die Monomere verknüpfen sich bevorzugt Kopf an Schwanz, sodass der Substituent R an jedem zweiten C-Atom der Hauptkette sitzt. Umgekehrt findest du das Monomer, indem du in der Hauptkette eine Einheit aus zwei C-Atomen abgrenzt und zwischen ihnen wieder eine Doppelbindung einzeichnest.\n\n### 2. Radikalische Polymerisation\n\nDie meisten Polymerisationen in der Schule verlaufen radikalisch. Ein Initiator, zum Beispiel ein organisches Peroxid R–O–O–R, zerfällt beim Erwärmen homolytisch in zwei Radikale. Beim Kettenstart greift ein Radikal die C=C-Doppelbindung eines Monomers an: Ein Elektron der π-Bindung bildet mit dem ungepaarten Elektron des Radikals eine neue Bindung, das andere bleibt am zweiten C-Atom zurück. So entsteht ein neues, größeres Radikal.\n\nBeim Kettenwachstum addiert dieses Radikal nacheinander weitere Monomere; bei jedem Schritt wandert das Radikalzentrum an das Kettenende. Der Kettenabbruch tritt ein, wenn zwei Radikale aufeinandertreffen. Sie können sich zu einem Molekül verbinden (Rekombination) oder ein H-Atom übertragen, sodass zwei Moleküle entstehen, eines davon mit einer Doppelbindung am Ende (Disproportionierung). Wie lang die Ketten werden, hängt davon ab, wie oft Wachstumsschritte im Verhältnis zu Abbruchreaktionen stattfinden. Neben der radikalischen gibt es auch ionische Polymerisationen, die über Carbokationen oder Carbanionen verlaufen.\n\n### 3. Kettenlänge und molare Masse\n\nBei einer Polymerisation entstehen Ketten unterschiedlicher Länge. Ein Kunststoff ist daher ein Gemisch, und man gibt einen mittleren Polymerisationsgrad und eine mittlere molare Masse an. Weil die Kette sehr lang ist, kannst du die Endgruppen aus Initiatorresten meist vernachlässigen: M(Polymer) ≈ n · M(Monomer). Die Kettenlängenverteilung erklärt auch, warum Kunststoffe keinen scharfen Schmelzpunkt haben, sondern in einem Temperaturbereich erweichen.\n\n### 4. Abgrenzung\n\nKennzeichen der Polymerisation sind Monomere mit C=C-Doppelbindung und eine Stoffbilanz ohne Nebenprodukt: Die Masse des Polymers entspricht der Masse der umgesetzten Monomere. Bei der Polykondensation reagieren dagegen funktionelle Gruppen wie OH, COOH oder NH₂ unter Abspaltung eines kleinen Moleküls; bei der Polyaddition werden funktionelle Gruppen ohne Abspaltung verknüpft, aber nicht über eine C=C-Doppelbindung.",
+  "explanation": "### 1. Monomer, Polymer und Wiederholungseinheit\n\nMonomere sind kleine Moleküle, die sich zu Makromolekülen verbinden. Das entstehende Polymer besteht aus vielen gleichen Wiederholungseinheiten. Die Zahl der verknüpften Monomere heißt Polymerisationsgrad n. Für eine Polymerisation braucht das Monomer eine C=C-Doppelbindung. Typische Beispiele sind Ethen (→ Polyethen, PE), Propen (→ Polypropen, PP), Chlorethen (→ Polyvinylchlorid, PVC), Styrol (→ Polystyrol, PS) und Tetrafluorethen (→ Polytetrafluorethen, PTFE).\n\nUm die Wiederholungseinheit zu zeichnen, öffnest du die Doppelbindung: Die beiden C-Atome der Doppelbindung bilden die Hauptkette, alle anderen Gruppen werden zu Seitengruppen. Aus CH₂=CHR wird –CH₂–CHR–. Die Monomere verknüpfen sich bevorzugt Kopf an Schwanz, sodass der Substituent R an jedem zweiten C-Atom der Hauptkette sitzt. Umgekehrt findest du das Monomer, indem du in der Hauptkette eine Einheit aus zwei C-Atomen abgrenzt und zwischen ihnen wieder eine Doppelbindung einzeichnest.\n\n### 2. Radikalische Polymerisation\n\nDie meisten Polymerisationen in der Schule verlaufen radikalisch. Ein Initiator, zum Beispiel ein organisches Peroxid R–O–O–R, zerfällt beim Erwärmen homolytisch in zwei Radikale. Beim Kettenstart greift ein Radikal die C=C-Doppelbindung eines Monomers an: Ein Elektron der π-Bindung bildet mit dem ungepaarten Elektron des Radikals eine neue Bindung, das andere bleibt am zweiten C-Atom zurück. So entsteht ein neues, größeres Radikal.\n\nBeim Kettenwachstum addiert dieses Radikal nacheinander weitere Monomere; bei jedem Schritt wandert das Radikalzentrum an das Kettenende. Der Kettenabbruch tritt ein, wenn zwei Radikale aufeinandertreffen. Sie können sich zu einem Molekül verbinden (Rekombination) oder ein H-Atom übertragen, sodass zwei Moleküle entstehen, eines davon mit einer Doppelbindung am Ende (Disproportionierung). Wie lang die Ketten werden, hängt davon ab, wie oft Wachstumsschritte im Verhältnis zu Abbruchreaktionen stattfinden. Neben der radikalischen gibt es auch ionische Polymerisationen, die über Carbokationen oder Carbanionen verlaufen.\n\n### 3. Kettenlänge und molare Masse\n\nBei einer Polymerisation entstehen Ketten unterschiedlicher Länge. Ein Kunststoff ist daher ein Gemisch, und man gibt einen mittleren Polymerisationsgrad und eine mittlere molare Masse an. Weil die Kette sehr lang ist, kannst du die Endgruppen aus Initiatorresten meist vernachlässigen: M(Polymer) ≈ n · M(Monomer). Die Kettenlängenverteilung erklärt auch, warum Kunststoffe keinen scharfen Schmelzpunkt haben, sondern in einem Temperaturbereich erweichen.\n\n### 4. Abgrenzung\n\nKennzeichen der Polymerisation sind Monomere mit C=C-Doppelbindung und eine Stoffbilanz ohne Nebenprodukt: Die Masse des Polymers entspricht der Masse der umgesetzten Monomere. Bei der Polykondensation reagieren dagegen funktionelle Gruppen wie OH, COOH oder NH₂ unter Abspaltung eines kleinen Moleküls; bei der Polyaddition werden funktionelle Gruppen ohne Abspaltung verknüpft, aber nicht über eine C=C-Doppelbindung.\n\n### 5. Radikalstarter AIBN und ionische Polymerisation\n\nStatt eines Peroxids wird häufig Azobis(isobutyronitril), kurz AIBN, als Radikalstarter verwendet. Beim Erwärmen auf etwa 60–80 °C zerfällt es unter Abspaltung von Stickstoff: (CH₃)₂C(CN)–N=N–C(CN)(CH₃)₂ → 2 (CH₃)₂C(CN)· + N₂. Triebkraft ist die Bildung des sehr stabilen N₂-Moleküls, das als Gas entweicht. Die entstehenden Radikale starten die Kette wie die Radikale aus einem Peroxid.\n\nBei der anionischen Polymerisation ist die reaktive Zwischenstufe ein Carbanion. Ein Startmolekül wie Butyllithium liefert ein Butyl-Anion C₄H₉⁻. Sein freies Elektronenpaar greift beim Styrol das CH₂-Ende der Doppelbindung an; das π-Elektronenpaar verschiebt sich zum C-Atom mit der Phenylgruppe. Dort entsteht ein neues Carbanion, das durch Mesomerie mit dem Benzolring stabilisiert ist. Im Wachstumsschritt greift dieses Anion das nächste Monomer an.\n\nAnders als bei Radikalen gibt es keinen Abbruch durch Rekombination, denn zwei Anionen stoßen sich ab. Die Kettenenden bleiben aktiv („lebende“ Polymerisation), bis ein Protonendonator wie Wasser oder ein Alkohol zugegeben wird: R⁻ + H₂O → R–H + OH⁻. Deshalb muss man Wasser und Luft sorgfältig ausschließen und unter Schutzgas arbeiten. Weil alle Ketten nahezu gleichzeitig starten und nicht abbrechen, haben sie ähnliche Längen. Anionisch polymerisieren vor allem Monomere, deren Substituent die negative Ladung stabilisiert, etwa Styrol, Acrylnitril oder Cyanacrylate. Sekundenkleber auf Cyanacrylat-Basis härtet schon durch Spuren von Feuchtigkeit aus. Auch Polyamid 6 kann aus Caprolactam über eine anionische Ringöffnung entstehen.\n\nBei der kationischen Polymerisation startet ein Proton oder eine Lewis-Säure die Kette, und die Zwischenstufe ist ein Carbokation. Geeignet sind Monomere mit elektronenschiebenden Substituenten, die das Carbokation stabilisieren, etwa 2-Methylpropen.",
   "fundamentals": [
     {
       "term": "Monomer",
@@ -99,6 +110,14 @@
     {
       "term": "Kettenabbruch",
       "explanation": "Reaktion zweier Radikale durch Rekombination oder Disproportionierung; das Wachstum dieser Ketten endet."
+    },
+    {
+      "term": "AIBN",
+      "explanation": "Azobis(isobutyronitril); Radikalstarter, der beim Erwärmen in zwei Radikale und Stickstoff zerfällt."
+    },
+    {
+      "term": "Anionische Polymerisation",
+      "explanation": "Kettenwachstum über Carbanionen; ohne Abbruch durch Rekombination, Kettenenden bleiben aktiv, bis ein Protonendonator sie abfängt."
     }
   ],
   "equations": [
@@ -116,6 +135,16 @@
       "id": "chem.q2.2.polymerization.eq.3",
       "notation": "M(Polymer) ≈ n · M(Monomer)",
       "explanation": "Näherung für lange Ketten, bei der die Endgruppen vernachlässigt werden."
+    },
+    {
+      "id": "chem.q2.2.polymerization.eq.4",
+      "notation": "(CH₃)₂C(CN)–N=N–C(CN)(CH₃)₂ → 2 (CH₃)₂C(CN)· + N₂",
+      "explanation": "Zerfall von AIBN beim Erwärmen."
+    },
+    {
+      "id": "chem.q2.2.polymerization.eq.5",
+      "notation": "C₄H₉⁻ + CH₂=CH–C₆H₅ → C₄H₉–CH₂–CH⁻–C₆H₅",
+      "explanation": "Start der anionischen Polymerisation von Styrol; das Carbanion ist durch den Benzolring mesomeriestabilisiert."
     }
   ],
   "equationNote": "Die eckigen Klammern mit dem Index n kennzeichnen die Wiederholungseinheit; die Bindungsstriche an den Klammern zeigen, dass die Kette dort weitergeht. In Mechanismen markierst du Radikale mit einem Punkt und zeigst Elektronenbewegungen mit Halbpfeilen.",
@@ -129,6 +158,16 @@
         "Kettenwachstum: R–O–CH₂–CH₂· + CH₂=CH₂ → R–O–CH₂–CH₂–CH₂–CH₂·. Dieser Schritt wiederholt sich viele tausend Mal.",
         "Kettenabbruch durch Rekombination: zwei Kettenradikale verbinden sich, R′· + R″· → R′–R″.",
         "Kettenabbruch durch Disproportionierung: Ein Radikal überträgt ein H-Atom auf das andere; es entstehen ein gesättigtes Kettenende und ein Kettenende mit C=C-Doppelbindung."
+      ]
+    },
+    {
+      "id": "chem.q2.2.polymerization.mechanism.anionic",
+      "title": "Anionische Polymerisation von Styrol",
+      "steps": [
+        "Kettenstart: Das freie Elektronenpaar des Butyl-Anions greift das CH₂-C-Atom von Styrol an; das π-Elektronenpaar verschiebt sich zum C-Atom mit der Phenylgruppe: C₄H₉⁻ + CH₂=CH–C₆H₅ → C₄H₉–CH₂–CH⁻–C₆H₅.",
+        "Kettenwachstum: Das benzylische Carbanion greift auf dieselbe Weise das nächste Styrolmolekül an; die negative Ladung sitzt danach wieder am Kettenende.",
+        "Kein Abbruch durch Rekombination: Zwei Kettenenden mit negativer Ladung stoßen sich ab.",
+        "Gezielter Abbruch: Ein Protonendonator protoniert das Kettenende, zum Beispiel R⁻ + H₂O → R–H + OH⁻."
       ]
     }
   ],
@@ -172,15 +211,26 @@
       "term": "HT",
       "proposal": "C",
       "pageStart": 2,
-      "pageEnd": 4,
+      "pageEnd": 6,
       "evidenceRole": "main-topic",
+      "sourceAvailability": "local-only"
+    },
+    {
+      "year": 2009,
+      "term": "NT",
+      "proposal": "C",
+      "pageStart": 2,
+      "pageEnd": 3,
+      "taskLabel": "3.4",
+      "evidenceRole": "competency",
       "sourceAvailability": "local-only"
     }
   ],
   "typicalTaskTypes": [
     "AFB I: Monomer und Wiederholungseinheit benennen; Voraussetzungen einer Polymerisation angeben.",
     "AFB II: Wiederholungseinheiten ableiten oder Monomere erschließen; den Mechanismus der radikalischen Polymerisation formulieren; Polymerisationsgrade berechnen.",
-    "AFB III: Einfluss von Reaktionsbedingungen auf Kettenlänge und Eigenschaften ableiten; Reaktionstypen anhand von Material begründet zuordnen."
+    "AFB III: Einfluss von Reaktionsbedingungen auf Kettenlänge und Eigenschaften ableiten; Reaktionstypen anhand von Material begründet zuordnen.",
+    "AFB II: Kettenstart mit AIBN formulieren; anionische Polymerisation von Styrol mit Elektronenpaarverschiebungen formulieren und mit der radikalischen vergleichen."
   ],
   "tipsAndErrors": [
     {
@@ -198,10 +248,14 @@
     {
       "tip": "Bei der Polymerisation wird kein Molekül abgespalten.",
       "commonError": "Wie bei der Polykondensation wird Wasser als Nebenprodukt angegeben."
+    },
+    {
+      "tip": "Zeichne bei der anionischen Polymerisation den Pfeil vom freien Elektronenpaar des Anions zum C-Atom des Monomers.",
+      "commonError": "Die Kette wird wie bei der radikalischen Polymerisation mit einer Rekombination zweier Kettenenden beendet."
     }
   ],
   "review": {
-    "sourceCheckedOn": "2026-10-31"
+    "sourceCheckedOn": "2026-12-13"
   },
   "exerciseIds": [
     "chem.q2.2.polymerization.exercise.1",
@@ -209,7 +263,9 @@
     "chem.q2.2.polymerization.exercise.3",
     "chem.q2.2.polymerization.exercise.4",
     "chem.q2.2.polymerization.exercise.5",
-    "chem.q2.2.polymerization.exercise.6"
+    "chem.q2.2.polymerization.exercise.6",
+    "chem.q2.2.polymerization.exercise.7",
+    "chem.q2.2.polymerization.exercise.8"
   ],
   "selfTestIds": [
     "chem.q2.2.polymerization.selftest.1",
