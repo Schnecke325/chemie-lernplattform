@@ -1,0 +1,19 @@
+{
+  "note": "Zeitlich begrenzte Markierung klausurrelevanter Lernseiten (Nutzerauftrag 13.12.2026). Grundlage ist die Vorabitur-Prognose des Nutzers: Themen „sicher relevant“ und „wahrscheinlich relevant“. Ab visibleUntil wird der Stern nicht mehr angezeigt.",
+  "visibleUntil": "2026-12-16",
+  "lessonIds": [
+    "chem.q3.2.protolysis",
+    "chem.q3.2.ph",
+    "chem.q3.1.mwg",
+    "chem.q3.1.shifts",
+    "chem.q3.1.applications",
+    "chem.q3.1.solubility",
+    "chem.q3.3.redox",
+    "chem.q3.3.galvanic-cells",
+    "chem.q3.3.electrolysis-corrosion",
+    "chem.q3.3.advanced",
+    "chem.q2.2.polymerization",
+    "chem.q2.2.polycondensation-polyaddition",
+    "chem.q2.2.properties"
+  ]
+}

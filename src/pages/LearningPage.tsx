@@ -7,6 +7,7 @@ import type { ReactNode } from 'react'
 import { Fragment, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import './LearningPage.css'
 import { useCanViewArchive } from '../account/AccountContext'
+import { examFocusLastDay, isExamFocusActive, isExamFocusLesson } from '../content/examFocus'
 
 const competencyLabels: Record<Competency, string> = {
   S: 'Sachkompetenz',
@@ -156,7 +157,7 @@ function LearningCatalog({
   onSelect: (id: string) => void
 }) {
   return <nav className="learning-catalog" aria-label="Kapitel und Unterkapitel">
-    <div className="learning-catalog-heading"><span>LERNPFAD</span><h2>Kapitel &amp; Unterkapitel</h2><p>Wähle ein ausgearbeitetes Unterkapitel aus. Weitere Inhalte werden kapitelweise ergänzt.</p></div>
+    <div className="learning-catalog-heading"><span>LERNPFAD</span><h2>Kapitel &amp; Unterkapitel</h2><p>Wähle ein ausgearbeitetes Unterkapitel aus. Weitere Inhalte werden kapitelweise ergänzt.</p>{isExamFocusActive() && <p className="exam-focus-legend"><span className="exam-focus-star" aria-hidden="true">★</span> relevant für die Klausur (Markierung bis {examFocusLastDay})</p>}</div>
     <div className="learning-catalog-grid">{learningCatalog.chapters.map((chapter) => {
       const isOpen = openChapterIds.has(chapter.id)
       return <section className={isOpen ? 'learning-catalog-chapter is-open' : 'learning-catalog-chapter'} key={chapter.id}>
@@ -174,7 +175,7 @@ function LearningCatalog({
         const available = child.lessonId ? hasLearningLesson(child.lessonId) : false
         return <li key={child.id}>
           {available
-            ? <button type="button" className={selectedId === child.lessonId ? 'catalog-lesson is-selected' : 'catalog-lesson'} aria-current={selectedId === child.lessonId ? 'page' : undefined} onClick={() => onSelect(child.lessonId!)}>{child.title}<span>Öffnen</span></button>
+            ? <button type="button" className={selectedId === child.lessonId ? 'catalog-lesson is-selected' : 'catalog-lesson'} aria-current={selectedId === child.lessonId ? 'page' : undefined} onClick={() => onSelect(child.lessonId!)}><span className="catalog-lesson-label">{isExamFocusLesson(child.lessonId!) && <span className="exam-focus-star" role="img" aria-label="relevant für die Klausur" title="Relevant für die Klausur">★</span>}{child.title}</span><span>Öffnen</span></button>
             : <span className="catalog-lesson catalog-lesson-pending" aria-disabled="true">{child.title}<span>{child.status === 'planned' ? 'Geplant' : 'In Ausarbeitung'}</span></span>}
         </li>
       })}</ul>
@@ -248,6 +249,7 @@ function LessonView({ lesson }: { lesson: LessonContent }) {
             {lesson.curriculum.map((reference) => <span className="curriculum-chip" key={`${reference.sourceId}-${reference.fieldId}`}>{reference.fieldId} · {parent?.title ?? 'Curriculum'}</span>)}
           </div>
           <h1>{lesson.title}</h1>
+          {isExamFocusLesson(lesson.id) && <span className="exam-focus-chip"><span className="exam-focus-star" aria-hidden="true">★</span> Relevant für die Klausur</span>}
           <p>{lesson.summary}</p>
           {statusLabels[lesson.publicationStatus] && <span className="review-label">{statusLabels[lesson.publicationStatus]}</span>}
         </header>

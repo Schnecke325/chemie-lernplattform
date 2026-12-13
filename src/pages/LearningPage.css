@@ -13,6 +13,11 @@ button.catalog-lesson{cursor:pointer}
 button.catalog-lesson:hover,button.catalog-lesson:focus-visible{border-color:#344d42;background:#17231e;color:#ddf1e6;outline:none}
 button.catalog-lesson.is-selected{border-color:#315747;background:#1b3028;color:#e0f7ec}
 .catalog-lesson>span{flex:none;color:#91ad9f;font:10px var(--mono)}
+.catalog-lesson>.catalog-lesson-label{flex:1 1 auto;color:inherit;font:inherit}
+.exam-focus-star{margin-right:5px;color:#e3c46a}
+.learning-catalog-heading .exam-focus-legend{margin-top:6px;color:#c9bf9c;font-size:12px}
+.exam-focus-chip{position:relative;z-index:1;display:inline-flex;align-items:center;width:max-content;margin:0 0 12px;border:1px solid #4a4128;border-radius:30px;padding:6px 10px;color:#e3d39b;background:#211e15;font:10px var(--mono);letter-spacing:.2px}
+.exam-focus-chip .exam-focus-star{margin-right:6px}
 .catalog-lesson-pending{color:#89969a}
 .catalog-lesson-pending>span{color:#a2a79b}
 .lesson-breadcrumb{display:flex;align-items:center;gap:9px;margin:0 0 18px;color:#94a2a8;font:11px var(--mono);letter-spacing:.3px;flex-wrap:wrap}
