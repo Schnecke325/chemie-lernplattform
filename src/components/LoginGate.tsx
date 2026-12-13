@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useAccount } from '../account/AccountContext'
 import { PrivacyPage } from '../pages/PrivacyPage'
 import { Icon } from './Icon'
+import { DevicePending } from './DevicePending'
 import { LoginForm } from './LoginForm'
 import './LoginGate.css'
 
@@ -31,7 +32,7 @@ export function LoginGate() {
           <p>Erklärungen, Übungen und Abiturvorbereitung für unseren Kurs. Melde dich mit den Zugangsdaten an, die du von einem Admin bekommen hast.</p>
         </section>
         <section className="gate-card" aria-labelledby="login-title">
-          {state.status === 'loading' ? <p className="account-intro">Anmeldung wird geprüft …</p> : <LoginForm/>}
+          {state.status === 'loading' ? <p className="account-intro">Anmeldung wird geprüft …</p> : state.status === 'device-pending' ? <DevicePending/> : <LoginForm/>}
         </section>
       </main>}
     <footer className="gate-footer">

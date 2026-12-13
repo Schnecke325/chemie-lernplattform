@@ -4,7 +4,7 @@ import { useAccount, useAdminProfile } from '../account/AccountContext'
 import { callAdminFunction, supabase } from '../account/client'
 import { formatDate, isProfileActive, todayBerlin, type Profile } from '../account/profile'
 import { AdminProgress } from './AdminProgress'
-import { ActivityStatus, DeviceInfo, useAdminActivity } from './AdminActivity'
+import { ActivityStatus, DeviceInfo, DeviceRequests, useAdminActivity } from './AdminActivity'
 import './AdminPage.css'
 
 /**
@@ -138,6 +138,8 @@ function UserAdmin({ self, onSelfChanged, subject }: { self: Profile; onSelfChan
     </section>}
 
     {error && <p className="account-message is-error" role="alert">{error}</p>}
+
+    {users && <DeviceRequests users={users} onChanged={() => { void load(); void reloadActivity() }}/>}
 
     <section className="admin-list" aria-label="Benutzer">
       {users === null && !error && <p className="admin-muted">Benutzer werden geladen …</p>}

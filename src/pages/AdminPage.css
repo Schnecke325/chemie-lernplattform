@@ -65,6 +65,19 @@
 .device-panel li span{color:#8995a0;font-size:11px}
 .device-panel li.is-blocked{opacity:.6}
 .device-panel .admin-action{justify-self:start}
+.device-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.device-row .admin-action{padding:3px 9px;font-size:11px}
+.device-panel li .device-location,.device-requests .device-location{color:#a9c4bb}
+.device-attribution{margin:0;color:#65717b;font:10px var(--mono)}
+.device-attribution a{color:#8aa59c}
+.device-requests{margin:0 0 16px;padding:16px 18px;border:1px solid #3a3a2a;border-radius:11px;background:#16150f}
+.device-requests h2{font:600 16px var(--display);margin:0 0 4px;color:#e0c48d}
+.device-requests>.admin-muted{margin-bottom:10px}
+.device-requests ul{margin:0 0 8px;padding:0;list-style:none;display:grid;gap:8px}
+.device-requests li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid #2a2a20;border-radius:8px;background:#0f151b}
+.device-request-text{display:grid;gap:2px;font-size:12px}
+.device-request-text span{color:#8995a0;font-size:11px}
+.device-requests .primary-button{padding:7px 12px;font-size:12px}
 .admin-subjects{display:inline-flex;gap:2px;margin:0 0 14px;padding:3px;border:1px solid #232d37;border-radius:8px;background:#0e141a}
 .admin-subjects button{padding:6px 13px;border:0;border-radius:6px;background:none;color:#8995a0;font-size:12px;cursor:pointer}
 .admin-subjects button:hover{color:#d2dbdf}

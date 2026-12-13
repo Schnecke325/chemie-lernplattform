@@ -125,6 +125,7 @@ Neue Funktionen bringen eigene SQL-Dateien mit. Sie werden im SQL Editor (neue, 
 | `20261104180000_devices_activity.sql` | Geräte-Limit (3 je Konto, Admins ausgenommen) und Aktivitätsstatus |
 | `20261104190000_activity_last_sign_in.sql` | Letzte Anmeldung als Ersatz, solange noch keine Aktivität erfasst ist |
 | `20261213120000_device_limit_per_account.sql` | Geräte-Limit je Konto einstellbar (1–10, Standard 3); ohne sie lässt sich in der Benutzerverwaltung nichts speichern |
+| `20261213140000_device_requests_location.sql` | Geräteanfragen statt Verdrängen, Einzel-Abmelden, ungefährer Standort für Archiv-Konten |
 
 Ob K2 eingerichtet ist, zeigt diese Abfrage; sie muss ohne Fehler laufen:
 
@@ -170,6 +171,35 @@ Ob das Limit je Konto eingerichtet ist, zeigt diese Abfrage; sie muss für jedes
 ```sql
 select username, max_devices from public.profiles;
 ```
+
+Ob die Gerätefreigaben eingerichtet sind, zeigt diese Abfrage; sie liefert je angemeldetem Gerät (außer bei Admins) eine Zeile:
+
+```sql
+select count(*) from public.device_slots;
+```
+
+### Ungefährer Standort (DB-IP)
+
+Für Konten mit dem Recht „Abiturarchiv“ zeigt die Benutzerverwaltung den ungefähren Standort der Geräte. Dafür braucht die Datenbank die Zuordnungstabelle `geo_ranges`.
+
+1. Vorab prüfen, ob Supabase die IP der Sitzungen speichert; die Abfrage sollte für die meisten Sitzungen `true` liefern:
+
+   ```sql
+   select ip is not null as hat_ip, count(*) from auth.sessions group by 1;
+   ```
+
+2. Auf https://db-ip.com/db/download/ip-to-city-lite die aktuelle CSV-Datei „IP to City Lite“ herunterladen (`dbip-city-lite-JJJJ-MM.csv.gz`) und in `local-material/` ablegen. Nicht entpacken.
+3. Im Projektordner ausführen:
+
+   ```
+   node scripts/build-geo-table.mjs local-material/dbip-city-lite-JJJJ-MM.csv.gz
+   ```
+
+   Das Skript übernimmt nur Deutschland, Österreich und die Schweiz und schreibt `geo_ranges-1.csv`, `geo_ranges-2.csv` … (je höchstens 100 000 Zeilen) nach `local-material/geo/`.
+4. Im Dashboard unter **Table Editor** die Tabelle **geo_ranges** öffnen und jede Datei über **Insert → Import data from CSV** importieren. Lehnt das Dashboard eine Datei ab, die Fehlermeldung weitergeben.
+5. In der Benutzerverwaltung bei einem Archiv-Konto die Geräte aufklappen: statt „Standortdaten nicht eingerichtet“ steht dort jetzt ein Ort.
+
+Aktualisieren (etwa alle paar Monate, DB-IP veröffentlicht monatlich): neue Datei herunterladen, Skript erneut ausführen, im SQL Editor `truncate public.geo_ranges;` ausführen und die neuen Dateien importieren.
 
 ## Lokale Entwicklung (optional)
 
