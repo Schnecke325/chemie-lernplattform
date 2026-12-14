@@ -127,6 +127,7 @@ Neue Funktionen bringen eigene SQL-Dateien mit. Sie werden im SQL Editor (neue, 
 | `20261213120000_device_limit_per_account.sql` | Geräte-Limit je Konto einstellbar (1–10, Standard 3); ohne sie lässt sich in der Benutzerverwaltung nichts speichern |
 | `20261213140000_device_requests_location.sql` | Geräteanfragen statt Verdrängen, Einzel-Abmelden, ungefährer Standort für Archiv-Konten |
 | `20261213160000_default_two_devices.sql` | Standard-Geräte-Limit neuer Konten 2 statt 3 (bestehende Konten unverändert) |
+| `20261214100000_location_all_accounts.sql` | Ungefährer Standort für alle Konten statt nur für Archiv-Konten |
 
 Ob K2 eingerichtet ist, zeigt diese Abfrage; sie muss ohne Fehler laufen:
 
@@ -181,7 +182,7 @@ select count(*) from public.device_slots;
 
 ### Ungefährer Standort (DB-IP)
 
-Für Konten mit dem Recht „Abiturarchiv“ zeigt die Benutzerverwaltung den ungefähren Standort der Geräte. Dafür braucht die Datenbank die Zuordnungstabelle `geo_ranges`.
+Die Benutzerverwaltung zeigt für alle Konten den ungefähren Standort der Geräte (bis zur Migration vom 14.12.2026 nur für Archiv-Konten). Dafür braucht die Datenbank die Zuordnungstabelle `geo_ranges`.
 
 1. Vorab prüfen, ob Supabase die IP der Sitzungen speichert; die Abfrage sollte für die meisten Sitzungen `true` liefern:
 
@@ -198,7 +199,7 @@ Für Konten mit dem Recht „Abiturarchiv“ zeigt die Benutzerverwaltung den un
 
    Das Skript übernimmt nur Deutschland, Österreich und die Schweiz und schreibt `geo_ranges-1.csv`, `geo_ranges-2.csv` … (je höchstens 100 000 Zeilen) nach `local-material/geo/`.
 4. Im Dashboard unter **Table Editor** die Tabelle **geo_ranges** öffnen und jede Datei über **Insert → Import data from CSV** importieren. Lehnt das Dashboard eine Datei ab, die Fehlermeldung weitergeben.
-5. In der Benutzerverwaltung bei einem Archiv-Konto die Geräte aufklappen: statt „Standortdaten nicht eingerichtet“ steht dort jetzt ein Ort.
+5. In der Benutzerverwaltung bei einem Konto mit angemeldetem Gerät die Geräte aufklappen: statt „Standortdaten nicht eingerichtet“ steht dort jetzt ein Ort.
 
 Aktualisieren (etwa alle paar Monate, DB-IP veröffentlicht monatlich): neue Datei herunterladen, Skript erneut ausführen, im SQL Editor `truncate public.geo_ranges;` ausführen und die neuen Dateien importieren.
 
